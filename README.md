@@ -28,15 +28,14 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 
 | Vue | Fichier | Actualisation |
 |---|---|---|
-| Fuites | `fuites.txt` | Tâche planifiée Claude, toutes les heures |
+| Fuites | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les 3 heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
-La page relit ces fichiers toutes les 10 minutes. Chaque mise à jour de `fuites.txt` lance aussi l'actualisation CVE
-si les données ont plus de 2 h 30. À la main : **Actions → Actualisation CVE, alertes, échéances et phishing → Run workflow**.
+La page relit ces fichiers toutes les 10 minutes. À la main : **Actions → Actualisation des données → Run workflow**.
 
 Sources : FrenchBreaches, Safeonweb, police et presse, IBPT, NVD (miroir fkie-cad), CISA KEV, FIRST EPSS, CERT-FR,
 endoflife.date, pages d'état des éditeurs, GeoCables.

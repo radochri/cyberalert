@@ -1,11 +1,11 @@
-name: Actualisation CVE, alertes, échéances et phishing
+name: Actualisation des données
 on:
   schedule:
-    - cron: "23 */3 * * *"
-  # Relais si l'horaire de GitHub ne se déclenche pas : chaque mise à jour des fuites lance aussi un contrôle
+    # Deux départs par heure, car GitHub en saute parfois ; les étapes ci-dessous évitent les relectures inutiles
+    - cron: "17,47 * * * *"
   push:
     branches: [main]
-    paths: [fuites.txt, .github/workflows/actualisation.yml]
+    paths: [.github/workflows/actualisation.yml, outils/**]
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +22,12 @@ jobs:
           recent=$(python3 -c "import json,time;print(int(time.time()*1000-json.load(open('cve.json'))['maj_ms']<9e6))" || echo 0)
           if [ "${{ github.event_name }}" = workflow_dispatch ]; then recent=0; fi
           echo "recent=$recent" >> "$GITHUB_OUTPUT"
+          maj=$(head -1 fuites.txt | sed -E 's#^.maj ([0-9]+)/([0-9]+)/([0-9]+) à (.*)$#\3-\2-\1 \4#')
+          age=$(( $(date +%s) - $(TZ=Europe/Brussels date -d "$maj" +%s || echo 0) ))
+          if [ "$age" -gt 2400 ] || [ "${{ github.event_name }}" != schedule ]; then echo "fuites=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Fuites (FrenchBreaches)
+        if: steps.age.outputs.fuites == '1'
+        run: python3 outils/maj_fuites.py || echo "::warning::Fuites non actualisées"
       - name: Vulnérabilités (NVD, CISA KEV, EPSS)
         if: steps.age.outputs.recent == '0'
         run: python3 outils/maj_cve.py
@@ -36,13 +42,14 @@ jobs:
             && python3 outils/maj_echeances.py /tmp/eol \
             || echo "::warning::Fins de support non actualisées"
       - name: Phishing (Safeonweb)
+        if: steps.age.outputs.recent == '0' || github.event_name != 'schedule'
         run: python3 outils/maj_phishing.py || echo "::warning::Phishing non actualisé"
       - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cve.json alertes.json echeances.json phishing.txt
+          git add fuites.txt cve.json alertes.json echeances.json phishing.txt
           git diff --cached --quiet && exit 0
-          git commit -m "Actualisation CVE, alertes, échéances et phishing"
+          git commit -m "Actualisation des données"
           git pull --rebase
           git push
