@@ -126,6 +126,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 @media(max-width:560px){#nav{padding:.5rem 12px;top:-51px}#nav h1{font-size:1.3rem}#lang{order:0}#prof{order:1;flex:1 0 100%}#prof button{flex:1 1 auto}#nav button{font-size:.85rem;padding:0 .45rem}#tabs{gap:.25rem}}
 @media(max-width:350px){#nav h1{font-size:1rem;gap:.3rem}#nav h1 img{width:2.1rem;height:2.1rem}}
 @media(min-width:1100px){body{display:flex;flex-direction:column}#nav{flex:none;position:relative;padding:.55rem 1.6rem;justify-content:flex-start;gap:1.4rem}#tabs{margin-left:auto}#nav button{padding:0 .9rem}.app{height:auto;flex:1 1 0;min-height:0;padding-top:1rem}}
+@media(min-width:1100px){.dash>div:first-child>p{margin-top:0;font-size:.85rem;line-height:1.25}}
 /* Signature */
 .sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig a{text-decoration:underline}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
 @media(min-width:1100px){.sig{position:fixed;right:1.6rem;bottom:.28rem;padding:0;font-size:.78rem}}
@@ -138,7 +139,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </header>
 <div id="app" class="app">
 <section id="dash" class="dash">
-<div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>.</p></div>
+<div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="figs"></div>
 <div class="two"><div><h2>Incidents par mois</h2><div id="months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="crits" style="--w:8.2rem"></div></div></div>
 <div><h2>Secteurs touchés</h2><div id="secs"></div></div>
@@ -157,7 +158,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="c-app" class="app cv" hidden>
 <section id="c-dash" class="dash">
-<div><p data-t="c">Vulnérabilités (CVE) à traiter en priorité. Sources : NVD, CISA KEV, EPSS et CERT-FR. Vérifié le <span id="c-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="c">…</span>.</p></div>
+<div><p data-t="c">Vulnérabilités (CVE) à traiter en priorité. Sources : NVD, CISA KEV, EPSS et CERT-FR. Vérifié le <span id="c-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="c">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="c-figs"></div>
 <div class="two"><div><h2>CVE suivies par semaine</h2><div id="c-weeks" style="--w:6.6rem"></div></div><div><h2>Gravité sur 30 jours</h2><div id="c-levels" style="--w:5.6rem"></div></div></div>
 <div><h2>Produits les plus touchés (CVSS 7 et plus, 30 jours)</h2><div id="c-tops" style="--w:15rem"></div></div>
@@ -174,7 +175,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="p-app" class="app pn" hidden>
 <section class="dash">
-<div><p data-t="p">Pannes en direct, sources : états officiels des éditeurs et accès testés depuis ce PC. <span id="p-t">Première vérification en cours</span>.</p></div>
+<div><p data-t="p">Pannes en direct, sources : états officiels des éditeurs et accès testés depuis ce PC. <span id="p-t">Première vérification en cours</span>. Cliquez sur un service à état officiel pour ouvrir sa page.</p></div>
 <div class="figs" id="p-sum"><div><b>…</b><span>perturbés</span></div></div>
 <div><h2 data-t="pb">Internet en Belgique (<a href="https://geocables.com/outages/be" target="_blank" rel="noopener">GeoCables</a>)</h2><div id="p-be" class="s x"><strong>…</strong></div></div>
 <div><h2>Grand public</h2><div id="p-pub"></div><p>Opérationnel : état officiel. Joignable : accès testé depuis ce PC.</p></div>
@@ -188,7 +189,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="e-app" class="app ec" hidden>
 <section class="dash">
-<div><p data-t="e">Fins de support : 12 derniers et 12 prochains mois. Source : <a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>. Vérifié le <span id="e-maj">…</span>. Prochaine mise à jour prévue vers <span data-n="e">…</span>.</p></div>
+<div><p data-t="e">Fins de support : 12 derniers et 12 prochains mois. Source : <a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>. Vérifié le <span id="e-maj">…</span>. Prochaine mise à jour prévue vers <span data-n="e">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="e-figs"></div>
 <div><h2>Prochain Patch Tuesday (Microsoft)</h2><div class="pt" id="e-pt"></div></div>
 <div class="two"><div><h2>Fins à venir par mois</h2><div id="e-mois" style="--w:5.4rem"></div></div><div><h2>Hors support par famille</h2><div id="e-fam" style="--w:8.6rem"></div></div></div>
@@ -206,7 +207,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="h-app" class="app ph" hidden>
 <section class="dash">
-<div><p data-t="h">Phishing et faux messages signalés en Belgique. Sources : Safeonweb, police et presse. Vérifié le <span id="h-maj">…</span>. Date en rouge : moins de 7 jours. Prochaine mise à jour prévue vers <span data-n="h">…</span>.</p></div>
+<div><p data-t="h">Phishing et faux messages signalés en Belgique. Sources : Safeonweb, police et presse. Vérifié le <span id="h-maj">…</span>. Date en rouge : moins de 7 jours. Prochaine mise à jour prévue vers <span data-n="h">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="h-figs"></div>
 <div><h2>Les bons réflexes</h2><ol><li>Ne cliquez pas : ouvrez vous-même le site ou l'application officielle.</li><li>Ne donnez jamais un code PIN et refusez toute demande itsme imprévue.</li><li>Au moindre doute au téléphone, raccrochez et rappelez le numéro officiel.</li></ol></div>
 <div><h2>Signaler ou réagir</h2><div class="cs"><span data-t="s1">Message suspect : <b>suspect@safeonweb.be</b></span><span data-t="s2">Autre fraude en ligne : <b>fraud.safeonweb.be</b></span><span data-t="s3">Données bancaires transmises : votre banque et Card Stop, <b>078 170 170</b></span><span>Message reçu au travail : prévenez aussi le service informatique</span></div></div>
@@ -227,7 +228,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=5"></script>
+<script src="langues.js?v=6"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -385,6 +386,8 @@ const FUN=[['Messenger','https://www.messenger.com/favicon.ico'],['Instagram','h
 let VU={};try{VU=JSON.parse(localStorage.getItem('pannesVu'))||{}}catch(e){}
 const once=async u=>{const c=new AbortController(),k=setTimeout(()=>c.abort(),10000),t=performance.now();try{await fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit',signal:c.signal});return performance.now()-t}finally{clearTimeout(k)}};
 const probe=async u=>{for(let i=0;i<2;i++)try{return await once(u)}catch(e){}return -1};
+const PAGE=Object.fromEntries([...SP,...PUB,['Slack','https://slack-status.com/'],['Google Workspace','https://www.google.com/appsstatus/dashboard/'],['Google Cloud','https://status.cloud.google.com/']]);
+const nom=(n,u)=>u?`<a href="${u}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n);
 const ALL=SP.map(([n,b])=>({n,f:()=>page(b)})).concat([{n:'Slack',f:slack},{n:'Google Workspace',f:goog('https://www.google.com/appsstatus/dashboard/incidents.json')},{n:'Google Cloud',f:goog('https://status.cloud.google.com/incidents.json')}],PUB.map(([n,b])=>({n,p:1,f:()=>page(b)})));
 let H={};try{H=JSON.parse(localStorage.getItem('pannes24h'))||{}}catch(e){}
 const Q=9e5;
@@ -402,14 +405,14 @@ const run=async()=>{
  $('sum').innerHTML=[[off?'?':bad,bad>1?'perturbés':'perturbé',big?'hot':bad?'mid':''],[off?'?':big,big>1?'pannes majeures':'panne majeure'],[seen-bad,'sans incident'],[all.length-seen,all.length-seen>1?'sources muettes':'source muette']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('');
  {const h=x=>new Date(Date.now()+x).toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});$('t').textContent='Vérifié à '+h(0)+'. Prochaine mise à jour vers '+h(12e4)};
  const tile=r=>{let b='';if(!r.p)for(let i=q-95;i<=q;i++){const v=H[r.n][i];b+=`<i${v===undefined?'':' class="h'+v+'"'}></i>`}
- return`<div class="s ${r.l<0?'x':'l'+r.l}"><strong>${esc(r.n)}</strong><span class="st">${r.x||(r.l<0?'Source injoignable':TX[r.l])}</span><small title="${esc(r.d)}">${esc(r.d)}</small>${r.p?'':'<div class="h">'+b+'</div>'}</div>`};
+ return`<div class="s ${r.l<0?'x':'l'+r.l}"><strong>${nom(r.n,PAGE[r.n])}</strong><span class="st">${r.x||(r.l<0?'Source injoignable':TX[r.l])}</span><small title="${esc(r.d)}">${esc(r.d)}</small>${r.p?'':'<div class="h">'+b+'</div>'}</div>`};
  const by=(a,b)=>b.l-a.l||a.n.localeCompare(b.n,'fr');R.sort(by);
- $('ms').innerHTML=T.map(r=>`<div class="s l${r.l}"><strong>${r.n}</strong><span class="st">${r.l===2?'Injoignable':(r.l?'Lent, ':'Joignable, ')+(r.t<1000?Math.round(r.t)+' ms':(r.t/1000).toFixed(1).replace('.',DEC)+' s')}</span></div>`).join('');
+ $('ms').innerHTML=T.map(r=>`<div class="s l${r.l}"><strong>${nom(r.n,'https://status.cloud.microsoft/')}</strong><span class="st">${r.l===2?'Injoignable':(r.l?'Lent, ':'Joignable, ')+(r.t<1000?Math.round(r.t)+' ms':(r.t/1000).toFixed(1).replace('.',DEC)+' s')}</span></div>`).join('');
  $('grid').innerHTML=R.filter(r=>!r.p).map(tile).join('');$('pub').innerHTML=R.filter(r=>r.p).concat(F).sort(by).map(tile).join('');
 };
 const be=async()=>{let l=-1,x='Source injoignable';try{const r=await fetch('https://geocables.com/badge/be.svg',{cache:'no-store'}),m=(await r.text()).match(/<title>[^:<]*:\s*([^(<]+)/);
  if(r.ok&&m){const v=m[1].trim();l=/^(normal|operational)$/i.test(v)?0:1;x=l?'Anomalie : '+v:'Normal'}}catch(e){}
- $('be').className='s '+(l<0?'x':'l'+l);$('be').innerHTML='<strong>Connectivité</strong><span class="st">'+esc(x)+'</span>'};
+ $('be').className='s '+(l<0?'x':'l'+l);$('be').innerHTML='<strong>'+nom('Connectivité','https://geocables.com/outages/be')+'</strong><span class="st">'+esc(x)+'</span>'};
 let play=true,at=Date.now();
 run().then(()=>TV.add('p',()=>{at=Date.now()}));be();setInterval(()=>{run();be()},12e4);
 // Une seule page : 30 secondes dans l'alternance
@@ -439,7 +442,7 @@ const dash=()=>{calc();
  $('pt').innerHTML=`<strong>${p.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</strong><span class="k ${k<=3?'pro':''}">${when(k)}</span>`;
  const n=auj();bars('mois',Array.from({length:7},(_,i)=>{const d=new Date(n.getFullYear(),n.getMonth()+i,1);return[d.toLocaleDateString(LOC,{month:'short',year:'numeric'}),F.filter(x=>{const e=day(x.d);return e.getMonth()===d.getMonth()&&e.getFullYear()===d.getFullYear()}).length,i===0]}));
  const S={};H.forEach(x=>S[x.f]=(S[x.f]||0)+1);bars('fam',Object.entries(S).sort((a,b)=>b[1]-a[1]).slice(0,7).map(a=>[...a,true]));
- const ml=L=>L.filter(x=>x.m).slice(0,5).map(x=>`<div class="al"><span class="d">${dt(x.d)}</span><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis" title="${esc(x.p)}">${esc(x.p)}</span></div>`).join('')||'<p>Aucun produit suivi.</p>';
+ const ml=L=>L.filter(x=>x.m).slice(0,5).map(x=>`<div class="al"><span class="d">${dt(x.d)}</span><a href="https://endoflife.date/${esc(x.s)}" title="${esc(x.p)}" target="_blank" rel="noopener">${esc(x.p)}</a></div>`).join('')||'<p>Aucun produit suivi.</p>';
  $('ms').innerHTML=ml(F);$('mh').innerHTML=ml(H);
  SC=[['a','Tout',()=>true],['v','À venir',x=>x.n>=0],['h','Hors support',x=>x.n<0]];
  $('scope').innerHTML=SC.map(([k,l,f])=>`<button id="e-s-${k}" data-k="${k}">${l} (${D.filter(f).length})</button>`).join('');
