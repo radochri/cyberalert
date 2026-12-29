@@ -17,6 +17,13 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 Liens directs vers une vue : `#fuites`, `#phishing`, `#pannes`, `#cve`, `#echeances`.
 Pour modifier la répartition : constante `P` dans `index.html`.
 
+## Langues
+
+Français (langue de base), néerlandais et anglais, au choix dans le bandeau. Le choix est mémorisé par le navigateur.
+Lien direct : `?lang=nl` ou `?lang=en`, à placer avant le `#`, par exemple `/?lang=nl#it`.
+Les traductions sont dans `langues.js`. Un texte absent de ce fichier, comme un nouveau scénario de phishing, s'affiche en français.
+Après une modification de `langues.js`, augmenter le numéro `langues.js?v=1` dans `index.html`.
+
 ## Données
 
 La page lit toutes les 10 minutes les fichiers du dépôt `artefact`, où se font les actualisations :
