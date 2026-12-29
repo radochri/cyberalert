@@ -1,0 +1,20 @@
+#maj 29/12/2026 à 13:49
+2026-12-29|SPF Finances|E-mail|Faux contrôle bancaire après la cyberattaque|Service public|L'Informatique|https://www.linformatique.org/spf-finances-belgique-cyberattaque-600000-phishing-bancaire
+2026-12-21|SPF Finances et e-Box|E-mail|Faux avertissement-extrait de rôle|Service public|Police locale|https://www.police.be/5305/actualites/attention-aux-faux-e-mails-du-spf-finances-protegez-vous-contre-les-tentatives-de-fraude
+2026-12-21|Services de livraison|Non précisé|Faux message de colis en attente|Livraison|Safeonweb|https://safeonweb.be/en/news
+2026-12-20|Police de Liège|Téléphone|Faux policier, prétexte de prévention des vols|Police et justice|Soirmag|https://1001rss.com/article/4643765-un-faux-policier-appelle-les-habitants-de-liege-la-police-lance-un-avertissement
+2026-12-16|SPF Finances|E-mail|Faux remboursement, vise la banque et itsme|Service public|Police fédérale|https://www.police.be/5998/fr/actualites/un-remboursement-du-spf-finances-attention-aux-arnaques-lavertissement-extrait-de-role
+2026-12-10|Hôtels|WhatsApp|Fausse demande sur une vraie réservation|Voyage|Safeonweb|https://safeonweb.be/en/news
+2026-12-08|Votre direction|WhatsApp|Voix imitée par IA, virement urgent|Entreprise|Safeonweb|https://safeonweb.be/en/news/warning-scammers-can-imitate-your-bosss-voice
+2026-11-17|Vendeurs de pellets et de bois|Non précisé|Fausses offres de chauffage|Commerce|Safeonweb|https://safeonweb.be/en/news
+2026-11-06|Pluxee|Non précisé|Messages frauduleux après une possible fuite|Entreprise|Safeonweb|https://safeonweb.be/en/news
+2026-10-23|Just-on-web (SPF Justice)|E-mail et SMS|Fausse réduction sur une amende routière|Police et justice|Safeonweb|https://safeonweb.be/en/news/beware-fake-traffic-fine-messages-claiming-be-just-web
+2026-10-21|Concours de vote|WhatsApp|Faux vote pour un concours|Réseaux sociaux|Safeonweb|https://safeonweb.be/en/news
+2026-10-15|Police ou banque|Téléphone|Faux agent qui se présente ensuite à domicile|Police et justice|Police fédérale|https://www.police.be/5998/fr/propos/campagnes-de-communication/campagne-scam/minformer-sur-les-arnaques-en-ligne
+2026-10-08|itsme|E-mail|Compte bloqué ou remboursement à confirmer|Identité numérique|Safeonweb|https://safeonweb.be/en/news
+2026-10-02|SPF Finances|E-mail|Faux remboursement, adresse crédible|Service public|Safeonweb|https://safeonweb.be/en/news
+2026-09-23|Fournisseurs|E-mail|Facture au numéro de compte modifié|Entreprise|Safeonweb|https://safeonweb.be/en/news
+2026-09-18|Banques et opérateurs télécom|Téléphone|Application à installer, carte contre le téléphone|Banque|Safeonweb|https://safeonweb.be/en/news/beware-fraudulent-phone-calls-asking-you-install-app-and-hold-your-card-against-your
+2026-09-16|Société de recouvrement|E-mail|Menace de saisie pour une fausse dette|Entreprise|Safeonweb|https://safeonweb.be/en/news
+2026-09-11|Fraudstop|Téléphone|Faux service antifraude : raccrocher|Banque|Safeonweb|https://safeonweb.be/en/news
+2026-07-29|Boutiques de climatiseurs|Site web|Faux climatiseurs à prix cassé|Commerce|RTBF|https://www.rtbf.be/article/canicule-le-spf-economie-met-en-garde-contre-une-explosion-des-arnaques-aux-climatiseurs-11763977

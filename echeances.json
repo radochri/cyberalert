@@ -1,0 +1,448 @@
+{
+"maj": "29/12/2026 à 13:38",
+"maj_ms": 1798547909091,
+"produits": 40,
+"lignes": [
+{
+"p": "Citrix Virtual Apps 2407",
+"f": "Virtualisation",
+"d": "2025-12-31",
+"s": "citrix-vad"
+},
+{
+"p": "PHP 8.1",
+"f": "Développement",
+"d": "2025-12-31",
+"s": "php"
+},
+{
+"p": "Zabbix 7.2",
+"f": "Réseau",
+"d": "2025-12-31",
+"s": "zabbix"
+},
+{
+"p": "Cisco IOS XE 17.16",
+"f": "Réseau",
+"d": "2026-01-13",
+"s": "cisco-ios-xe"
+},
+{
+"p": "iOS 12",
+"f": "Mobiles",
+"d": "2026-01-26",
+"s": "ios"
+},
+{
+"p": "iPadOS 12",
+"f": "Mobiles",
+"d": "2026-01-26",
+"s": "ipados"
+},
+{
+"p": "Android 13",
+"f": "Mobiles",
+"d": "2026-02-02",
+"s": "android"
+},
+{
+"p": "macOS 10.15 et 11",
+"f": "Postes",
+"d": "2026-02-02",
+"s": "macos"
+},
+{
+"p": "OpenSSL 3.3",
+"f": "Réseau",
+"d": "2026-04-09",
+"s": "openssl"
+},
+{
+"p": "MySQL 8.0",
+"f": "Bases de données",
+"d": "2026-04-30",
+"s": "mysql"
+},
+{
+"p": "Node.js 20",
+"f": "Développement",
+"d": "2026-04-30",
+"s": "nodejs"
+},
+{
+"p": "Windows Server 23H2 (canal annuel)",
+"f": "Serveurs",
+"d": "2026-05-12",
+"s": "windows-server",
+"m": 1
+},
+{
+"p": "Citrix Virtual Apps 2411",
+"f": "Virtualisation",
+"d": "2026-06-03",
+"s": "citrix-vad"
+},
+{
+"p": "Veeam (Microsoft 365) 7",
+"f": "Sauvegarde",
+"d": "2026-06-28",
+"s": "veeam-backup-for-microsoft-365"
+},
+{
+"p": "MariaDB 10.6",
+"f": "Bases de données",
+"d": "2026-07-06",
+"s": "mariadb",
+"x": "2029-08-23"
+},
+{
+"p": "SQL Server 2016 SP3",
+"f": "Bases de données",
+"d": "2026-07-14",
+"s": "mssqlserver",
+"x": "2029-07-17",
+"m": 1
+},
+{
+"p": "SharePoint Server 2016 et 2019",
+"f": "Serveurs",
+"d": "2026-07-14",
+"s": "sharepoint",
+"m": 1
+},
+{
+"p": "Cisco IOS XE 17.17",
+"f": "Réseau",
+"d": "2026-07-30",
+"s": "cisco-ios-xe"
+},
+{
+"p": "Debian 11",
+"f": "Serveurs",
+"d": "2026-08-31",
+"s": "debian",
+"x": "2031-06-30"
+},
+{
+"p": "Proxmox VE 8",
+"f": "Virtualisation",
+"d": "2026-08-31",
+"s": "proxmox-ve"
+},
+{
+"p": "Veeam (Microsoft 365) 8",
+"f": "Sauvegarde",
+"d": "2026-09-03",
+"s": "veeam-backup-for-microsoft-365"
+},
+{
+"p": "OpenSSL 3.0",
+"f": "Réseau",
+"d": "2026-09-07",
+"s": "openssl"
+},
+{
+"p": "macOS 14",
+"f": "Postes",
+"d": "2026-09-14",
+"s": "macos"
+},
+{
+"p": "Cisco IOS XE 17.9",
+"f": "Réseau",
+"d": "2026-09-30",
+"s": "cisco-ios-xe"
+},
+{
+"p": "FortiOS 7.2",
+"f": "Réseau",
+"d": "2026-09-30",
+"s": "fortios"
+},
+{
+"p": "Oracle JDK 17",
+"f": "Développement",
+"d": "2026-09-30",
+"s": "oracle-jdk",
+"x": "2029-09-30"
+},
+{
+"p": "Python 3.10",
+"f": "Développement",
+"d": "2026-10-01",
+"s": "python"
+},
+{
+"p": "Office 2021",
+"f": "Postes",
+"d": "2026-10-13",
+"s": "office",
+"m": 1
+},
+{
+"p": "Windows 10 Entreprise LTSB 2016",
+"f": "Postes",
+"d": "2026-10-13",
+"s": "windows",
+"x": "2029-10-09",
+"m": 1
+},
+{
+"p": "Windows 11 24H2 Famille et Pro",
+"f": "Postes",
+"d": "2026-10-13",
+"s": "windows",
+"m": 1
+},
+{
+"p": "OpenSSL 3.4",
+"f": "Réseau",
+"d": "2026-10-22",
+"s": "openssl"
+},
+{
+"p": "Citrix Virtual Apps 2503",
+"f": "Virtualisation",
+"d": "2026-10-29",
+"s": "citrix-vad"
+},
+{
+"p": "OpenSSL 3.6",
+"f": "Réseau",
+"d": "2026-11-01",
+"s": "openssl"
+},
+{
+"p": ".NET 8 et 9",
+"f": "Développement",
+"d": "2026-11-10",
+"s": "dotnet"
+},
+{
+"p": "PowerShell 7.4 et 7.5",
+"f": "Développement",
+"d": "2026-11-10",
+"s": "powershell"
+},
+{
+"p": "Windows 11 23H2 Entreprise et Éducation",
+"f": "Postes",
+"d": "2026-11-10",
+"s": "windows",
+"m": 1
+},
+{
+"p": "PostgreSQL 14",
+"f": "Bases de données",
+"d": "2026-11-12",
+"s": "postgresql"
+},
+{
+"p": "PHP 8.2",
+"f": "Développement",
+"d": "2026-12-31",
+"s": "php"
+},
+{
+"p": ".NET Framework 4.6.2",
+"f": "Développement",
+"d": "2027-01-12",
+"s": "dotnetfx"
+},
+{
+"p": "Windows 10 Entreprise LTSC 2021",
+"f": "Postes",
+"d": "2027-01-12",
+"s": "windows",
+"x": "2030-01-08",
+"m": 1
+},
+{
+"p": "Windows Server 2016",
+"f": "Serveurs",
+"d": "2027-01-12",
+"s": "windows-server",
+"x": "2030-01-08",
+"m": 1
+},
+{
+"p": "Surface Pro 7+",
+"f": "Postes",
+"d": "2027-01-15",
+"s": "surface"
+},
+{
+"p": "Veeam Backup & Replication 12",
+"f": "Sauvegarde",
+"d": "2027-02-28",
+"s": "veeam-backup-and-replication"
+},
+{
+"p": "Zabbix 6.0",
+"f": "Réseau",
+"d": "2027-02-28",
+"s": "zabbix"
+},
+{
+"p": "Citrix Virtual Apps 2203",
+"f": "Virtualisation",
+"d": "2027-03-23",
+"s": "citrix-vad",
+"x": "2032-03-23"
+},
+{
+"p": "Apache Tomcat 9.0",
+"f": "Développement",
+"d": "2027-03-31",
+"s": "tomcat"
+},
+{
+"p": "Surface Laptop 4",
+"f": "Postes",
+"d": "2027-04-15",
+"s": "surface"
+},
+{
+"p": "Node.js 22",
+"f": "Développement",
+"d": "2027-04-30",
+"s": "nodejs"
+},
+{
+"p": "Palo Alto PAN-OS 11.2",
+"f": "Réseau",
+"d": "2027-05-02",
+"s": "pan-os"
+},
+{
+"p": "Palo Alto PAN-OS 11.1",
+"f": "Réseau",
+"d": "2027-05-03",
+"s": "pan-os"
+},
+{
+"p": "OpenSSL 4.0",
+"f": "Réseau",
+"d": "2027-05-14",
+"s": "openssl"
+},
+{
+"p": "Zabbix 7.4",
+"f": "Réseau",
+"d": "2027-05-31",
+"s": "zabbix"
+},
+{
+"p": "Ubuntu 22.04",
+"f": "Serveurs",
+"d": "2027-06-01",
+"s": "ubuntu",
+"x": "2032-04-21"
+},
+{
+"p": "Citrix Virtual Apps 2511",
+"f": "Virtualisation",
+"d": "2027-06-29",
+"s": "citrix-vad"
+},
+{
+"p": "Oracle Database 21c",
+"f": "Bases de données",
+"d": "2027-07-31",
+"s": "oracle-database"
+},
+{
+"p": "MongoDB 7.0",
+"f": "Bases de données",
+"d": "2027-08-31",
+"s": "mongodb"
+},
+{
+"p": "VMware ESXi 9.0",
+"f": "Virtualisation",
+"d": "2027-09-17",
+"s": "vmware-esxi"
+},
+{
+"p": "VMware vCenter 9.0",
+"f": "Virtualisation",
+"d": "2027-09-17",
+"s": "vmware-vcenter"
+},
+{
+"p": "Cisco IOS XE 17.12",
+"f": "Réseau",
+"d": "2027-09-30",
+"s": "cisco-ios-xe"
+},
+{
+"p": "Microsoft OpenJDK 11 et 17",
+"f": "Développement",
+"d": "2027-09-30",
+"s": "microsoft-build-of-openjdk"
+},
+{
+"p": "Surface Go 3, Laptop Studio, Pro 8 et Pro X Wi-Fi",
+"f": "Postes",
+"d": "2027-10-05",
+"s": "surface"
+},
+{
+"p": "VMware ESXi 8.0",
+"f": "Virtualisation",
+"d": "2027-10-11",
+"s": "vmware-esxi"
+},
+{
+"p": "VMware vCenter 8.0",
+"f": "Virtualisation",
+"d": "2027-10-11",
+"s": "vmware-vcenter"
+},
+{
+"p": "SQL Server 2017",
+"f": "Bases de données",
+"d": "2027-10-12",
+"s": "mssqlserver",
+"m": 1
+},
+{
+"p": "Windows 11 24H2 Entreprise et Éducation",
+"f": "Postes",
+"d": "2027-10-12",
+"s": "windows",
+"m": 1
+},
+{
+"p": "Windows 11 25H2 Famille et Pro",
+"f": "Postes",
+"d": "2027-10-12",
+"s": "windows",
+"m": 1
+},
+{
+"p": "Citrix Virtual Apps 2603",
+"f": "Virtualisation",
+"d": "2027-10-30",
+"s": "citrix-vad"
+},
+{
+"p": "Python 3.11",
+"f": "Développement",
+"d": "2027-10-31",
+"s": "python"
+},
+{
+"p": "PostgreSQL 15",
+"f": "Bases de données",
+"d": "2027-11-11",
+"s": "postgresql"
+},
+{
+"p": "OpenSSL 4.1",
+"f": "Réseau",
+"d": "2027-11-23",
+"s": "openssl"
+}
+]
+}

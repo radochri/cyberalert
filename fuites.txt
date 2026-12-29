@@ -1,0 +1,87 @@
+#maj 29/12/2026 à 13:11
+Onefield|2026-12-29|onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r|Technologie|r|||M
+TotalEnergies Belgique|2026-12-24|totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2|Industrie|c|||Nom, Prénom, Adresse e-mail, Références clients internes
+IKEA Belgique (via Yotpo)|2026-12-22|ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x|Commerce|c|935710||Nom, Pseudos, Adresse e-mail
+Carrefour Belgique|2026-12-21|carrefour-belgique-cyberattaque-fuite-donnees-carte-fidelite-mxx712i0e2rha76u9u|Commerce|c|||Nom, Prénom, Adresse postale, Date de naissance, Numéro de téléphone, Adresse e-mail, Numéro de carte de fidélité
+SPF Finances (Belgique)|2026-12-18|belgique-spf-finances-cyberattaque-fuite-donnees-600000-personnes-mxtc8fk7j2wpx9dy|Secteur public|c|600000||Noms, Prénoms, Codes postaux, Adresses de domicile, Numéros de comptes bancaires
+Adecco Belgique|2026-12-16|adecco-belgique-cyberattaque-fuite-donnees-60000-personnes-mxqljh9wy4lifpkw6l|Commerce|c|60000||Noms, Prénoms, Adresses postales, Adresses e-mail, Données d'identification, Numéros de compte bancaire, Numéros de registre national belge
+Ordre des barreaux francophones et germanophone de Belgique|2026-10-29|cyberattaque-avocats-be-fuite-donnees-122000-avocats-contacts-mvtdqn0in7s29avy7cj|Secteur public|r|10600||Nom, Prénom, Adresse e-mail, Numéro de téléphone, Adresse postale, Noms des cabinets
+Lidl (Belgique)|2026-07-11|lidl-belgique-mrgbqgxr7sq3kig2v4r|Commerce|c|||Adresse e-mail, Date de naissance, Nom, Numéro de client Lidl, Numéro de téléphone, Prénom
+XEFI Grand Lyon|2026-12-28|xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5|Technologie|r|||M
+Fédération Wallonie-Bruxelles|2026-12-28|federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g|Secteur public|c|||
+Equans Belux (via Basware)|2026-12-27|equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce|Industrie|p|||Noms d'entreprises, Coordonnées professionnelles, Adresse e-mail, Références de factures, Factures et montants, Coordonnées bancaires
+Mouvement Réformateur (MR)|2026-12-26|mouvement-reformateur-mr-piratage-fuite-donnees-belgique-my4b6wncw6rdcx4i5a|Secteur public|c|100000||Nom, Prénom, Adresse postale, Adresse e-mail, Numéro de téléphone, Numéros de compte bancaire, Documents internes
+Bemove (via Basware)|2026-12-25|bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja|Telecom / Media|c|||M
+ZenFacture|2026-12-24|zenfacture-cyberattaque-fuite-donnees-bancaires-entreprises-belgique-my1vv09g0whpjzup|Finance|r|||Entreprise, Coordonnées bancaires, Adresse e-mail professionnelle, Informations clients, Informations fournisseurs
+Samsung Benelux|2026-12-24|samsung-benelux-piratage-fuite-donnees-clients-galaxy-s25-my1mlvu97ob1bi6l8fi|Technologie|c|||Nom, Prénom, Adresse e-mail, Numéro de téléphone, Adresse de livraison, Mode de paiement, Produits achetés
+Lambin|2026-12-24|lambin-cyberattaque-fuite-donnees-comptes-clients-my1mcm9xapmtev6dlq|Commerce|c|||M
+Hello Fresh|2026-12-24|hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312|Commerce|c|||M
+IKEA France (via Yotpo)|2026-12-23|ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i|Commerce|c|||M
+Total Waste Solutions|2026-12-23|total-waste-solutions-cyberattaque-fuite-donnees-communes-belgique-my040ghiev2tuztkkk7|Commerce|c|||Nom, Prénom, Adresse postale, Date de naissance, Numéro de sécurité sociale, Carte d'identité, Adresse e-mail
+Adecco Group AG|2026-12-23|adecco-group-piratage-cyberattaque-ransomware-fuite-donnees-france-belgique-my05oszw4ls1so96rh|Commerce|r|||M
+Crosscall (via Yotpo)|2026-12-23|crosscall-cyberattaque-yotpo-fuite-donnees-clients-my0bpv1ydg9j3itprhr|Commerce|c|||M
+MyVariations (via Yotpo)|2026-12-23|myvariations-cyberattaque-fuite-donnees-clients-yotpo-my02xqkxfiaxidtk3yi|Commerce|c|||M
+OPPER|2026-12-21|opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w|Technologie|c||40 médias français|M
+bpost|2026-12-19|bpost-cyberattaque-poste-belge-services-perturbes-mxusjj5x3t2ohv4dnme|Transport|c|292001||Identité, Coordonnées personnelles, Coordonnées professionnelles, Carte d'identité
+IKEA Suisse (via Yotpo)|2026-12-22|ikea-suisse-cyberattaque-fuite-donnees-723000-clients-yotpo-mxzaz28o3p22ijyg0od|Commerce|c|723000||M
+Isoskèle (Groupe La Poste)|2026-12-22|isoskele-la-poste-cyberattaque-piratage-fuite-donnees-clients-mxz5tjm3myrnmeojxf|Telecom / Media|c||203 218 enregistrements|M
+Signpost|2026-12-22|signpost-cyberattaque-piratage-fuite-donnees-ecoles-europe-mxyzm90y8o9ave4bscr|Education|c||3 500 établissements|Nom, Prénom, Adresse e-mail, IBAN
+TADAAM|2026-12-21|tadaam-cyberattaque-fuite-donnees-clients-shopwedo-qls-belgique-mxxrqynxfrudvg0dr9f|Telecom / Media|c|||Nom, Adresse postale, Adresse e-mail
+Securex|2026-12-21|securex-cyberattaque-fuite-donnees-clients-belgique-mxxoq90tff7xvaqeg97|Finance|r||13 312 fichiers|Identité, Contrats
+Fincons Group|2026-12-21|fincons-group-cyberattaque-fuite-donnees-clients-mxxoif5f6ihsnwzylc8|Technologie|r||17 000 fichiers|M
+Argenta|2026-12-21|argenta-cyberattaque-piratage-fuite-donnees-banque-belgique-mxxcv7nyp9opd3x0wu|Finance|c||3 000 formulaires de contact|
+Fnac Darty|2026-12-21|fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp|Commerce|c|||M
+FamilyWall|2026-12-08|familywall-cyberattaque-fuite-donnees-14-millions-utilisateurs-mxf42zoppqhr61ujsk|Technologie|c|14322955||M
+Eurostar|2026-12-20|eurostar-cyberattaque-fuite-donnees-voyageurs-mxvu0jwi0nmwai30|Transport|c|||M
+Meet5|2026-12-20|meet5-cyberattaque-fuite-donnees-messages-prives-mxwawjrau5k3o3cjby|Commerce|c|||M
+Loop Earplugs (via Yotpo)|2026-12-20|loop-earplugs-cyberattaque-yotpo-fuite-donnees-clients-mxwar8rsubjy9n4da1|Commerce|c|||Nom, Prénom, Adresse e-mail, Numéro de téléphone, Références de commandes, Produits achetés
+Unigift|2026-12-20|unigift-cyberattaque-fuite-donnees-clients-cartes-cadeaux-mxv0zft4hkdr508h4kc|Commerce|c|||Noms et prénoms, Adresse e-mail, Adresse postale, Numéro de téléphone, Informations relatives aux commandes
+Institut scientifique de service public (ISSeP)|2026-12-19|issep-cyberattaque-fuite-donnees-wallonie-belgique-mxuiedhyc01jzgoka4q|Secteur public|r|||Documents
+Solidaris Brabant|2026-12-19|solidaris-brabant-cyberattaque-fuite-donnees-bancaires-mxuffqouxgyjsb2unm|Sante|c|||Noms, Prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Numéros de registre national, IBAN
+Passage du désir (via Yotpo)|2026-12-18|passage-du-desir-fuite-donnees-yotpo-mxt3sv36t5iehn9n|Commerce|c|||M
+Jacquie et Michel|2026-12-17|jacquie-michel-fuite-donnees-66000-membres-mxrd6m9aygzrr3w68dr|Telecom / Media|r||62 158 numéros de téléphone|M
+Akkodis (Groupe Adecco)|2026-12-17|adecco-akkodis-france-cyberattaque-fuite-donnees-bancaires-salaries-mxrhx6sil89x2a2tg7d|Technologie|c|||M
+Van der Valk|2026-12-17|van-der-valk-cyberattaque-fuite-donnees-reviewpro-mxrfnry73ko0izs13bx|Commerce|c|||M
+All Specialty Underwriting|2026-12-16|all-specialty-underwriting-cyberattaque-fuite-donnees-assurance-mxqflo7ikwi0ltftrb|Finance|r||10 000 documents|Documents, Contrats, Avoirs, Factures, Numéros d'identification, Adresses, Identités
+La Ligue Francophone de Football (LFFS)|2026-12-13|lffs-football-en-salle-belgique-fuite-donnees-bigleagues-mxm69v3j8auqsjidqds|Commerce|c|650000||Noms, Prénoms, Dates de naissance, Numéros de membre, Matricules des clubs
+Lighthouse|2026-12-11|lighthouse-stardekk-cyberattaque-fuite-donnees-hotels-mxitsmn541rb1tuj71l|Commerce|c|||Noms des clients, Numéros de téléphone, Adresses e-mail, Dates de séjour
+Hey!|2026-12-11|hey-orange-belgique-cyberattaque-fuite-donnees-abonnes-mxic8n7876qstf8lhw5|Telecom / Media|c|29946||Noms, Prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Dates de naissance, Numéros de registre national belge, Numéros de carte d'identité, Numéros de client, Numéros de TVA
+Appart'City|2026-12-11|appartcity-cyberattaque-fuite-donnees-reservations-clients-mxic6d4epm2re2ozub|Commerce|c|||M
+Bazaarvoice|2026-12-09|bazaarvoice-cyberattaque-fuite-donnees-hema-jbc-manor-mxgg2uep63v8xlzhat9|Commerce|c|||M
+AG Insurance|2026-12-09|ag-insurance-cyberattaque-fuite-donnees-clients-belgique-mxgfxc72tc2xes2xbf|Finance|c|||Noms des clients, Adresses postales, Adresses e-mail, Numéros de comptes bancaires, Numéros de registre national belge
+ZEB|2026-12-08|zeb-cyberattaque-fuite-donnees-france-belgique-mxerdr5eiw3ivpcfqea|Commerce|r||173 891 enregistrements|Paniers, Produits consultés, Historiques de recherche, Identifiants de session, Montants des ventes, Informations de commande et de paiement, Identifiants de campagnes publicitaires
+PointCarré|2026-12-08|pointcarre-cyberattaque-fuite-donnees-clients-mxernf5ik0gr16z745d|Commerce|r||62 889 enregistrements|Historiques de recherche, Produits consultés, Paniers, Parcours de navigation, Identifiants de session, Statistiques de vente, Parcours de commande
+Infomaniak|2026-12-04|infomaniak-cyberattaque-fuite-donnees-hebergement-web-mx9jj4pp8u8nknjb2oj|Technologie|c|||M
+Eneco|2026-11-25|fuite-donnees-eneco-belgique-iban-clients-mww3l5sd1gjun7n5fs7|Industrie|c|104886||Adresse postale, IBAN, Numéros de comptes
+Alexandre de Paris (via Arobases)|2026-11-25|fuite-donnees-alexandre-de-paris-piratage-arobases-mwwjrmysvollt2fgodc|Commerce|c||90 274 adresses e-mail|M
+Decathlon|2026-11-23|decathlon-fuite-donnees-163000-clients-commandes-livraisons-mwsnl2jcqpydbdbuhw|Commerce|c|163646||M
+Omnicasa|2026-11-08|fuite-donnees-omnicasa-465000-emails-logiciel-immobilier-belgique-mw803aa86ora2wgn4r9|Commerce|r||4 770 639 lignes de données|Adresse e-mail, Coordonnées téléphoniques, Adresse postale, Prénom, Nom
+Association Francophone de Tennis de Table (AFTT)|2026-11-02|aftt-belgique-fuite-donnees-11712-licencies-tennis-table-mvzsrnxk35tj4f3wisj|Secteur public|r|11712||Nom, Prénom, Numéros individuels de licence, Catégorie sportive, Classements, Affiliation
+Institut de Médecine Tropicale d'Anvers|2026-11-01|belgique-institut-medecine-tropicale-anvers-cyberattaque-2300-personnes-mvxl597yo144e46lfj|Sante|c|2300||Données médicales et de santé, Données personnelles identifiantes, Données de recherche scientifique, Données pseudonymisées
+Zone de secours Hainaut-Est (ZOHE)|2026-10-31|zohe-zone-secours-hainaut-est-belgique-fuite-donnees-mvwkwpu250s39frwzvg|Secteur public|r|3500||Adresse e-mail, Numéro de téléphone, Noms de documents, Noms et références associés à des personnes
+Service public fédéral Finances (SPF Finances)|2026-10-28|belgique-cyberattaque-ministere-finances-myminfin-fuite-donnees-mvsmhff1or8rv1qbcab|Secteur public|c|||
+FootballMinigames|2026-10-25|piratage-footballminigames-fuite-donnees-22074-utilisateurs-mvnivky1qjwaoqm62xh|Commerce|r|22074||M
+King Jouet|2026-10-20|king-jouet-fuite-de-donnees-195715-clients-octobre-2026-mvh2wz4eji7ew5cohhq|Commerce|c|195714||M|18 545 fiches
+Association francophone de padel (AFPAdel)|2026-10-20|afpadel-fuite-de-donnees-10226-joueurs-padel-belgique-mvgxh2pryxyvw87o0t|Commerce|c|10226||Nom, Prénom, Adresse e-mail, Prix des licences
+Zabun|2026-10-17|zabun-mvcsriubldgv96x1ky|Commerce|r|892288||Nom, Prénom, Adresse e-mail, Numéro de téléphone, Adresse postale, Dates et horaires de visites, Commentaires, Demandes de renseignements, Rendez-vous
+Armurerie-Gilles|2026-10-17|armurerie-gilles-mvcrsfogau96hs5ci5|Commerce|r|35303||M
+SKIF Belgium (Fédération belge de karaté)|2026-10-09|skif-belgium-f-d-ration-belge-de-karat-mv0emtc43pd3ulth9wa|Commerce|r|8840||Nom, Prénom, Date de naissance, Adresse postale, Adresse e-mail, Clubs de karaté de rattachement, Grades sportifs
+Fédération Belge de Taekwondo|2026-10-04|f-d-ration-belge-de-taekwondo-muu0b20duvxzilati3|Secteur public|r|53580||Noms et prénoms, Adresse e-mail, Adresse postale, Certificat médical, Date de naissance, Factures, IBAN, Mots de passe hachés, Numéro de membre, Numéro de téléphone
+NaturaBuy|2026-10-03|naturabuy-murj0vegw4dz8ukhqva|Commerce|r|1428331||M
+Belnet|2026-09-30|belnet-munsqkj0sc95q8fxu2r|Education|c|||Contenu des messages, Adresse e-mail, Pièces jointes
+JIMS|2026-09-22|jims-mucy4j69k4im0qnlul|Commerce|c|150001||Adresse e-mail, Adresse postale, Date de naissance, IBAN, Nom, Prénom
+Fédération flamande de judo|2026-09-28|f-d-ration-flamande-de-judo-mulg7iicslkivaezmf9|Secteur public|r|98495||Noms et prénoms, IBAN, Adresse e-mail, Adresse postale, Date de naissance, Numéro de téléphone
+Twizzit|2026-09-23|twizzit-mud9l0fmn55odchtxul|Education|r|1532888||Adresse e-mail, Club ou organisation d'appartenance, Nom, Photo de profil, Prénom
+Fédération francophone de Gymnastique|2026-09-13|f-d-ration-francophone-de-gymnastique-mu038ez5nh94acseflc|Secteur public|c|209818||Licence, Téléphone, Nom, Prénom, Code postal, Localité, Adresse e-mail, Adresse postale, Date de naissance, Factures
+Armurerie Lavaux (FFTIR / SIA)|2026-09-18|armurerie-lavaux-fftir-sia-mu4veintm4jse4e4ix|Commerce|c|120158||M|4 670 personnes
+Collège Saint-Michel|2026-09-04|coll-ge-saint-michel-mtm6uc3fmrq1uwb2e|Education|r|||Adresse e-mail, Prénom, Nom
+Xplor Resamania|2026-08-21|xplor-resamania-ms9zix0ogp9u7xkgvu5|Technologie|c|5273884||M|15 626
+BeTrail|2026-07-13|betrail-mrjg7g6l0wz25c70v7k|Commerce|r|2831633||M|135 988 profils
+PixartPrinting|2026-07-07|pixartprinting-mrb09nn9jjqczzjou2j|Commerce|r|141467||M|2 136 (francophones)
+SDEZ|2026-07-01|sdez-mr2hrx3evyjq2xeilk|Industrie|r|||M
+Whise|2026-06-22|whise-mqphbhzjr5t0bskvyho|Technologie|r|35000000||Adresse IP, Adresse e-mail, Nom, Numéro de téléphone, Prénom
+Carvivo|2026-06-03|carvivo-mpyafsmluq35fmz27g|Technologie|c|15000000||M
+Mano Mano|2026-05-27|mano-mano-mpol39hmgql0xw2y2e|Commerce|r|80000||M
+RTL Group (M6)|2026-02-18|rtl-group-m6-mlsfhwfxrqdo4svzmi||r|27000||M
+L'Orange Bleue Fitness Club|2026-01-06|l-orange-bleue-fitness-club-468e4700b9f4||r|||M
+O'Tacos|2026-01-27|o-tacos-070e61496a4f||r|10000000||M

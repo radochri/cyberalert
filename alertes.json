@@ -1,0 +1,10 @@
+[
+{"r": "CERTFR-2026-ALE-025", "d": "2026-12-24", "t": "Multiples vulnérabilités dans les produits Papercut"},
+{"r": "CERTFR-2026-ALE-024", "d": "2026-12-18", "t": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000"},
+{"r": "CERTFR-2026-ALE-023", "d": "2026-12-17", "t": "Vulnérabilité dans Cisco ASA et FTD"},
+{"r": "CERTFR-2026-ALE-022", "d": "2026-12-10", "t": "Vulnérabilité dans Cisco Secure Email Gateway"},
+{"r": "CERTFR-2026-ALE-021", "d": "2026-12-09", "t": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer"},
+{"r": "CERTFR-2026-ALE-020", "d": "2026-12-09", "t": "Multiples vulnérabilités dans Microsoft .NET et Windows IIS"},
+{"r": "CERTFR-2026-ALE-019", "d": "2026-12-07", "t": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM"},
+{"r": "CERTFR-2026-ALE-018", "d": "2026-12-02", "t": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance"}
+]
