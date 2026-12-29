@@ -1,4 +1,4 @@
-# 🕵️ CyberAlert
+# CyberAlert.be
 
 Écran d'information à cinq vues, dérivé de [CyberWatch](https://github.com/radochri/artefact). Page statique, sans installation.
 Adresse : `https://radochri.github.io/cyberalert/`
