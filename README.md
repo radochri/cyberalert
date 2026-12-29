@@ -32,7 +32,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
-| Phishing | `phishing.txt` | GitHub Actions, toutes les 3 heures (`outils/maj_phishing.py`, flux RSS de Safeonweb et de la Police fédérale) ; ajouts à la main possibles |
+| Phishing | `phishing.txt` | GitHub Actions, toutes les 3 heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
 La page relit ces fichiers toutes les 10 minutes. Chaque mise à jour de `fuites.txt` lance aussi l'actualisation CVE

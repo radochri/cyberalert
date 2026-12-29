@@ -35,7 +35,7 @@ jobs:
             && git clone -q --depth 1 https://github.com/endoflife-date/endoflife.date /tmp/eol \
             && python3 outils/maj_echeances.py /tmp/eol \
             || echo "::warning::Fins de support non actualisées"
-      - name: Phishing (Safeonweb, Police fédérale)
+      - name: Phishing (Safeonweb)
         run: python3 outils/maj_phishing.py || echo "::warning::Phishing non actualisé"
       - name: Enregistrer
         run: |

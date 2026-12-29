@@ -1,6 +1,7 @@
 """Campagnes de phishing en Belgique : python3 outils/maj_phishing.py  ->  phishing.txt
 
-Sources : flux RSS publics de Safeonweb (FR, NL, EN) et de la Police fédérale (FR).
+Source : flux RSS publics de Safeonweb (FR, NL, EN).
+Le flux de la Police fédérale refuse les accès depuis GitHub (constaté le 29/12/2026) : ses alertes s'ajoutent à la main.
 Ligne : date|nom utilisé|canal|scénario|thème|source|lien|titre anglais|titre néerlandais (les deux derniers facultatifs)
 Le script ajoute des lignes ou précise un lien ; il n'en supprime jamais et ne modifie pas un texte rédigé à la main.
 """
@@ -14,13 +15,11 @@ from zoneinfo import ZoneInfo
 
 FICHIER = "phishing.txt"
 SAFE = "https://safeonweb.be/{}/rss"
-POLICE = "https://www.police.be/5998/fr/actualites.rss"
 AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"
 
 ARNAQUE = r"\bfaux\b|\bfausses?\b|arnaqu|escro[cq]|fraud|phishing|hame[çc]onn|smishing|quishing|usurp|imit(?:er|ent|e)\b|pi[èe]ge|suspects?\b"
 # Bilans, campagnes de sensibilisation et enquêtes judiciaires : ce ne sont pas des campagnes de phishing
 EXCLUS = r"centre pour la cybers|\bCCB\b|campagne|millions? de|statisti|liste des|arrest|arrêt[ée]|interpell|condamn|démantel|perquisition|enquête|procès|podcast|webinaire"
-ALERTE = r"attention|gare aux?|méfi|vigilan|avertissement|mise en garde|messages?|mails?|\bsms\b|appels?|phishing|arnaque"
 
 # Premier motif trouvé dans le titre, puis dans le résumé
 NOMS = [
@@ -69,9 +68,6 @@ def titre(t):
 
 
 def jour(brut):
-    m = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", brut)  # Police : « Mar 29.12.2026 - 13:42 »
-    if m:
-        return f"{m[3]}-{m[2]}-{m[1]}"
     return datetime.strptime(brut.strip(), "%a, %d %b %Y %H:%M:%S %z").astimezone(ZoneInfo("Europe/Brussels")).strftime("%Y-%m-%d")
 
 
@@ -98,17 +94,14 @@ def premier(regles, *textes, defaut):
     return defaut
 
 
-def retenu(x, police):
-    t = x["t"]
-    if not re.search(ARNAQUE, t, re.I) or re.search(EXCLUS, t, re.I):
-        return False
-    return not police or bool(re.search(ALERTE, t, re.I))
+def retenu(t):
+    return bool(re.search(ARNAQUE, t, re.I)) and not re.search(EXCLUS, t, re.I)
 
 
-def ligne(x, source, autres):
+def ligne(x, autres):
     canaux = [n for n, m in CANAUX if re.search(m, x["t"] + " " + x["r"], re.I)][:2]
     champs = [x["j"], premier(NOMS, x["t"], x["r"], defaut="Non précisé"), " et ".join(canaux) or "Non précisé", titre(x["t"]),
-              premier(THEMES, x["t"], x["r"], defaut="Autre"), source, x["u"]]
+              premier(THEMES, x["t"], x["r"], defaut="Autre"), "Safeonweb", x["u"]]
     # Même date de publication à la seconde près : même article dans l'autre langue
     trad = [[titre(a["t"]) for a in liste if a["p"] == x["p"]] for liste in autres]
     if any(len(t) == 1 for t in trad):
@@ -116,23 +109,22 @@ def ligne(x, source, autres):
     return "|".join(champs)
 
 
-def fusionner(actuel, safe, police):
+def fusionner(actuel, safe):
     lignes = [l for l in actuel.strip().split("\n") if l and not l.startswith("#")]
     ajouts = 0
     fr, en, nl = safe
-    for x, source, autres in [(x, "Safeonweb", (en, nl)) for x in fr if retenu(x, False)] + [(x, "Police fédérale", ()) for x in police if retenu(x, True)]:
-        hote = "https://safeonweb.be/" if source == "Safeonweb" else "https://www.police.be/"
-        if not re.match(re.escape(hote) + r"[^\s|<>\"]+$", x["u"]) or any(x["u"] == l.split("|")[6] for l in lignes):
+    for x in fr:
+        if not retenu(x["t"]) or not re.match(r"https://safeonweb\.be/[^\s|<>\"]+$", x["u"]) or any(x["u"] == l.split("|")[6] for l in lignes):
             continue
-        # Déjà saisi à la main pour ce jour et cette source : seul un lien général est précisé
-        memes = [n for n, l in enumerate(lignes) if l.split("|")[0] == x["j"] and l.split("|")[5] == source and "/fr/actualite/" not in l.split("|")[6]]
+        # Déjà saisi à la main pour ce jour : seul un lien général est précisé
+        memes = [n for n, l in enumerate(lignes) if l.split("|")[0] == x["j"] and l.split("|")[5] == "Safeonweb" and "/fr/actualite/" not in l.split("|")[6]]
         if memes:
             c = lignes[memes[0]].split("|")
             if c[6].rstrip("/") == "https://safeonweb.be/en/news":
                 c[6] = x["u"]
                 lignes[memes[0]] = "|".join(c)
             continue
-        lignes.append(ligne(x, source, autres))
+        lignes.append(ligne(x, (en, nl)))
         ajouts += 1
     lignes.sort(key=lambda l: l[:10], reverse=True)
     return lignes, ajouts
@@ -151,16 +143,11 @@ def main():
         except (OSError, ValueError, ET.ParseError) as e:
             print(f"::warning::{e}")
             safe.append([])
-    try:
-        police = lire(POLICE)
-    except (OSError, ValueError, ET.ParseError) as e:
-        print(f"::warning::{e}")
-        police = []
-    lignes, ajouts = fusionner(open(FICHIER, encoding="utf-8").read(), safe, police)
+    lignes, ajouts = fusionner(open(FICHIER, encoding="utf-8").read(), safe)
     maj = datetime.now(ZoneInfo("Europe/Brussels")).strftime("%d/%m/%Y à %H:%M")
     with open(FICHIER, "w", encoding="utf-8") as f:
         f.write(f"#maj {maj}\n" + "\n".join(lignes) + "\n")
-    print(f"{ajouts} campagne(s) ajoutée(s), {len(lignes)} au total ; Safeonweb {len(safe[0])}, police {len(police)} articles lus")
+    print(f"{ajouts} campagne(s) ajoutée(s), {len(lignes)} au total ; {len(safe[0])} articles lus")
 
 
 if __name__ == "__main__":
