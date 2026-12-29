@@ -40,3 +40,12 @@ La page relit ces fichiers toutes les 10 minutes. La « prochaine mise à jour �
 Liste complète des sources, par catégorie : [`sources_flux.txt`](sources_flux.txt).
 
 Le nombre de vues vient du service gratuit Abacus (`abacus.jasoncameron.dev`), compteur `cyberalert.be/vues` : une fois par onglet ouvert, toutes langues et rubriques confondues.
+
+## Licence
+
+Code : © 2026 Christophe Radoux, licence [GPL-3.0](LICENSE). Vous pouvez l'utiliser, le modifier et le diffuser ;
+une version modifiée que vous diffusez doit rester sous GPL-3.0, avec son code source.
+
+Cette licence ne couvre pas les données : elles restent soumises aux conditions de leurs sources (`sources_flux.txt`).
+
+Codage réalisé par Claude (Anthropic), à partir des demandes et des sources de Christophe Radoux.
