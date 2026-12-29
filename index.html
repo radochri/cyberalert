@@ -138,7 +138,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </header>
 <div id="app" class="app">
 <section id="dash" class="dash">
-<div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours.</p></div>
+<div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>.</p></div>
 <div class="figs" id="figs"></div>
 <div class="two"><div><h2>Incidents par mois</h2><div id="months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="crits" style="--w:8.2rem"></div></div></div>
 <div><h2>Secteurs touchés</h2><div id="secs"></div></div>
@@ -157,7 +157,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="c-app" class="app cv" hidden>
 <section id="c-dash" class="dash">
-<div><p data-t="c">Vulnérabilités (CVE) à traiter en priorité. Sources : NVD, CISA KEV, EPSS et CERT-FR. Vérifié le <span id="c-maj">…</span>. Date en rouge : moins de 3 jours.</p></div>
+<div><p data-t="c">Vulnérabilités (CVE) à traiter en priorité. Sources : NVD, CISA KEV, EPSS et CERT-FR. Vérifié le <span id="c-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="c">…</span>.</p></div>
 <div class="figs" id="c-figs"></div>
 <div class="two"><div><h2>CVE suivies par semaine</h2><div id="c-weeks" style="--w:6.6rem"></div></div><div><h2>Gravité sur 30 jours</h2><div id="c-levels" style="--w:5.6rem"></div></div></div>
 <div><h2>Produits les plus touchés (CVSS 7 et plus, 30 jours)</h2><div id="c-tops" style="--w:15rem"></div></div>
@@ -188,7 +188,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="e-app" class="app ec" hidden>
 <section class="dash">
-<div><p data-t="e">Fins de support : 12 derniers et 12 prochains mois. Source : <a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>. Vérifié le <span id="e-maj">…</span>.</p></div>
+<div><p data-t="e">Fins de support : 12 derniers et 12 prochains mois. Source : <a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>. Vérifié le <span id="e-maj">…</span>. Prochaine mise à jour prévue vers <span data-n="e">…</span>.</p></div>
 <div class="figs" id="e-figs"></div>
 <div><h2>Prochain Patch Tuesday (Microsoft)</h2><div class="pt" id="e-pt"></div></div>
 <div class="two"><div><h2>Fins à venir par mois</h2><div id="e-mois" style="--w:5.4rem"></div></div><div><h2>Hors support par famille</h2><div id="e-fam" style="--w:8.6rem"></div></div></div>
@@ -206,7 +206,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="h-app" class="app ph" hidden>
 <section class="dash">
-<div><p data-t="h">Phishing et faux messages signalés en Belgique. Sources : Safeonweb, police et presse. Vérifié le <span id="h-maj">…</span>. Date en rouge : moins de 7 jours.</p></div>
+<div><p data-t="h">Phishing et faux messages signalés en Belgique. Sources : Safeonweb, police et presse. Vérifié le <span id="h-maj">…</span>. Date en rouge : moins de 7 jours. Prochaine mise à jour prévue vers <span data-n="h">…</span>.</p></div>
 <div class="figs" id="h-figs"></div>
 <div><h2>Les bons réflexes</h2><ol><li>Ne cliquez pas : ouvrez vous-même le site ou l'application officielle.</li><li>Ne donnez jamais un code PIN et refusez toute demande itsme imprévue.</li><li>Au moindre doute au téléphone, raccrochez et rappelez le numéro officiel.</li></ol></div>
 <div><h2>Signaler ou réagir</h2><div class="cs"><span data-t="s1">Message suspect : <b>suspect@safeonweb.be</b></span><span data-t="s2">Autre fraude en ligne : <b>fraud.safeonweb.be</b></span><span data-t="s3">Données bancaires transmises : votre banque et Card Stop, <b>078 170 170</b></span><span>Message reçu au travail : prévenez aussi le service informatique</span></div></div>
@@ -227,7 +227,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=3"></script>
+<script src="langues.js?v=4"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -253,6 +253,11 @@ document.querySelectorAll('#lang button').forEach(b=>{b.setAttribute('aria-press
  const u=new URL(location.href);u.searchParams.set('lang',b.dataset.l);if(T.mode!=='a')u.hash=Object.keys(H).find(h=>H[h]===T.mode);else if(H[u.hash])u.hash='';location.replace(u.href)})});
 T.boot=()=>{let p='t';try{p=localStorage.getItem('cyberalertProfil')||p}catch(e){}prof(P[p]?p:'t');hash();addEventListener('hashchange',hash)};
 return T})();
+/* Prochaine mise à jour : premier départ GitHub (h:17 ou h:47, voir actualisation.yml) où les données sont assez anciennes. */
+const MAJ={};const suite=()=>{const D={f:[MAJ.f,24e5],c:[MAJ.c,9e6],e:[MAJ.c||MAJ.e,9e6],h:[MAJ.c||MAJ.h,9e6]};
+document.querySelectorAll('[data-n]').forEach(s=>{const [m,a]=D[s.dataset.n];if(!m)return;const d=new Date(Math.max(Date.now(),m+a)+6e4);d.setSeconds(0,0);while(d.getMinutes()%30!==17)d.setMinutes(d.getMinutes()+1);
+const v=d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});if(s.textContent!==v)s.textContent=v})};
+const dateMaj=s=>{const m=s.match(/(\d+)\/(\d+)\/(\d+) à (\d+):(\d+)/);return m?+new Date(m[3],m[2]-1,m[1],m[4],m[5]):0};setInterval(suite,3e4);
 const lire=(f,type)=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r[type]()});
 </script>
 <script>
@@ -271,7 +276,7 @@ const dash=()=>{
 $('figs').innerHTML=[[B.filter(x=>age(x)<7).length,'en 7 jours','hot'],[B.length,'incidents'],[B.filter(x=>x.st==='c').length,'confirmés'],[B.filter(x=>x.crit).length,'critiques']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('')};
 const apply=text=>{
 const lines=text.trim().split('\n'),head=lines[0].startsWith('#maj ')?lines.shift().slice(5):'';if(lines.length<5)throw Error('vide');
-D=parse(lines);B=D.filter(x=>!x.m);$('maj').textContent=head;
+D=parse(lines);B=D.filter(x=>!x.m);$('maj').textContent=head;MAJ.f=dateMaj(head);suite();
 const M={},S={};B.forEach(x=>{const k=x.d.slice(0,7);M[k]=(M[k]||0)+1;S[x.sec]=(S[x.sec]||0)+1});
 const [Y,N]=Object.keys(M).sort().pop().split('-').map(Number),ks=[];
 for(let i=0;i<7;i++){const d=new Date(Y,N-1-i,1),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');ks.push([d.toLocaleDateString(LOC,{month:'short',year:'numeric'}),M[k]||0,i===0])}
@@ -322,7 +327,7 @@ let D=[],X,A,SC=[];const sum=L=>L.reduce((s,x)=>s+(x.n||1),0);
 const dash=()=>{
  $('maj').textContent=X.maj;$('maj').className=Date.now()-X.maj_ms>864e5?'old':'';
  $('figs').innerHTML=[[D.filter(x=>x.s==='x'&&age(x.d)<7).length,'exploitées, 7 jours','hot'],[D.filter(x=>x.s==='x').length,'exploitées, 30 jours'],[(X.gravites.find(g=>g[0]==='Critique')||[0,0])[1],'critiques, 30 jours'],[A?A.length:'–','alertes CERT-FR']].map(([n,l,c])=>`<div class="${c||''}"><b>${n==='–'?n:nf(n)}</b><span>${l}</span></div>`).join('')};
-const apply=(x,a)=>{if(!Array.isArray(x.lignes))throw Error('format');X=x;A=a;D=x.lignes;
+const apply=(x,a)=>{if(!Array.isArray(x.lignes))throw Error('format');X=x;A=a;D=x.lignes;MAJ.c=x.maj_ms;suite();
 $('np').textContent=nf(X.produits);
 bars('weeks',X.semaines.map(([a,b,n])=>[dm(a)+' – '+dm(b),n]));
 bars('levels',X.gravites.map(([a,n],i)=>[a,n,i===0]));
@@ -395,7 +400,7 @@ const run=async()=>{
  const bad=R.concat(T,F).filter(r=>r.l>0).length,ko=R.filter(r=>r.l<0).length,off=ko===R.length;
  const all=R.concat(T,F),big=all.filter(r=>r.l===2).length,seen=all.filter(r=>r.l>=0).length;
  $('sum').innerHTML=[[off?'?':bad,bad>1?'perturbés':'perturbé',big?'hot':bad?'mid':''],[off?'?':big,big>1?'pannes majeures':'panne majeure'],[seen-bad,'sans incident'],[all.length-seen,all.length-seen>1?'sources muettes':'source muette']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('');
- $('t').textContent='Vérifié à '+new Date().toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'})+' puis toutes les 2 minutes';
+ {const h=x=>new Date(Date.now()+x).toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});$('t').textContent='Vérifié à '+h(0)+'. Prochaine mise à jour vers '+h(12e4)};
  const tile=r=>{let b='';if(!r.p)for(let i=q-95;i<=q;i++){const v=H[r.n][i];b+=`<i${v===undefined?'':' class="h'+v+'"'}></i>`}
  return`<div class="s ${r.l<0?'x':'l'+r.l}"><strong>${esc(r.n)}</strong><span class="st">${r.x||(r.l<0?'Source injoignable':TX[r.l])}</span><small title="${esc(r.d)}">${esc(r.d)}</small>${r.p?'':'<div class="h">'+b+'</div>'}</div>`};
  const by=(a,b)=>b.l-a.l||a.n.localeCompare(b.n,'fr');R.sort(by);
@@ -458,7 +463,7 @@ addEventListener('keydown',e=>{if(TV.view!=='e'||/INPUT|SELECT/.test(e.target.ta
 addEventListener('resize',()=>{if(TV.view==='e'&&X)draw()});
 setInterval(()=>{if(X&&TV.view==='e'&&run&&innerWidth>=1100&&Date.now()-at>=15000){if(pg+1>=pages&&TV.end('e'))return;go(1)}},1000);
 $('full').addEventListener('click',()=>{const e=document.documentElement;try{const p=document.fullscreenElement?document.exitFullscreen():e.requestFullscreen();if(p)p.catch(()=>{$('full').textContent='Utilisez F11'})}catch(_){$('full').textContent='Utilisez F11'}});
-const go0=()=>lire('echeances.json','json').then(x=>{if(!Array.isArray(x.lignes))throw Error('format');X=x;if(!TV.has('e'))TV.add('e',()=>{dash();reset()});else if(TV.view==='e'){dash();draw()}}).catch(()=>{if(!X)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
+const go0=()=>lire('echeances.json','json').then(x=>{if(!Array.isArray(x.lignes))throw Error('format');X=x;MAJ.e=x.maj_ms;suite();if(!TV.has('e'))TV.add('e',()=>{dash();reset()});else if(TV.view==='e'){dash();draw()}}).catch(()=>{if(!X)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
 go0();setInterval(go0,6e5);
 }
 </script>
@@ -472,7 +477,7 @@ const tot=f=>{const S={};D.forEach(x=>f(x).forEach(k=>S[k]=(S[k]||0)+1));return 
 let D=[],pages=1,pg=0,run=true,at=Date.now();
 const apply=text=>{const L=text.trim().split('\n'),head=L[0].startsWith('#maj ')?L.shift().slice(5):'';
  const N=L.map(l=>{const [d,o,c,s0,k,src,u,en,nl]=l.split('|'),s={en,nl}[LANGUE]||s0;return{d,o,c,s,k,src,u}}).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x.d)&&/^https:\/\//.test(x.u));if(!N.length)throw Error('vide');
- D=N.sort((a,b)=>b.d.localeCompare(a.d));$('maj').textContent=head;
+ D=N.sort((a,b)=>b.d.localeCompare(a.d));$('maj').textContent=head;MAJ.h=dateMaj(head);suite();
  const m=head.match(/(\d+)\/(\d+)\/(\d+)/);$('maj').className=m&&age(m[3]+'-'+m[2]+'-'+m[1])>2?'old':'';
  bars('can',tot(can).slice(0,6));bars('cat',tot(x=>[x.k]).slice(0,6));
  const kept=$('c').value;$('c').length=1;tot(can).forEach(([k])=>$('c').add(new Option(k,k)));$('c').value=kept;if($('c').selectedIndex<0)$('c').value=''};
