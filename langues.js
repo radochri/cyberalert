@@ -312,6 +312,20 @@ Service public|Public service|Overheidsdienst
 Voyage|Travel|Reizen
 Police fédérale|Federal Police|Federale Politie
 Police locale|Local police|Lokale politie
+Mutualités|Health insurance funds|Ziekenfondsen
+Banques|Banks|Banken
+Police|Police|Politie
+Amendes routières|Traffic fines|Verkeersboetes
+Offres d'investissement|Investment offers|Beleggingsaanbiedingen
+Offres d'emploi|Job offers|Jobaanbiedingen
+Boutiques en ligne|Online shops|Webshops
+Fournisseurs d'énergie|Energy suppliers|Energieleveranciers
+Bornes et parkings|Charging points and car parks|Laadpalen en parkings
+SPF Économie|FPS Economy|FOD Economie
+SPF Justice|FPS Justice|FOD Justitie
+ONSS|NSSO|RSZ
+SNCB|SNCB/NMBS|NMBS
+QR code|QR code|QR-code
 Banques et opérateurs télécom|Banks and telecom operators|Banken en telecomoperatoren
 Boutiques de climatiseurs|Air conditioner shops|Webshops voor airco's
 Concours de vote|Voting contests|Stemwedstrijden
@@ -410,6 +424,7 @@ const R=[
 [/^Jusqu'au (.+)$/,m=>['Until ','Tot '][k]+m[1]],
 [/^Belgique : (.+)$/,m=>['Belgium: ','België: '][k]+t(m[1])],
 [/^Anomalie : (.+)$/,m=>['Anomaly: ','Afwijking: '][k]+m[1]],
+[/^((?:E-mail|SMS|WhatsApp|Téléphone|Site web|QR code|Réseaux sociaux)) et (E-mail|SMS|WhatsApp|Téléphone|Site web|QR code|Réseaux sociaux)$/,m=>t(m[1])+ET+t(m[2])],
 [/^page (\d+\/\d+)$/,m=>['page ','pagina '][k]+m[1]],
 [/^([\d\s.,]+) CVE$/,m=>m[1]+[' CVEs'," CVE's"][k]],
 [/^(.+) \((\d+)\)$/,m=>D.has(m[1])?D.get(m[1])+' ('+m[2]+')':undefined],

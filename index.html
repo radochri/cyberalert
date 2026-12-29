@@ -227,7 +227,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=2"></script>
+<script src="langues.js?v=3"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -471,7 +471,7 @@ const bars=(id,L)=>{const mx=Math.max(1,...L.map(l=>l[1]));$(id).innerHTML=L.map
 const tot=f=>{const S={};D.forEach(x=>f(x).forEach(k=>S[k]=(S[k]||0)+1));return Object.entries(S).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'fr'))},can=x=>x.c.split(' et ');
 let D=[],pages=1,pg=0,run=true,at=Date.now();
 const apply=text=>{const L=text.trim().split('\n'),head=L[0].startsWith('#maj ')?L.shift().slice(5):'';
- const N=L.map(l=>{const [d,o,c,s,k,src,u]=l.split('|');return{d,o,c,s,k,src,u}}).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x.d)&&/^https:\/\//.test(x.u));if(!N.length)throw Error('vide');
+ const N=L.map(l=>{const [d,o,c,s0,k,src,u,en,nl]=l.split('|'),s={en,nl}[LANGUE]||s0;return{d,o,c,s,k,src,u}}).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x.d)&&/^https:\/\//.test(x.u));if(!N.length)throw Error('vide');
  D=N.sort((a,b)=>b.d.localeCompare(a.d));$('maj').textContent=head;
  const m=head.match(/(\d+)\/(\d+)\/(\d+)/);$('maj').className=m&&age(m[3]+'-'+m[2]+'-'+m[1])>2?'old':'';
  bars('can',tot(can).slice(0,6));bars('cat',tot(x=>[x.k]).slice(0,6));

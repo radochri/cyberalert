@@ -1,4 +1,4 @@
-name: Actualisation CVE, alertes et échéances
+name: Actualisation CVE, alertes, échéances et phishing
 on:
   schedule:
     - cron: "23 */3 * * *"
@@ -35,13 +35,14 @@ jobs:
             && git clone -q --depth 1 https://github.com/endoflife-date/endoflife.date /tmp/eol \
             && python3 outils/maj_echeances.py /tmp/eol \
             || echo "::warning::Fins de support non actualisées"
+      - name: Phishing (Safeonweb, Police fédérale)
+        run: python3 outils/maj_phishing.py || echo "::warning::Phishing non actualisé"
       - name: Enregistrer
-        if: steps.age.outputs.recent == '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cve.json alertes.json echeances.json
+          git add cve.json alertes.json echeances.json phishing.txt
           git diff --cached --quiet && exit 0
-          git commit -m "Actualisation CVE, alertes et échéances"
+          git commit -m "Actualisation CVE, alertes, échéances et phishing"
           git pull --rebase
           git push
