@@ -1,0 +1,116 @@
+CyberAlert.be - Sources et flux par catégorie
+Dépôt : https://github.com/radochri/cyberalert
+Mis à jour le 29/12/2026
+
+Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vérifié le » de chaque page fait foi.
+
+
+=== FUITES (toutes les heures) ===
+
+[Flux RSS]
+- FrenchBreaches     https://frenchbreaches.com/feed.xml
+  Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
+
+
+=== PHISHING (toutes les 3 heures) ===
+
+[Flux RSS]
+- Safeonweb FR       https://safeonweb.be/fr/rss
+- Safeonweb NL       https://safeonweb.be/nl/rss
+- Safeonweb EN       https://safeonweb.be/en/rss
+
+[Ajouts à la main, sans lecture automatique]
+- Police fédérale    https://www.police.be/5998/fr/actualites
+  Son flux https://www.police.be/5998/fr/actualites.rss refuse l'accès depuis GitHub.
+- Police locale      https://www.police.be/5305/actualites
+- L'Informatique     https://www.linformatique.org
+- RTBF               https://www.rtbf.be
+- Soirmag            https://1001rss.com (agrégateur)
+
+[Texte fixe : appels frauduleux, 1er semestre 2026]
+- IBPT               https://www.ibpt.be/consommateurs/telephonie-internet-tv/fraudes-dans-les-telecoms
+
+
+=== CVE (toutes les 3 heures) ===
+
+[Fichiers de données]
+- NVD (fkie-cad)     https://github.com/fkie-cad/nvd-json-data-feeds
+- CISA KEV           https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.csv
+- EPSS               https://github.com/empiricalsec/epss_scores
+
+[Flux RSS]
+- CERT-FR, alertes   https://cert.cyber.gouv.fr/alerte/feed/
+  Détail de chaque alerte : https://cert.cyber.gouv.fr/alerte/REFERENCE/json/
+
+
+=== ÉCHÉANCES (toutes les 3 heures) ===
+
+[Dépôt de données]
+- endoflife.date     https://github.com/endoflife-date/endoflife.date
+
+
+=== PANNES (toutes les 2 minutes, depuis le navigateur du visiteur) ===
+
+[Internet en Belgique]
+- GeoCables          https://geocables.com/badge/be.svg
+
+[Services professionnels, état officiel : adresse + /api/v2/status.json]
+- Cloudflare         https://www.cloudflarestatus.com
+- GitHub             https://www.githubstatus.com
+- OpenAI             https://status.openai.com
+- Claude             https://status.claude.com
+- Dropbox            https://status.dropbox.com
+- Atlassian          https://status.atlassian.com
+- Zoom               https://www.zoomstatus.com
+- TeamViewer         https://status.teamviewer.com
+- Duo                https://status.duo.com
+- Box                https://status.box.com
+- Notion             https://www.notion-status.com
+- Canva              https://www.canvastatus.com
+- Figma              https://status.figma.com
+- DigiCert           https://status.digicert.com
+- OVHcloud Web       https://web-cloud.status-ovhcloud.com
+
+[Services professionnels, état officiel : autres formats]
+- Slack              https://slack-status.com/api/v2.0.0/current
+- Google Workspace   https://www.google.com/appsstatus/dashboard/incidents.json
+- Google Cloud       https://status.cloud.google.com/incidents.json
+
+[Grand public, état officiel : adresse + /api/v2/status.json]
+- Discord            https://discordstatus.com
+- Epic Games         https://status.epicgames.com
+- LinkedIn           https://www.linkedin-status.com
+- Reddit             https://www.redditstatus.com
+- Twitch             https://status.twitch.com
+- WeTransfer         https://status.wetransfer.com
+- Wikipédia          https://www.wikimediastatus.net
+
+[Grand public, simple test d'accès]
+- Messenger          https://www.messenger.com/favicon.ico
+- Instagram          https://www.instagram.com/favicon.ico
+- Facebook           https://www.facebook.com/favicon.ico
+- WhatsApp           https://web.whatsapp.com/favicon.ico
+- TikTok             https://www.tiktok.com/favicon.ico
+- Snapchat           https://www.snapchat.com/favicon.ico
+- X (Twitter)        https://x.com/favicon.ico
+- YouTube            https://www.youtube.com/favicon.ico
+- Netflix            https://www.netflix.com/favicon.ico
+- Disney+            https://www.disneyplus.com/favicon.ico
+- Spotify            https://open.spotify.com/favicon.ico
+
+[Microsoft, simple test d'accès]
+- Exchange Online    https://outlook.office.com/owa/healthcheck.htm
+- Teams              https://teams.microsoft.com/
+- Connexion Entra    https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration
+- Microsoft 365      https://www.office.com/
+- Intune             https://intune.microsoft.com/
+- Portail Azure      https://portal.azure.com/
+- Microsoft Graph    https://graph.microsoft.com/v1.0/$metadata
+- Centre admin       https://admin.microsoft.com/
+- État officiel      https://status.cloud.microsoft/ (lien seulement, non lu)
+
+
+=== SERVICES TECHNIQUES ===
+
+- Compteur de vues   https://abacus.jasoncameron.dev
+- Caractères Inter   https://fonts.googleapis.com

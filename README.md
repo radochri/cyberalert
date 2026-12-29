@@ -37,5 +37,6 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 
 La page relit ces fichiers toutes les 10 minutes. La « prochaine mise à jour » affichée est calculée par `suite()` dans `index.html` : à adapter si l'horaire d'`actualisation.yml` change. À la main : **Actions → Actualisation des données → Run workflow**.
 
-Sources : FrenchBreaches, Safeonweb, police et presse, IBPT, NVD (miroir fkie-cad), CISA KEV, FIRST EPSS, CERT-FR,
-endoflife.date, pages d'état des éditeurs, GeoCables.
+Liste complète des sources, par catégorie : [`sources_flux.txt`](sources_flux.txt).
+
+Le nombre de vues vient du service gratuit Abacus (`abacus.jasoncameron.dev`), compteur `cyberalert.be/vues` : une fois par onglet ouvert, toutes langues et rubriques confondues.

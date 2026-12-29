@@ -127,7 +127,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 @media(max-width:350px){#nav h1{font-size:1rem;gap:.3rem}#nav h1 img{width:2.1rem;height:2.1rem}}
 @media(min-width:1100px){body{display:flex;flex-direction:column}#nav{flex:none;position:relative;padding:.55rem 1.6rem;justify-content:flex-start;gap:1.4rem}#tabs{margin-left:auto}#nav button{padding:0 .9rem}.app{height:auto;flex:1 1 0;min-height:0;padding-top:1rem}}
 /* Signature */
-.sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
+.sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig a{text-decoration:underline}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
 @media(min-width:1100px){.sig{position:fixed;right:1.6rem;bottom:.28rem;padding:0;font-size:.78rem}}
 </style></head><body>
 <header id="nav">
@@ -227,7 +227,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=4"></script>
+<script src="langues.js?v=5"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -503,6 +503,12 @@ const go0=()=>lire('phishing.txt','text').then(t=>{apply(t);if(!TV.has('h'))TV.a
 go0();setInterval(go0,6e5);
 }
 </script>
-<footer class="sig"><i role="img" aria-label="Copyleft">©</i> Christophe Radoux</footer>
+<footer class="sig"><a href="https://github.com/radochri/cyberalert" target="_blank" rel="noopener">GitHub</a> | <i role="img" aria-label="Copyleft">©</i> Christophe Radoux<span id="vues" hidden> | <span></span></span></footer>
+<script>
+/* Compteur Abacus : une visite compte une fois par onglet ; changer de langue ou recharger ne l'augmente pas. */
+{let vu=false;try{vu=sessionStorage.getItem('cyberalertVu')==='1'}catch(e){}
+fetch('https://abacus.jasoncameron.dev/'+(vu?'get':'hit')+'/cyberalert.be/vues',{cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(({value:n})=>{if(!Number.isInteger(n))return;
+try{sessionStorage.setItem('cyberalertVu','1')}catch(e){}const v=document.getElementById('vues');v.lastElementChild.textContent=n.toLocaleString(LOC)+(n>1?' vues':' vue');v.hidden=false}).catch(()=>{})}
+</script>
 <script>TV.boot()</script>
 </body></html>

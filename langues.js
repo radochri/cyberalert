@@ -6,6 +6,8 @@ const TX=`
 Internaute|Internet user|Internetgebruiker
 Les deux|Both|Beide
 Profil|Profile|Profiel
+vue|view|weergave
+vues|views|weergaven
 Vue affichée|Displayed view|Weergave
 Langue|Language|Taal
 Alternance|Rotate|Afwisselen
