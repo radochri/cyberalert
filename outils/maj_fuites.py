@@ -31,9 +31,9 @@ SECTEURS = [
     ("Telecom / Media", r"op[ée]rateur (?:t[ée]l[ée]|mobile)|t[ée]l[ée]com|journal|m[ée]dias?\b|presse|t[ée]l[ée]vision|radio|streaming"),
     ("Secteur public", r"minist[èe]re|commune|\bspf\b|service public|administration|f[ée]d[ée]ration|\bville de|r[ée]gion|police|parti politique|membres du parti|mandataire|zone de secours|asbl"),
     ("Transport", r"transport|a[ée]rien|a[ée]roport|train|ferroviaire|logistique|colis|postal"),
-    ("Technologie", r"logiciel|\bsaas\b|h[ée]berge|informatique|\bcloud\b|plateforme|application|num[ée]rique|cybers[ée]curit"),
-    ("Industrie", r"industri|[ée]nergie|usine|fabric|construction|chimi|automobile"),
-    ("Commerce", r"boutique|magasin|enseigne|e-commerce|vente|commande|restaura|h[ôo]tel|clients?\b"),
+    ("Technologie", r"[ée]diteur de logiciels?|\bsaas\b|h[ée]bergeur|h[ée]bergement (?:web|de sites)|prestataire informatique|services informatiques"),
+    ("Industrie", r"industri|[ée]nergies?\b|usine|fabric|construction|chimi|automobile"),
+    ("Commerce", r"boutique|magasins?\b|\benseigne|e-commerce|vente en ligne|restaurants?\b|h[ôo]tels?\b|supermarch|grande distribution|carte de fid[ée]lit"),
 ]
 # Formulation du flux -> formulation déjà traduite par la page
 TYPES = [
@@ -98,6 +98,7 @@ def types(a):
         for li in re.findall(r"<li[^>]*>(.*?)</li>", m[1], re.S):
             t = re.sub(r"^(?:les?|la|des|du|de|l'|d'|leurs?|certain(?:e?s)?)\s*", "", texte(li).rstrip(" .;,"), flags=re.I)
             t = re.sub(r"\s*\([^)]*\)", "", t).replace(",", " et")
+            t = re.sub(r"\s+(?:dans certains cas|pour certains?.*|le cas échéant)$", "", t, flags=re.I)
             t = t[:1].upper() + t[1:]
             if not 2 < len(t) <= 60 or re.search(r"\d{2}|^environ\b", t, re.I):
                 continue
@@ -122,6 +123,9 @@ def personnes(a):
 
 
 def secteur(a):
+    for s, r in SECTEURS:  # le nom de l'organisation prime
+        if re.search(r, a["t"], re.I):
+            return s
     zone = " ".join([a["t"], a["tete"], a["tete"], a["corps"][:2500]])
     notes = sorted(((len(re.findall(r, zone, re.I)), s) for s, r in SECTEURS), reverse=True)
     return notes[0][1] if notes[0][0] >= 2 and notes[0][0] > notes[1][0] else ""  # vide plutôt que faux
