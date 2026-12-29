@@ -19,16 +19,17 @@ AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"
 ICI = ZoneInfo("Europe/Brussels")
 RECUL = 2  # jours relus avant la dernière vérification
 
-VILLES = r"bruxelles|bruxellois|li[èe]ge\b|li[ée]geois|\bnamur|charleroi|\bmons\b|\banvers|\bgand\b|louvain|\bbruges\b|hainaut|herstal|hasselt|malines|courtrai"
-BELGE = r"belgi|\bbelges?\b|\bbelgo|benelux|walloni|\bwallon|flandre|\bflamand|" + VILLES
+VILLES = r"bruxelles|bruxellois|li[èe]ge\b|li[ée]geois|\bnamur|charleroi|\banvers|\bgand\b|louvain|\bbruges\b|hainaut|herstal|hasselt|malines|courtrai"
+PAYS = r"belgi|\bbelges?\b|\bbelgo|benelux|\bbelux|walloni|\bwallon|flandre|\bflamand"
+BELGE = PAYS + "|" + VILLES
 CONTENU = "{http://purl.org/rss/1.0/modules/content/}encoded"
 
 SECTEURS = [
     ("Sante", r"h[ôo]pita|clinique|\bsant[ée]\b|mutualit|mutuelle|m[ée]dic|pharmac|laboratoire|patients?\b"),
     ("Education", r"\b[ée]coles?\b|universit|[ée]tudiant|enseignement|scolaire|\bcoll[èe]ge\b|haute [ée]cole"),
-    ("Finance", r"banque|assuranc|\bcr[ée]dit|fintech|courtier|comptab|facturation|secr[ée]tariat social"),
+    ("Finance", r"banque|assuranc|\bcr[ée]dit|fintech|courtier|comptab|secr[ée]tariat social"),
     ("Telecom / Media", r"op[ée]rateur (?:t[ée]l[ée]|mobile)|t[ée]l[ée]com|journal|m[ée]dias?\b|presse|t[ée]l[ée]vision|radio|streaming"),
-    ("Secteur public", r"minist[èe]re|commune|\bspf\b|service public|administration|f[ée]d[ée]ration|\bville de|r[ée]gion|police|parti politique|zone de secours|asbl"),
+    ("Secteur public", r"minist[èe]re|commune|\bspf\b|service public|administration|f[ée]d[ée]ration|\bville de|r[ée]gion|police|parti politique|membres du parti|mandataire|zone de secours|asbl"),
     ("Transport", r"transport|a[ée]rien|a[ée]roport|train|ferroviaire|logistique|colis|postal"),
     ("Technologie", r"logiciel|\bsaas\b|h[ée]berge|informatique|\bcloud\b|plateforme|application|num[ée]rique|cybers[ée]curit"),
     ("Industrie", r"industri|[ée]nergie|usine|fabric|construction|chimi|automobile"),
@@ -79,8 +80,8 @@ def belge(a):
     """« o » : organisation belge ; « m » : simple mention ; None : sans lien."""
     if re.search(BELGE, a["t"], re.I):
         return "o"
-    if not re.search(BELGE, a["tete"] + " " + a["corps"], re.I):
-        return None
+    if not re.search(BELGE, a["tete"], re.I) and not re.search(PAYS, a["corps"], re.I):
+        return None  # une ville citée en passant (« bureaux à Paris et Bruxelles ») ne suffit pas
     if re.search(r"\bfran[çc]ais|\bfrance\b|\bsuisse|\bn[ée]erlandais|luxembourg", a["tete"], re.I):
         return "m"
     slug = re.search(r"belgi|belge|benelux|wallon|bruxelles|flandre", a["s"])
@@ -98,7 +99,7 @@ def types(a):
             t = re.sub(r"^(?:les?|la|des|du|de|l'|d'|leurs?|certain(?:e?s)?)\s*", "", texte(li).rstrip(" .;,"), flags=re.I)
             t = re.sub(r"\s*\([^)]*\)", "", t).replace(",", " et")
             t = t[:1].upper() + t[1:]
-            if not 2 < len(t) <= 60:
+            if not 2 < len(t) <= 60 or re.search(r"\d{2}|^environ\b", t, re.I):
                 continue
             t = next((v for r, v in TYPES if re.search(r, t, re.I)), t)
             if t not in vus:
@@ -121,15 +122,16 @@ def personnes(a):
 
 
 def secteur(a):
-    for zone in (a["t"] + " " + a["tete"], a["corps"][:1500]):
-        notes = [(len(re.findall(r, zone, re.I)), -n, s) for n, (s, r) in enumerate(SECTEURS)]
-        if max(notes)[0]:
-            return max(notes)[2]
-    return ""
+    zone = " ".join([a["t"], a["tete"], a["tete"], a["corps"][:2500]])
+    notes = sorted(((len(re.findall(r, zone, re.I)), s) for s, r in SECTEURS), reverse=True)
+    return notes[0][1] if notes[0][0] >= 2 and notes[0][0] > notes[1][0] else ""  # vide plutôt que faux
+
+
+STATUTS = {"confirmed": "c", "confirmed_provider": "c", "potential_provider": "p"}
 
 
 def ligne(a, lien):
-    return "|".join([a["t"], a["d"].strftime("%Y-%m-%d"), a["s"], secteur(a), "c" if a["q"] == "confirmed" else "r", personnes(a), "", "M" if lien == "m" else types(a)])
+    return "|".join([a["t"], a["d"].strftime("%Y-%m-%d"), a["s"], secteur(a), STATUTS.get(a["q"], "r"), personnes(a), "", "M" if lien == "m" else types(a)])
 
 
 def fusionner(actuel, articles):
@@ -144,7 +146,7 @@ def fusionner(actuel, articles):
     for a in articles:
         if a["s"] in rang:
             c = lignes[rang[a["s"]]].split("|")
-            if c[4] == "r" and a["q"] == "confirmed":
+            if c[4] != "c" and STATUTS.get(a["q"]) == "c":
                 c[4] = "c"
                 lignes[rang[a["s"]]] = "|".join(c)
                 confirmees += 1

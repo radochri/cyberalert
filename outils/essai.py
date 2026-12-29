@@ -8,6 +8,7 @@ try:
     o.append(f"{len(A)} articles, du {A[-1]['d']} au {A[0]['d']}, categories {set(a['q'] for a in A)}; connus présents {sum(a['s'] in old for a in A)}")
     for a in A:
         b=m.belge(a);k=old.get(a['s'])
-        if b or k: o+=[("= " if k else "NOUVEAU ")+str(a['d'])[:16]+" "+str(b)+" "+m.ligne(a,b), "  connu: "+k if k else "  "+" ... ".join(a['corps'][max(0,x.start()-40):x.end()+40] for x in list(m.re.finditer(m.BELGE,a['corps'],m.re.I))[:2])]
+        if b or k: o+=[("= " if k else "NOUVEAU ")+str(a['d'])[:16]+" "+str(b)+" "+a["q"]+" "+m.ligne(a,b), "  connu: "+k if k else "  "+" ... ".join(a['corps'][max(0,x.start()-40):x.end()+40] for x in list(m.re.finditer(m.BELGE,a['corps'],m.re.I))[:2])]
+    n,x,y=m.fusionner(open('fuites.txt').read(),A);o.append(f'FUSION +{x} confirmes {y} total {len(n)}')
 except Exception as e: o.append(repr(e)+str(b[:200]))
 open('essai.txt','w').write('\n'.join(o)+'\n')
