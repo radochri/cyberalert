@@ -1,6 +1,6 @@
 # CyberAlert.be
 
-Écran d'information à cinq vues, dérivé de [CyberWatch](https://github.com/radochri/artefact). Page statique, sans installation.
+Écran d'information à cinq vues, dérivé de [CyberWatch](https://github.com/radochri/artefact) et indépendant de lui. Page statique, sans installation.
 Adresse : `https://radochri.github.io/cyberalert/`
 
 ## Profils
@@ -26,10 +26,17 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=1` d
 
 ## Données
 
-La page lit toutes les 10 minutes les fichiers du dépôt `artefact`, où se font les actualisations :
-`fuites.txt`, `phishing.txt`, `cve.json`, `alertes.json`, `echeances.json`.
-Les fichiers du même nom présents ici sont une copie de secours, utilisée si `artefact` est injoignable.
-Les pannes sont interrogées en direct par le navigateur, toutes les 2 minutes.
+| Vue | Fichier | Actualisation |
+|---|---|---|
+| Fuites | `fuites.txt` | Tâche planifiée Claude, toutes les heures |
+| CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
+| Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
+| Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
+| Phishing | `phishing.txt` | À la main |
+| Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
+
+La page relit ces fichiers toutes les 10 minutes. Chaque mise à jour de `fuites.txt` lance aussi l'actualisation CVE
+si les données ont plus de 2 h 30. À la main : **Actions → Actualisation CVE, alertes et échéances → Run workflow**.
 
 Sources : FrenchBreaches, Safeonweb, police et presse, IBPT, NVD (miroir fkie-cad), CISA KEV, FIRST EPSS, CERT-FR,
 endoflife.date, pages d'état des éditeurs, GeoCables.

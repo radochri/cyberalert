@@ -1,0 +1,47 @@
+name: Actualisation CVE, alertes et échéances
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  # Relais si l'horaire de GitHub ne se déclenche pas : chaque mise à jour des fuites lance aussi un contrôle
+  push:
+    branches: [main]
+    paths: [fuites.txt, .github/workflows/actualisation.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: actualisation
+jobs:
+  actualiser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Données de moins de 2 h 30 ?
+        id: age
+        run: |
+          recent=$(python3 -c "import json,time;print(int(time.time()*1000-json.load(open('cve.json'))['maj_ms']<9e6))" || echo 0)
+          if [ "${{ github.event_name }}" = workflow_dispatch ]; then recent=0; fi
+          echo "recent=$recent" >> "$GITHUB_OUTPUT"
+      - name: Vulnérabilités (NVD, CISA KEV, EPSS)
+        if: steps.age.outputs.recent == '0'
+        run: python3 outils/maj_cve.py
+      - name: Alertes CERT-FR
+        if: steps.age.outputs.recent == '0'
+        run: python3 outils/maj_alertes.py || echo "::warning::Alertes CERT-FR non actualisées"
+      - name: Fins de support (endoflife.date)
+        if: steps.age.outputs.recent == '0'
+        run: |
+          (python3 -c "import yaml" || sudo apt-get install -y python3-yaml) \
+            && git clone -q --depth 1 https://github.com/endoflife-date/endoflife.date /tmp/eol \
+            && python3 outils/maj_echeances.py /tmp/eol \
+            || echo "::warning::Fins de support non actualisées"
+      - name: Enregistrer
+        if: steps.age.outputs.recent == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cve.json alertes.json echeances.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Actualisation CVE, alertes et échéances"
+          git pull --rebase
+          git push

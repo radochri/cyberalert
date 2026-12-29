@@ -253,9 +253,7 @@ document.querySelectorAll('#lang button').forEach(b=>{b.setAttribute('aria-press
  const u=new URL(location.href);u.searchParams.set('lang',b.dataset.l);if(T.mode!=='a')u.hash=Object.keys(H).find(h=>H[h]===T.mode);else if(H[u.hash])u.hash='';location.replace(u.href)})});
 T.boot=()=>{let p='t';try{p=localStorage.getItem('cyberalertProfil')||p}catch(e){}prof(P[p]?p:'t');hash();addEventListener('hashchange',hash)};
 return T})();
-/* Données lues dans le dépôt artefact (CyberWatch) ; à défaut, copie locale du dépôt. */
-const lire=(f,type)=>{const g=(u,o)=>fetch(u,{cache:'no-store',...o}).then(r=>{if(!r.ok)throw Error(r.status);return r[type]()});
-return g('https://raw.githubusercontent.com/radochri/artefact/main/'+f,{signal:AbortSignal.timeout(15000)}).catch(()=>g(f))};
+const lire=(f,type)=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r[type]()});
 </script>
 <script>
 {
