@@ -1,0 +1,17 @@
+name: Essai fuites
+on:
+  push:
+    branches: [essai-fuites]
+    paths-ignore: [essai.txt]
+permissions:
+  contents: write
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 outils/essai.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add essai.txt && git commit -qm "Résultat d'essai" && git push
