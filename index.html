@@ -227,13 +227,13 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=1"></script>
+<script src="langues.js?v=2"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
 const V={f:'app',h:'h-app',p:'p-app',c:'c-app',e:'e-app'},N={f:'Fuites',h:'Phishing',p:'Pannes',c:'CVE',e:'Échéances'};
-const P={u:['Utilisateur',['f','h','p']],i:['IT',['c','e']],t:['Les deux',['f','h','p','c','e']]};
-const H={'#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e'},HP={'#utilisateur':'u','#it':'i','#tout':'t'};
+const P={u:['Internaute',['f','h']],i:['ICT',['p','c','e']],t:['Les deux',['f','h','p','c','e']]};
+const H={'#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e'},HP={'#internaute':'u','#ict':'i','#utilisateur':'u','#it':'i','#tout':'t'};
 const ready={},$=i=>document.getElementById(i),T={view:'f',mode:'a',prof:'t'};
 const paint=()=>{
 $('prof').innerHTML=Object.keys(P).map(k=>`<button data-p="${k}" aria-pressed="${k===T.prof}">${P[k][0]}</button>`).join('');

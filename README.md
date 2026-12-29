@@ -9,8 +9,8 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 
 | Profil | Vues | Lien direct |
 |---|---|---|
-| Utilisateur | Fuites, Phishing, Pannes | `#utilisateur` |
-| IT | CVE, Échéances | `#it` |
+| Internaute | Fuites, Phishing | `#internaute` |
+| ICT | Pannes, CVE, Échéances | `#ict` |
 | Les deux (par défaut) | Les cinq | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).
@@ -20,9 +20,9 @@ Pour modifier la répartition : constante `P` dans `index.html`.
 ## Langues
 
 Français (langue de base), néerlandais et anglais, au choix dans le bandeau. Le choix est mémorisé par le navigateur.
-Lien direct : `?lang=nl` ou `?lang=en`, à placer avant le `#`, par exemple `/?lang=nl#it`.
+Lien direct : `?lang=nl` ou `?lang=en`, à placer avant le `#`, par exemple `/?lang=nl#ict`.
 Les traductions sont dans `langues.js`. Un texte absent de ce fichier, comme un nouveau scénario de phishing, s'affiche en français.
-Après une modification de `langues.js`, augmenter le numéro `langues.js?v=1` dans `index.html`.
+Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` dans `index.html`.
 
 ## Données
 

@@ -3,7 +3,7 @@
 const LANGUE=(()=>{const ok=l=>/^(fr|nl|en)$/.test(l);let l=new URLSearchParams(location.search).get('lang');if(!ok(l))try{l=localStorage.getItem('cyberalertLangue')}catch(e){}return ok(l)?l:'fr'})();
 const LOC={fr:'fr-BE',nl:'nl-BE',en:'en-GB'}[LANGUE],DEC=LANGUE==='en'?'.':',';
 const TX=`
-Utilisateur|User|Gebruiker
+Internaute|Internet user|Internetgebruiker
 Les deux|Both|Beide
 Profil|Profile|Profiel
 Vue affichée|Displayed view|Weergave
