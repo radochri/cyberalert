@@ -12,7 +12,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
 
 
-=== PHISHING (toutes les 3 heures) ===
+=== PHISHING (toutes les heures) ===
 
 [Flux RSS]
 - Safeonweb FR       https://safeonweb.be/fr/rss

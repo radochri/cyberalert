@@ -32,11 +32,13 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
-| Phishing | `phishing.txt` | GitHub Actions, toutes les 3 heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
+| Phishing | `phishing.txt` | GitHub Actions, toutes les heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
 | Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ et de SecurityWeek) ; la boîte à outils est un texte fixe d'`index.html` |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
-La page relit ces fichiers toutes les 10 minutes. La « prochaine mise à jour » affichée est calculée par `suite()` dans `index.html` : à adapter si l'horaire d'`actualisation.yml` change. À la main : **Actions → Actualisation des données → Run workflow**.
+Le programme GitHub est lancé chaque heure (h:05) par une tâche [cron-job.org](https://cron-job.org), avec une clé GitHub limitée à ce dépôt (permission **Actions**) et à renouveler avant son expiration. L'horaire interne d'`actualisation.yml` (h:17 et h:47), irrégulier, sert de secours.
+
+La page relit ces fichiers toutes les 10 minutes. La « prochaine mise à jour » affichée est calculée par `suite()` dans `index.html` : à adapter si l'horaire de cron-job.org change. À la main : **Actions → Actualisation des données → Run workflow**.
 
 Liste complète des sources, par catégorie : [`sources_flux.txt`](sources_flux.txt).
 

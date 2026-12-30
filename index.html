@@ -275,9 +275,9 @@ document.querySelectorAll('#lang button').forEach(b=>{b.setAttribute('aria-press
  const u=new URL(location.href);u.searchParams.set('lang',b.dataset.l);if(T.mode!=='a')u.hash=Object.keys(H).find(h=>H[h]===T.mode);else if(H[u.hash])u.hash='';location.replace(u.href)})});
 T.boot=()=>{let p='t';try{p=localStorage.getItem('cyberalertProfil')||p}catch(e){}prof(P[p]?p:'t');hash();addEventListener('hashchange',hash)};
 return T})();
-/* Prochaine mise à jour : premier départ GitHub (h:17 ou h:47, voir actualisation.yml) où les données sont assez anciennes. */
-const MAJ={};const suite=()=>{const D={f:[MAJ.f,24e5],c:[MAJ.c,9e6],e:[MAJ.c||MAJ.e,9e6],h:[MAJ.c||MAJ.h,9e6],n:[MAJ.n,24e5]};
-document.querySelectorAll('[data-n]').forEach(s=>{const [m,a]=D[s.dataset.n];if(!m)return;const d=new Date(Math.max(Date.now(),m+a)+6e4);d.setSeconds(0,0);while(d.getMinutes()%30!==17)d.setMinutes(d.getMinutes()+1);
+/* Prochaine mise à jour : premier appel de cron-job.org (chaque heure, h:05) où les données sont assez anciennes ; affichée à h:07, le temps de la publication. */
+const MAJ={};const suite=()=>{const D={f:[MAJ.f,24e5],c:[MAJ.c,9e6],e:[MAJ.c||MAJ.e,9e6],h:[MAJ.h,24e5],n:[MAJ.n,24e5]};
+document.querySelectorAll('[data-n]').forEach(s=>{const [m,a]=D[s.dataset.n];if(!m)return;const d=new Date(Math.max(Date.now(),m+a)+6e4);d.setSeconds(0,0);while(d.getMinutes()!==7)d.setMinutes(d.getMinutes()+1);
 const v=d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});if(s.textContent!==v)s.textContent=v})};
 const dateMaj=s=>{const m=s.match(/(\d+)\/(\d+)\/(\d+) à (\d+):(\d+)/);return m?+new Date(m[3],m[2]-1,m[1],m[4],m[5]):0};setInterval(suite,3e4);
 const lire=(f,type)=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r[type]()});
