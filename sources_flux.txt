@@ -1,6 +1,6 @@
 CyberAlert.be - Sources et flux par catégorie
 Dépôt : https://github.com/radochri/cyberalert
-Mis à jour le 29/12/2026
+Mis à jour le 30/12/2026
 
 Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vérifié le » de chaque page fait foi.
 
@@ -108,6 +108,54 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Microsoft Graph    https://graph.microsoft.com/v1.0/$metadata
 - Centre admin       https://admin.microsoft.com/
 - État officiel      https://status.cloud.microsoft/ (lien seulement, non lu)
+
+
+=== VEILLE (toutes les heures) ===
+
+[Flux RSS : titre, date et lien]
+- ZATAZ              https://www.zataz.com/feed/
+- SecurityWeek       https://www.securityweek.com/feed/
+
+[Boîte à outils : Réseau et connexion]
+- MyIP.nl              https://myip.nl/  (adresse IP, VPN, fuites DNS)
+- Cloudflare Speed Testhttps://speed.cloudflare.com/  (débit et latence)
+
+[Boîte à outils : Domaines et messagerie]
+- SSL Labs             https://www.ssllabs.com/ssltest/  (configuration HTTPS)
+- MXToolbox            https://mxtoolbox.com/  (DNS, e-mail, listes noires)
+- DNSDumpster          https://dnsdumpster.com/  (sous-domaines exposés)
+- Internet.nl          https://internet.nl/  (normes web et e-mail)
+
+[Boîte à outils : Fichiers, liens et arnaques]
+- VirusTotal           https://www.virustotal.com/  (fichiers non confidentiels, liens)
+- urlscan.io           https://urlscan.io/  (analyse d'un lien suspect)
+- ScamAdviser          https://www.scamadviser.com/fr  (fiabilité d'un site)
+- No More Ransom       https://www.nomoreransom.org/fr/index.html  (déchiffrement gratuit)
+
+[Boîte à outils : Vulnérabilités et menaces]
+- CVE.org              https://www.cve.org/  (registre officiel des CVE)
+- CISA                 https://www.cisa.gov/  (alertes et failles exploitées)
+- MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
+
+[Boîte à outils : Identité et vie privée]
+- Have I Been Pwned    https://haveibeenpwned.com/  (e-mail présent dans une fuite)
+- Filigrane Facile     https://filigrane.beta.gouv.fr/  (marquer une copie de document)
+- TempMail             https://tempmail.net/  (adresse e-mail jetable)
+- Fake Name Generator  https://www.fakenamegenerator.com/  (identité fictive pour tests)
+
+[Boîte à outils : Systèmes et poste de travail]
+- Kali Linux           https://www.kali.org/  (tests d'intrusion)
+- Tails                https://tails.net/  (système anonyme sur clé USB)
+- NirSoft              https://www.nirsoft.net/  (utilitaires Windows)
+- EIZO                 https://www.eizo.be/fr/software/test-de-moniteur  (test d'écran)
+
+[Boîte à outils : Désinformation]
+- AFP Factuel          https://factuel.afp.com/  (vérification des faits)
+- EDMO Belux           https://belux.edmo.eu/  (Belgique et Luxembourg)
+
+[Boîte à outils : Références belges]
+- CCB                  https://ccb.belgium.be/  (autorité nationale)
+- Safeonweb@work       https://atwork.safeonweb.be/  (outils pour organisations)
 
 
 === SERVICES TECHNIQUES ===

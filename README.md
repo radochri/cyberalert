@@ -1,6 +1,6 @@
 # CyberAlert.be
 
-Écran d'information à cinq vues, dérivé de [CyberWatch](https://github.com/radochri/artefact) et indépendant de lui. Page statique, sans installation.
+Écran d'information à six vues, dérivé de [CyberWatch](https://github.com/radochri/artefact) et indépendant de lui. Page statique, sans installation.
 Adresse : `https://radochri.github.io/cyberalert/`
 
 ## Profils
@@ -10,11 +10,11 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 | Profil | Vues | Lien direct |
 |---|---|---|
 | Internaute | Fuites, Phishing | `#internaute` |
-| ICT | Pannes, CVE, Échéances | `#ict` |
-| Les deux (par défaut) | Les cinq | `#tout` |
+| ICT | Pannes, CVE, Échéances, Veille | `#ict` |
+| Les deux (par défaut) | Les six | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).
-Liens directs vers une vue : `#fuites`, `#phishing`, `#pannes`, `#cve`, `#echeances`.
+Liens directs vers une vue : `#fuites`, `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
 Pour modifier la répartition : constante `P` dans `index.html`.
 
 ## Langues
@@ -33,6 +33,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les 3 heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
+| Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ et de SecurityWeek) ; la boîte à outils est un texte fixe d'`index.html` |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
 La page relit ces fichiers toutes les 10 minutes. La « prochaine mise à jour » affichée est calculée par `suite()` dans `index.html` : à adapter si l'horaire d'`actualisation.yml` change. À la main : **Actions → Actualisation des données → Run workflow**.

@@ -14,6 +14,43 @@ Alternance|Rotate|Afwisselen
 Fuites|Breaches|Datalekken
 Pannes|Outages|Storingen
 Échéances|End of life|Einddata
+Veille|News|Nieuws
+ZATAZ (français)|ZATAZ (French)|ZATAZ (Frans)
+SecurityWeek (anglais)|SecurityWeek (English)|SecurityWeek (Engels)
+Boîte à outils|Toolbox|Gereedschapskist
+Réseau et connexion|Network and connection|Netwerk en verbinding
+adresse IP, VPN, fuites DNS|IP address, VPN, DNS leaks|IP-adres, VPN, DNS-lekken
+débit et latence|speed and latency|snelheid en latentie
+Domaines et messagerie|Domains and email|Domeinen en e-mail
+configuration HTTPS|HTTPS configuration|HTTPS-configuratie
+DNS, e-mail, listes noires|DNS, email, blocklists|DNS, e-mail, zwarte lijsten
+sous-domaines exposés|exposed subdomains|zichtbare subdomeinen
+normes web et e-mail|web and email standards|web- en e-mailstandaarden
+Fichiers, liens et arnaques|Files, links and scams|Bestanden, links en oplichting
+fichiers non confidentiels, liens|non-confidential files, links|niet-vertrouwelijke bestanden, links
+analyse d'un lien suspect|suspicious link analysis|analyse van een verdachte link
+fiabilité d'un site|website trustworthiness|betrouwbaarheid van een site
+déchiffrement gratuit|free decryption|gratis ontsleuteling
+Vulnérabilités et menaces|Vulnerabilities and threats|Kwetsbaarheden en dreigingen
+registre officiel des CVE|official CVE registry|officieel CVE-register
+alertes et failles exploitées|alerts and exploited flaws|waarschuwingen en misbruikte lekken
+techniques d'attaque|attack techniques|aanvalstechnieken
+Identité et vie privée|Identity and privacy|Identiteit en privacy
+e-mail présent dans une fuite|email found in a breach|e-mail in een datalek
+marquer une copie de document|watermark a document copy|kopie van document markeren
+adresse e-mail jetable|disposable email address|wegwerp-e-mailadres
+identité fictive pour tests|fictitious identity for testing|fictieve identiteit voor tests
+Systèmes et poste de travail|Systems and workstation|Systemen en werkstation
+tests d'intrusion|penetration testing|penetratietests
+système anonyme sur clé USB|anonymous system on USB stick|anoniem systeem op usb-stick
+utilitaires Windows|Windows utilities|Windows-hulpprogramma's
+test d'écran|screen test|schermtest
+Désinformation|Disinformation|Desinformatie
+vérification des faits|fact-checking|factchecking
+Belgique et Luxembourg|Belgium and Luxembourg|België en Luxemburg
+Références belges|Belgian references|Belgische referenties
+autorité nationale|national authority|nationale autoriteit
+outils pour organisations|tools for organisations|tools voor organisaties
 Page précédente|Previous page|Vorige pagina
 Page suivante|Next page|Volgende pagina
 Pause|Pause|Pauze
@@ -380,6 +417,8 @@ Raccrochez, puis rappelez le numéro officiel que vous connaissez.|Hang up, then
 Protéger vos comptes|Protect your accounts|Bescherm uw accounts`;
 const FB='<a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>',EOL='<a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>',PP='<a href="https://proton.me/pass" target="_blank" rel="noopener">Proton Pass</a>',ETAT=t=>`<a href="https://status.cloud.microsoft/" target="_blank" rel="noopener">${t}</a>`;
 const BL={
+n:[`Cyber news and reference tools. Sources: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> and <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Checked on <span id="n-maj">…</span>. Red time: less than 24 hours old. Next update expected around <span data-n="n">…</span>. Click a headline or name to open it.`,
+`Cybernieuws en referentietools. Bronnen: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> en <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Gecontroleerd op <span id="n-maj">…</span>. Tijd in het rood: minder dan 24 uur oud. Volgende update verwacht rond <span data-n="n">…</span>. Klik op een titel of naam om te openen.`],
 f:[`Data breaches in Belgium, source: ${FB}. Checked on <span id="maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="f">…</span>. Click a name to open its documentation.`,
 `Datalekken in België, bron: ${FB}. Gecontroleerd op <span id="maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="f">…</span>. Klik op een naam om de documentatie te openen.`],
 c:[`Vulnerabilities (CVEs) to handle first. Sources: NVD, CISA KEV, EPSS and CERT-FR. Checked on <span id="c-maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="c">…</span>. Click a name to open its documentation.`,
@@ -436,7 +475,7 @@ const t=s=>{const c=s.trim().replace(/[\s\u00a0]+/g,' ');if(!c)return s;
  if(r===undefined&&c.includes(','))return s.split(/(, ?)/).map((p,i)=>i%2?p:t(p)).join('');
  return r===undefined||r===c?s:s.match(/^\s*/)[0]+r+s.match(/\s*$/)[0]};
 const attrs=['title','aria-label','placeholder'];
-const noeud=n=>{if(n.nodeType===3){const v=t(n.data);if(v!==n.data)n.data=v;return}
+const noeud=n=>{if((n.nodeType===1?n:n.parentElement)?.closest('[data-brut]'))return;if(n.nodeType===3){const v=t(n.data);if(v!==n.data)n.data=v;return}
  if(n.nodeType!==1||/^(SCRIPT|STYLE)$/.test(n.tagName))return;
  for(const a of attrs)if(n.hasAttribute(a)){const o=n.getAttribute(a),v=t(o);if(v!==o)n.setAttribute(a,v)}
  n.childNodes.forEach(noeud)};
