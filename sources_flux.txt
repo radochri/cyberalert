@@ -123,6 +123,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Boîte à outils : Réseau et connexion]
 - MyIP.nl              https://myip.nl/  (adresse IP, VPN, fuites DNS)
 - Cloudflare Speed Testhttps://speed.cloudflare.com/  (débit et latence)
+- Shodan               https://www.shodan.io/  (appareils exposés sur Internet)
 
 [Boîte à outils : Domaines et messagerie]
 - SSL Labs             https://www.ssllabs.com/ssltest/  (configuration HTTPS)

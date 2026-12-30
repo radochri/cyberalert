@@ -23,6 +23,7 @@ Boîte à outils|Toolbox|Gereedschapskist
 Réseau et connexion|Network and connection|Netwerk en verbinding
 adresse IP, VPN, fuites DNS|IP address, VPN, DNS leaks|IP-adres, VPN, DNS-lekken
 débit et latence|speed and latency|snelheid en latentie
+appareils exposés sur Internet|devices exposed on the internet|apparaten zichtbaar op internet
 Domaines et messagerie|Domains and email|Domeinen en e-mail
 configuration HTTPS|HTTPS configuration|HTTPS-configuratie
 DNS, e-mail, listes noires|DNS, email, blocklists|DNS, e-mail, zwarte lijsten
