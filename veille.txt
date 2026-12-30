@@ -1,4 +1,4 @@
-#maj 30/12/2026 à 14:05
+#maj 30/12/2026 à 15:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -19,6 +19,8 @@ s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securi
 s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
 s|2026-12-29T10:25Z|HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
 s|2026-12-29T08:42Z|PaperCut Rolls Out Patches for Exploited Zero-Days|https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
+tf|2026-12-30T13:47Z|Le CCB passe à l’Intérieur et reçoit cinq millions d’euros en plus|https://itdaily.fr/nouvelles/securite/centre-cybersecurite-belgique-interieur/
+tf|2026-12-30T13:43Z|Des pirates volent des données de visiteurs et de collaborateurs d’Efteling|https://itdaily.fr/nouvelles/securite/piratage-efteling-donnees-visiteurs/
 tf|2026-12-30T10:50Z|Beobank suspend aussi les paiements instantanés au Nouvel An face à la cybermenace|https://itdaily.fr/nouvelles/securite/beobank-paiements-instantanes-nouvel-an-cybermenace/
 tf|2026-12-30T10:50Z|Comme les deux doigts de la main : pourquoi le quantique ne fera pas soudainement disparaître le HPC|https://itdaily.fr/blogs/centre-de-donnees/hpe-hpc-quantique-supercalculateurs/
 tf|2026-12-30T09:44Z|Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender|https://itdaily.fr/nouvelles/securite/defender-ios-27-sites-bloques/
@@ -32,8 +34,8 @@ tf|2026-12-29T18:15Z|Google confirme le vol de code Gemini et tait le sort des p
 tf|2026-12-29T15:00Z|Abonnements télécoms professionnels comparés : qui a la meilleure offre ?|https://itdaily.fr/blogs/reseau/abonnements-telecoms-professionnels-compares-internet-fixe/
 tf|2026-12-29T13:45Z|Un moteur de recherche avec une mission : Ecosia est-il une alternative plus verte à Google ?|https://itdaily.fr/blogs/logiciel/ecosia-alternative-verte-google/
 tf|2026-12-29T12:41Z|Microsoft laisse les administrateurs choisir les fichiers que Teams bloque|https://itdaily.fr/nouvelles/securite/extensions-fichiers-teams-blocage-administrateurs/
-tf|2026-12-29T11:27Z|Des attaquants exploitent une faille critique dans l’obsolète Apache Axis 1|https://itdaily.fr/nouvelles/logiciel/apache-axis-1-faille-critique-exploitee/
-tf|2026-12-29T09:45Z|OpenAI dote ChatGPT pour les banques de GPT-6.3 Astra et de nouvelles données financières|https://itdaily.fr/nouvelles/logiciel/chatgpt-financial-services-astra/
+tn|2026-12-30T13:47Z|CCB verhuist naar Binnenlandse Zaken en krijgt vijf miljoen euro extra|https://itdaily.be/nieuws/beveiliging/centrum-cybersecurity-belgie-binnenlandse-zaken/
+tn|2026-12-30T13:43Z|Hackers stelen gegevens van bezoekers en medewerkers van de Efteling|https://itdaily.be/nieuws/beveiliging/hack-efteling-gegevens-bezoekers/
 tn|2026-12-30T10:50Z|Beobank pauzeert instantbetalingen ook rond nieuwjaar wegens cyberdreiging|https://itdaily.be/nieuws/beveiliging/beobank-instantbetalingen-nieuwjaar-cyberdreiging/
 tn|2026-12-30T10:50Z|Als brood en boter: waarom HPC met kwantum niet plots zal verdwijnen|https://itdaily.be/blogs/datacenter/hpe-hpc-kwantum-supercomputers/
 tn|2026-12-30T09:44Z|iPhones met iOS 27 openen toch sites die Microsoft Defender blokkeert|https://itdaily.be/nieuws/beveiliging/defender-ios-27-geblokkeerde-sites/
@@ -47,8 +49,8 @@ tn|2026-12-29T18:15Z|Google bevestigt diefstal van Gemini-code en zwijgt over mo
 tn|2026-12-29T15:00Z|Zakelijke telecomabonnementen vergeleken: wie heeft het beste aanbod?|https://itdaily.be/blogs/netwerk/zakelijke-telecomabonnementen-vergeleken-vast-internet/
 tn|2026-12-29T13:45Z|Zoekmachine met een missie: is Ecosia een groener alternatief voor Google?|https://itdaily.be/blogs/software/ecosia-groen-alternatief-google/
 tn|2026-12-29T12:41Z|Microsoft laat beheerders zelf kiezen welke bestanden Teams blokkeert|https://itdaily.be/nieuws/beveiliging/bestandsextensies-teams-blokkeren-beheerders/
-tn|2026-12-29T11:27Z|Aanvallers misbruiken kritiek lek in verouderd Apache Axis 1|https://itdaily.be/nieuws/software/apache-axis-1-kritiek-lek-misbruikt/
-tn|2026-12-29T09:45Z|OpenAI geeft ChatGPT voor banken GPT-6.3 Astra en nieuwe financiële data|https://itdaily.be/nieuws/software/chatgpt-financial-services-astra/
+te|2026-12-30T13:47Z|CCB moves to Home Affairs and gets an extra five million euros|https://itdaily.com/news/security/centre-cybersecurity-belgium-home-affairs/
+te|2026-12-30T13:43Z|Hackers steal data of Efteling visitors and employees|https://itdaily.com/news/security/efteling-hack-visitor-data-stolen/
 te|2026-12-30T10:50Z|Beobank also pauses instant payments around New Year due to cyber threat|https://itdaily.com/news/security/beobank-instant-payments-new-year-cyber-threat/
 te|2026-12-30T10:50Z|Like bread and butter: why quantum won’t suddenly make HPC disappear|https://itdaily.com/blogs/datacenter/hpe-hpc-quantum-supercomputers/
 te|2026-12-30T09:44Z|iPhones on iOS 27 still open sites that Microsoft Defender blocks|https://itdaily.com/news/security/defender-ios-27-blocked-sites/
@@ -62,8 +64,7 @@ te|2026-12-29T18:15Z|Google confirms theft of Gemini code, stays silent on model
 te|2026-12-29T15:00Z|Business telecom subscriptions compared: who has the best offer?|https://itdaily.com/blogs/network/business-telecom-subscriptions-compared-fixed-internet/
 te|2026-12-29T13:45Z|Search engine with a mission: is Ecosia a greener alternative to Google?|https://itdaily.com/blogs/software/ecosia-green-alternative-google/
 te|2026-12-29T12:41Z|Microsoft lets admins choose which files Teams blocks|https://itdaily.com/news/security/block-file-extensions-teams-admins/
-te|2026-12-29T11:27Z|Attackers exploit critical flaw in outdated Apache Axis 1|https://itdaily.com/news/software/apache-axis-1-critical-flaw-exploited/
-te|2026-12-29T09:45Z|OpenAI gives ChatGPT for banks GPT-6.3 Astra and new financial data|https://itdaily.com/news/software/chatgpt-financial-services-astra/
+c|2026-12-30T14:00Z|Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€|https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/
 c|2026-12-30T07:30Z|pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux|https://www.it-connect.fr/pyclishot-capture-terminal-linux/
 c|2026-12-30T06:00Z|ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers|https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/
 c|2026-12-30T05:00Z|QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)|https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/
@@ -78,4 +79,3 @@ c|2026-12-29T15:16Z|Citrix Endpoint Management piraté : les clients Cloud doive
 c|2026-12-29T08:00Z|Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport|https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/
 c|2026-12-28T22:54Z|Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire|https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/
 c|2026-12-28T22:18Z|Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)|https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/
-c|2026-12-28T21:35Z|Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés|https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/
