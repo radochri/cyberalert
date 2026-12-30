@@ -154,8 +154,8 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <section id="dash" class="dash">
 <div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="figs"></div>
-<div class="two"><div><h2>Incidents par mois</h2><div id="months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="crits" style="--w:8.2rem"></div></div></div>
-<div><h2>Secteurs touchés</h2><div id="secs"></div></div>
+<div class="two"><div><h2>Par mois, org. belges</h2><div id="months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="crits" style="--w:8.2rem"></div></div></div>
+<div><h2>Secteurs, organisations belges</h2><div id="secs"></div></div>
 <div><h2>Plus gros volumes annoncés (personnes)</h2><div id="tops" style="--w:17rem"></div></div>
 </section>
 <section id="side" class="side">
@@ -249,7 +249,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=8"></script>
+<script src="langues.js?v=9"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -295,7 +295,7 @@ const url=x=>'https://frenchbreaches.com/alertes/'+esc(x.s);
 const age=x=>{const [y,m,d]=x.d.split('-'),n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(y,m-1,d))/864e5)};
 const bars=(id,L)=>{const mx=Math.max(1,...L.map(l=>l[1]));$(id).innerHTML=L.map(([a,n,h,u])=>`<div class="b${h?' r':''}">${u?`<a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>`:`<span>${esc(a)}</span>`}<div><i style="width:${n/mx*100}%"></i></div><b>${nf(n)}</b></div>`).join('')};
 const dash=()=>{
-$('figs').innerHTML=[[B.filter(x=>age(x)<7).length,'en 7 jours','hot'],[B.length,'incidents'],[B.filter(x=>x.st==='c').length,'confirmés'],[B.filter(x=>x.crit).length,'critiques']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('')};
+$('figs').innerHTML=[[D.filter(x=>age(x)<7).length,'en 7 jours','hot'],[D.length,'incidents'],[B.length,'org. belges'],[B.filter(x=>x.crit).length,'critiques']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('')};
 const apply=text=>{
 const lines=text.trim().split('\n'),head=lines[0].startsWith('#maj ')?lines.shift().slice(5):'';if(lines.length<5)throw Error('vide');
 D=parse(lines);B=D.filter(x=>!x.m);$('maj').textContent=head;MAJ.f=dateMaj(head);suite();
@@ -307,10 +307,10 @@ bars('crits',K.map(([l,r])=>[l,B.filter(x=>x.types.some(t=>r.test(t))).length,tr
 bars('secs',Object.entries(S).sort((a,b)=>b[1]-a[1]).slice(0,9));
 $('tops').innerHTML=[...B].sort((a,b)=>b.n-a.n).slice(0,6).map(x=>`<div class="b" style="grid-template-columns:minmax(0,1fr) auto 6.5rem"><a href="${url(x)}" target="_blank" rel="noopener">${esc(x.t)}</a><b>${nf(x.n)}</b><span class="${x.st==='c'?'c':'rv'}">${ST[x.st]}</span></div>`).join('');
 const kept=$('sec').value;$('sec').length=1;[...new Set(D.map(x=>x.sec))].sort((a,b)=>a.localeCompare(b,'fr')).forEach(s=>$('sec').add(new Option(s,s)));$('sec').value=kept;if($('sec').selectedIndex<0)$('sec').value='';
-SC=[['b','Organisations belges',B.length],['m','Mentions',D.length-B.length],['a','Tout',D.length]];
+SC=[['a','Tout',D.length],['b','Organisations belges',B.length],['m','Mentions',D.length-B.length]];
 $('scope').innerHTML=SC.map(([k,l,n])=>`<button id="s-${k}" data-k="${k}">${l} (${n})</button>`).join('');
 };
-let pages=1,scope='b',pg=0,run=true,at=Date.now();
+let pages=1,scope='a',pg=0,run=true,at=Date.now();
 const dt=x=>x.d.slice(2).split('-').reverse().join('/'),data=x=>K.filter(k=>x.types.some(t=>k[1].test(t))).map(k=>'<b>'+k[0]+'</b>').concat(x.types.filter(t=>!isC(t)).map(esc)).join(', ');
 const row=x=>`<li><span class="d">${age(x)<3?'<b>'+dt(x)+'</b>':dt(x)}</span><a class="n" href="${url(x)}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="se">${esc(x.sec)}</span><span class="${x.st==='c'?'c':'rv'}">${ST[x.st]}</span><span class="v">${x.n?nf(x.n)+' pers.':x.v?esc(x.v):'Inconnu'}</span><span class="t" title="${esc(x.types.join(', '))}">${x.m?(x.be?'Belgique : '+esc(x.be):'Mention de la Belgique'):x.types.length?data(x):'Non précisées'}</span></li>`;
 const draw=()=>{

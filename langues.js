@@ -73,9 +73,10 @@ Statut|Status|Status
 Produit|Product|Product
 Source|Source|Bron
 Autre|Other|Andere
-Incidents par mois|Incidents per month|Incidenten per maand
+Par mois, org. belges|By month, Belgian|Per maand, Belgisch
 Données critiques|Critical data|Kritieke gegevens
-Secteurs touchés|Affected sectors|Getroffen sectoren
+Secteurs, organisations belges|Sectors, Belgian organisations|Sectoren, Belgische organisaties
+org. belges|Belgian org.|Belgische org.
 Plus gros volumes annoncés (personnes)|Largest reported volumes (people)|Grootste gemelde aantallen (personen)
 en 7 jours|in 7 days|in 7 dagen
 en 30 jours|in 30 days|in 30 dagen
