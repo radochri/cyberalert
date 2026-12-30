@@ -134,6 +134,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Boîte à outils : Fichiers, liens et arnaques]
 - VirusTotal           https://www.virustotal.com/  (fichiers non confidentiels, liens)
 - urlscan.io           https://urlscan.io/  (analyse d'un lien suspect)
+- CyberChef            https://gchq.github.io/CyberChef/  (décoder et analyser des données)
 - ScamAdviser          https://www.scamadviser.com/fr  (fiabilité d'un site)
 - No More Ransom       https://www.nomoreransom.org/fr/index.html  (déchiffrement gratuit)
 

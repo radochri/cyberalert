@@ -32,6 +32,7 @@ normes web et e-mail|web and email standards|web- en e-mailstandaarden
 Fichiers, liens et arnaques|Files, links and scams|Bestanden, links en oplichting
 fichiers non confidentiels, liens|non-confidential files, links|niet-vertrouwelijke bestanden, links
 analyse d'un lien suspect|suspicious link analysis|analyse van een verdachte link
+décoder et analyser des données|decode and analyse data|gegevens decoderen en analyseren
 fiabilité d'un site|website trustworthiness|betrouwbaarheid van een site
 déchiffrement gratuit|free decryption|gratis ontsleuteling
 Vulnérabilités et menaces|Vulnerabilities and threats|Kwetsbaarheden en dreigingen
