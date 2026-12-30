@@ -37,6 +37,10 @@ fiabilité d'un site|website trustworthiness|betrouwbaarheid van een site
 déchiffrement gratuit|free decryption|gratis ontsleuteling
 Vulnérabilités et menaces|Vulnerabilities and threats|Kwetsbaarheden en dreigingen
 registre officiel des CVE|official CVE registry|officieel CVE-register
+revendications de rançongiciels, Belgique|ransomware claims, Belgium|ransomwareclaims, België
+Ransomwares en Belgique|Ransomware in Belgium|Ransomware in België
+Revendications de groupes criminels, non vérifiées.|Claims by criminal groups, not verified.|Claims van criminele groepen, niet geverifieerd.
+Voir sur Ransomware.live|View on Ransomware.live|Bekijken op Ransomware.live
 réseau mondial des CERT, CVSS et EPSS|global CERT network, CVSS and EPSS|wereldwijd CERT-netwerk, CVSS en EPSS
 base américaine des vulnérabilités|US vulnerability database|Amerikaanse databank van lekken
 alertes et avis français|French alerts and advisories|Franse waarschuwingen en adviezen

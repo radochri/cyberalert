@@ -11,6 +11,9 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - FrenchBreaches     https://frenchbreaches.com/feed.xml
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
 
+[Lien simple, aucune donnée reprise]
+- Ransomware.live    https://www.ransomware.live/map/BE  (revendications non vérifiées)
+
 
 === PHISHING (toutes les heures) ===
 
@@ -145,6 +148,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - NVD                  https://nvd.nist.gov/  (base américaine des vulnérabilités)
 - CERT-FR              https://cert.cyber.gouv.fr/  (alertes et avis français)
 - MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
+- Ransomware.live      https://www.ransomware.live/map/BE  (revendications de rançongiciels, Belgique)
 
 [Boîte à outils : Identité et vie privée]
 - Have I Been Pwned    https://haveibeenpwned.com/  (e-mail présent dans une fuite)
