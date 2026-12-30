@@ -16,6 +16,8 @@ Pannes|Outages|Storingen
 Échéances|End of life|Einddata
 Veille|News|Nieuws
 Fakenews|Fake news|Nepnieuws
+Par mois|By month|Per maand
+vérifications|fact checks|factchecks
 Dernières vérifications de Faky (RTBF)|Latest fact checks by Faky (RTBF)|Laatste factchecks van Faky (RTBF)
 ZATAZ (français)|ZATAZ (French)|ZATAZ (Frans)
 SecurityWeek (anglais)|SecurityWeek (English)|SecurityWeek (Engels)
