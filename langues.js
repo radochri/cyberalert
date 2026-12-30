@@ -17,6 +17,8 @@ Pannes|Outages|Storingen
 Veille|News|Nieuws
 ZATAZ (français)|ZATAZ (French)|ZATAZ (Frans)
 SecurityWeek (anglais)|SecurityWeek (English)|SecurityWeek (Engels)
+ITdaily (tech, Belgique)|ITdaily (tech, Belgium)|ITdaily (tech, België)
+IT-Connect (informatique, français)|IT-Connect (IT, French)|IT-Connect (IT, Frans)
 Boîte à outils|Toolbox|Gereedschapskist
 Réseau et connexion|Network and connection|Netwerk en verbinding
 adresse IP, VPN, fuites DNS|IP address, VPN, DNS leaks|IP-adres, VPN, DNS-lekken
@@ -419,8 +421,8 @@ Raccrochez, puis rappelez le numéro officiel que vous connaissez.|Hang up, then
 Protéger vos comptes|Protect your accounts|Bescherm uw accounts`;
 const FB='<a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>',EOL='<a href="https://endoflife.date/" target="_blank" rel="noopener">endoflife.date</a>',PP='<a href="https://proton.me/pass" target="_blank" rel="noopener">Proton Pass</a>',ETAT=t=>`<a href="https://status.cloud.microsoft/" target="_blank" rel="noopener">${t}</a>`;
 const BL={
-n:[`Cyber news and reference tools. Sources: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> and <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Checked on <span id="n-maj">…</span>. Red time: less than 24 hours old. Next update expected around <span data-n="n">…</span>. Click a headline or name to open it.`,
-`Cybernieuws en referentietools. Bronnen: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> en <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Gecontroleerd op <span id="n-maj">…</span>. Tijd in het rood: minder dan 24 uur oud. Volgende update verwacht rond <span data-n="n">…</span>. Klik op een titel of naam om te openen.`],
+n:[`Cyber and tech news, reference tools. Sources: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a>, <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://itdaily.com/" target="_blank" rel="noopener">ITdaily</a> and <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>. Checked on <span id="n-maj">…</span>. Red time: less than 24 hours old. Next update expected around <span data-n="n">…</span>. Click a headline or name to open it.`,
+`Cyber- en technieuws, referentietools. Bronnen: <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a>, <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>, <a href="https://itdaily.be/" target="_blank" rel="noopener">ITdaily</a> en <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>. Gecontroleerd op <span id="n-maj">…</span>. Tijd in het rood: minder dan 24 uur oud. Volgende update verwacht rond <span data-n="n">…</span>. Klik op een titel of naam om te openen.`],
 f:[`Data breaches in Belgium, source: ${FB}. Checked on <span id="maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="f">…</span>. Click a name to open its documentation.`,
 `Datalekken in België, bron: ${FB}. Gecontroleerd op <span id="maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="f">…</span>. Klik op een naam om de documentatie te openen.`],
 c:[`Vulnerabilities (CVEs) to handle first. Sources: NVD, CISA KEV, EPSS and CERT-FR. Checked on <span id="c-maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="c">…</span>. Click a name to open its documentation.`,

@@ -115,6 +115,10 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Flux RSS : titre, date et lien]
 - ZATAZ              https://www.zataz.com/feed/
 - SecurityWeek       https://www.securityweek.com/feed/
+- ITdaily FR         https://itdaily.fr/feed/
+- ITdaily NL         https://itdaily.be/feed/
+- ITdaily EN         https://itdaily.com/feed/
+- IT-Connect         https://www.it-connect.fr/feed/
 
 [Boîte à outils : Réseau et connexion]
 - MyIP.nl              https://myip.nl/  (adresse IP, VPN, fuites DNS)

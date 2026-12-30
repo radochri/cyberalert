@@ -33,7 +33,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
-| Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ et de SecurityWeek) ; la boîte à outils est un texte fixe d'`index.html` |
+| Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ, SecurityWeek, ITdaily et IT-Connect) ; la boîte à outils est un texte fixe d'`index.html` |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
 Le programme GitHub est lancé chaque heure (h:05) par une tâche [cron-job.org](https://cron-job.org), avec une clé GitHub limitée à ce dépôt (permission **Actions**) et à renouveler avant son expiration. L'horaire interne d'`actualisation.yml` (h:17 et h:47), irrégulier, sert de secours.
