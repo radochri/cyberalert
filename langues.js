@@ -35,6 +35,9 @@ fiabilité d'un site|website trustworthiness|betrouwbaarheid van een site
 déchiffrement gratuit|free decryption|gratis ontsleuteling
 Vulnérabilités et menaces|Vulnerabilities and threats|Kwetsbaarheden en dreigingen
 registre officiel des CVE|official CVE registry|officieel CVE-register
+réseau mondial des CERT, CVSS et EPSS|global CERT network, CVSS and EPSS|wereldwijd CERT-netwerk, CVSS en EPSS
+base américaine des vulnérabilités|US vulnerability database|Amerikaanse databank van lekken
+alertes et avis français|French alerts and advisories|Franse waarschuwingen en adviezen
 alertes et failles exploitées|alerts and exploited flaws|waarschuwingen en misbruikte lekken
 techniques d'attaque|attack techniques|aanvalstechnieken
 Identité et vie privée|Identity and privacy|Identiteit en privacy

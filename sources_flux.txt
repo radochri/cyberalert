@@ -137,8 +137,11 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - No More Ransom       https://www.nomoreransom.org/fr/index.html  (déchiffrement gratuit)
 
 [Boîte à outils : Vulnérabilités et menaces]
-- CVE.org              https://www.cve.org/  (registre officiel des CVE)
+- FIRST                https://www.first.org/  (réseau mondial des CERT, CVSS et EPSS)
 - CISA                 https://www.cisa.gov/  (alertes et failles exploitées)
+- CVE.org              https://www.cve.org/  (registre officiel des CVE)
+- NVD                  https://nvd.nist.gov/  (base américaine des vulnérabilités)
+- CERT-FR              https://cert.cyber.gouv.fr/  (alertes et avis français)
 - MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
 
 [Boîte à outils : Identité et vie privée]
