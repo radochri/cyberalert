@@ -4,6 +4,7 @@
 2026-12-21|Services de livraison|Non précisé|Faux message de colis en attente|Livraison|Safeonweb|https://safeonweb.be/fr/actualite/vous-attendez-un-colis-mefiez-vous-des-faux-messages-de-livraison
 2026-12-20|Police de Liège|Téléphone|Faux policier, prétexte de prévention des vols|Police et justice|Soirmag|https://1001rss.com/article/4643765-un-faux-policier-appelle-les-habitants-de-liege-la-police-lance-un-avertissement
 2026-12-16|SPF Finances|E-mail|Faux remboursement, vise la banque et itsme|Service public|Police fédérale|https://www.police.be/5998/fr/actualites/un-remboursement-du-spf-finances-attention-aux-arnaques-lavertissement-extrait-de-role
+2026-12-14|itsme|Non précisé|Fausse vérification de compte, menace de blocage|Identité numérique|Police fédérale|https://www.police.be/5998/fr/actualites/mise-jour-de-lapplication-itsme-attention-aux-arnaques|Fake account check, threat of blocking|Valse accountcontrole, dreiging met blokkering
 2026-12-10|Hôtels|WhatsApp|Fausse demande sur une vraie réservation|Voyage|Safeonweb|https://safeonweb.be/fr/actualite/attention-de-faux-messages-whatsapp-circulent-au-sujet-de-vos-reservations-dhotel
 2026-12-08|Votre direction|WhatsApp|Voix imitée par IA, virement urgent|Entreprise|Safeonweb|https://safeonweb.be/en/news/warning-scammers-can-imitate-your-bosss-voice
 2026-11-17|Vendeurs de pellets et de bois|Non précisé|Fausses offres de chauffage|Commerce|Safeonweb|https://safeonweb.be/fr/actualite/pellets-ou-bois-de-chauffage-attention-aux-fausses-offres
@@ -17,4 +18,5 @@
 2026-09-18|Banques et opérateurs télécom|Téléphone|Application à installer, carte contre le téléphone|Banque|Safeonweb|https://safeonweb.be/en/news/beware-fraudulent-phone-calls-asking-you-install-app-and-hold-your-card-against-your
 2026-09-16|Société de recouvrement|E-mail|Menace de saisie pour une fausse dette|Entreprise|Safeonweb|https://safeonweb.be/en/news
 2026-09-11|Fraudstop|Téléphone|Faux service antifraude : raccrocher|Banque|Safeonweb|https://safeonweb.be/en/news
+2026-08-26|Mondial Relay|E-mail|Faux avis de passage, colis en suspens|Livraison|Police fédérale|https://www.police.be/5998/fr/actualites/les-arnaques-aux-colis-continuent-et-se-perfectionnent-toujours-plus|Fake delivery notice, parcel on hold|Vals bericht van bezorging, pakje in wacht
 2026-07-29|Boutiques de climatiseurs|Site web|Faux climatiseurs à prix cassé|Commerce|RTBF|https://www.rtbf.be/article/canicule-le-spf-economie-met-en-garde-contre-une-explosion-des-arnaques-aux-climatiseurs-11763977

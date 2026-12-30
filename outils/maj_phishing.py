@@ -1,6 +1,6 @@
 """Campagnes de phishing en Belgique : python3 outils/maj_phishing.py  ->  phishing.txt
 
-Source : flux RSS publics de Safeonweb (FR, NL, EN).
+Sources : flux RSS publics de Safeonweb et des communiqués fédéraux news.belgium.be (FR, NL, EN).
 Le flux de la Police fédérale refuse les accès depuis GitHub (constaté le 29/12/2026) : ses alertes s'ajoutent à la main.
 Ligne : date|nom utilisé|canal|scénario|thème|source|lien|titre anglais|titre néerlandais (les deux derniers facultatifs)
 Le script ajoute des lignes ou précise un lien ; il n'en supprime jamais et ne modifie pas un texte rédigé à la main.
@@ -14,12 +14,17 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 FICHIER = "phishing.txt"
-SAFE = "https://safeonweb.be/{}/rss"
+# nom affiché, adresse du flux, début des liens, tri strict (flux généraliste)
+FLUX = [
+    ("Safeonweb", "https://safeonweb.be/{}/rss", "https://safeonweb.be/", False),
+    ("news.belgium.be", "https://news.belgium.be/{}/feeds/all", "https://news.belgium.be/fr/", True),
+]
+ALERTE = r"attention|gare aux?|méfi|vigilan|avertissement|mise en garde|messages?|mails?|\bsms\b|appels?|phishing|hame[çc]onn|arnaque|au nom d"
 AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"
 
 ARNAQUE = r"\bfaux\b|\bfausses?\b|arnaqu|escro[cq]|fraud|phishing|hame[çc]onn|smishing|quishing|usurp|imit(?:er|ent|e)\b|pi[èe]ge|suspects?\b"
 # Bilans, campagnes de sensibilisation et enquêtes judiciaires : ce ne sont pas des campagnes de phishing
-EXCLUS = r"centre pour la cybers|\bCCB\b|campagne|millions? de|statisti|liste des|arrest|arrêt[ée]|interpell|condamn|démantel|perquisition|enquête|procès|podcast|webinaire"
+EXCLUS = r"centre pour la cybers|\bCCB\b|campagne(?! (?:de |d')(?:phishing|hame|faux|fausses|fraud|arnaque))|millions? de|statisti|liste des|arrest|arrêt[ée]|interpell|condamn|démantel|perquisition|enquête|procès|podcast|webinaire"
 
 # Premier motif trouvé dans le titre, puis dans le résumé
 NOMS = [
@@ -94,14 +99,14 @@ def premier(regles, *textes, defaut):
     return defaut
 
 
-def retenu(t):
-    return bool(re.search(ARNAQUE, t, re.I)) and not re.search(EXCLUS, t, re.I)
+def retenu(t, strict=False):
+    return bool(re.search(ARNAQUE, t, re.I)) and not re.search(EXCLUS, t, re.I) and (not strict or bool(re.search(ALERTE, t, re.I)))
 
 
-def ligne(x, autres):
+def ligne(x, source, autres):
     canaux = [n for n, m in CANAUX if re.search(m, x["t"] + " " + x["r"], re.I)][:2]
     champs = [x["j"], premier(NOMS, x["t"], x["r"], defaut="Non précisé"), " et ".join(canaux) or "Non précisé", titre(x["t"]),
-              premier(THEMES, x["t"], x["r"], defaut="Autre"), "Safeonweb", x["u"]]
+              premier(THEMES, x["t"], x["r"], defaut="Autre"), source, x["u"]]
     # Même date de publication à la seconde près : même article dans l'autre langue
     trad = [[titre(a["t"]) for a in liste if a["p"] == x["p"]] for liste in autres]
     if any(len(t) == 1 for t in trad):
@@ -109,45 +114,47 @@ def ligne(x, autres):
     return "|".join(champs)
 
 
-def fusionner(actuel, safe):
+def fusionner(actuel, lus):
+    """lus : pour chaque flux lisible, (source, début des liens, strict, [articles fr, en, nl])."""
     lignes = [l for l in actuel.strip().split("\n") if l and not l.startswith("#")]
     ajouts = 0
-    fr, en, nl = safe
-    for x in fr:
-        if not retenu(x["t"]) or not re.match(r"https://safeonweb\.be/[^\s|<>\"]+$", x["u"]) or any(x["u"] == l.split("|")[6] for l in lignes):
-            continue
-        # Déjà saisi à la main pour ce jour : seul un lien général est précisé
-        memes = [n for n, l in enumerate(lignes) if l.split("|")[0] == x["j"] and l.split("|")[5] == "Safeonweb" and "/fr/actualite/" not in l.split("|")[6]]
-        if memes:
-            c = lignes[memes[0]].split("|")
-            if c[6].rstrip("/") == "https://safeonweb.be/en/news":
-                c[6] = x["u"]
-                lignes[memes[0]] = "|".join(c)
-            continue
-        lignes.append(ligne(x, (en, nl)))
-        ajouts += 1
+    for source, base, strict, (fr, en, nl) in lus:
+        for x in fr:
+            if not retenu(x["t"], strict) or not re.match(re.escape(base) + r"[^\s|<>\"]+$", x["u"]) or any(x["u"] == l.split("|")[6] for l in lignes):
+                continue
+            # Déjà saisi à la main pour ce jour : seul un lien général est précisé
+            memes = [n for n, l in enumerate(lignes) if l.split("|")[0] == x["j"] and l.split("|")[5] == source and "/fr/" not in l.split("|")[6]]
+            if memes:
+                c = lignes[memes[0]].split("|")
+                if c[6].rstrip("/") == "https://safeonweb.be/en/news":
+                    c[6] = x["u"]
+                    lignes[memes[0]] = "|".join(c)
+                continue
+            lignes.append(ligne(x, source, (en, nl)))
+            ajouts += 1
     lignes.sort(key=lambda l: l[:10], reverse=True)
     return lignes, ajouts
 
 
 def main():
-    try:
-        safe = [lire(SAFE.format("fr"))]
-        if not safe[0]:
-            raise ValueError("flux Safeonweb vide")
-    except (OSError, ValueError, ET.ParseError) as e:  # l'heure affichée ne doit pas annoncer une vérification qui n'a pas eu lieu
-        sys.exit(f"{e} : fichier précédent conservé")
-    for langue in ("en", "nl"):
-        try:
-            safe.append(lire(SAFE.format(langue)))
-        except (OSError, ValueError, ET.ParseError) as e:
-            print(f"::warning::{e}")
-            safe.append([])
-    lignes, ajouts = fusionner(open(FICHIER, encoding="utf-8").read(), safe)
+    lus = []
+    for source, url, base, strict in FLUX:
+        langues = []
+        for langue in ("fr", "en", "nl"):
+            try:
+                langues.append(lire(url.format(langue)))
+            except (OSError, ValueError, ET.ParseError) as e:
+                print(f"::warning::{e}")
+                langues.append([])
+        if langues[0]:
+            lus.append((source, base, strict, langues))
+        elif source == "Safeonweb":  # source principale : l'heure affichée ne doit pas annoncer une vérification qui n'a pas eu lieu
+            sys.exit("Flux Safeonweb illisible : fichier précédent conservé")
+    lignes, ajouts = fusionner(open(FICHIER, encoding="utf-8").read(), lus)
     maj = datetime.now(ZoneInfo("Europe/Brussels")).strftime("%d/%m/%Y à %H:%M")
     with open(FICHIER, "w", encoding="utf-8") as f:
         f.write(f"#maj {maj}\n" + "\n".join(lignes) + "\n")
-    print(f"{ajouts} campagne(s) ajoutée(s), {len(lignes)} au total ; {len(safe[0])} articles lus")
+    print(f"{ajouts} campagne(s) ajoutée(s), {len(lignes)} au total ; {" ; ".join(f"{s} {len(l[0])} articles" for s, _, _, l in lus)}")
 
 
 if __name__ == "__main__":
