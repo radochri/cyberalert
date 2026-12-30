@@ -1,4 +1,4 @@
-#maj 29/12/2026 à 23:43
+#maj 30/12/2026 à 04:00
 Onefield|2026-12-29|onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r|Technologie|r|||M
 TotalEnergies Belgique|2026-12-24|totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2|Industrie|c|||Nom, Prénom, Adresse e-mail, Références clients internes
 IKEA Belgique (via Yotpo)|2026-12-22|ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x|Commerce|c|935710||Nom, Pseudos, Adresse e-mail
