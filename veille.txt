@@ -1,0 +1,21 @@
+#maj 30/12/2026 à 08:42
+z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
+z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
+z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
+z|2026-12-30T00:19Z|TikTok Hunter, l’étrange chasse aux dollars|https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/
+z|2026-12-30T00:06Z|Crypto.com, 2,9 millions d’adresses électroniques à vendre|https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/
+z|2026-12-29T23:45Z|GTA 6 : un kit d’arnaque informatique vendu 200 dollars|https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/
+z|2026-12-29T23:35Z|Voided : un pirate pirate des pirates et vol 14 435 comptes|https://www.zataz.com/voided/
+z|2026-12-29T18:39Z|Gemini : du code de Google dérobé lors d’une cyberattaque|https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/
+z|2026-12-29T18:29Z|France Alumni victime d’un vol de données personnelles|https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
+z|2026-12-29T17:15Z|Akatsuki Cyber Team : dans les coulisses d’un pirate|https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/
+s|2026-12-30T07:23Z|ezTaxReturn Data Breach Impacts 2.6 Million People|https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/
+s|2026-12-29T17:58Z|Google Working to Identify Hacker Who Stole Gemini AI Code|https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/
+s|2026-12-29T13:02Z|CISO Conversations: James Blake, CISO of CISOs|https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
+s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+s|2026-12-29T10:25Z|HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+s|2026-12-29T08:42Z|PaperCut Rolls Out Patches for Exploited Zero-Days|https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
+s|2026-12-29T08:22Z|Industrial Automation Giant Phoenix Contact Hit by Cyberattack|https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
+s|2026-12-28T12:15Z|Mistral AI Discloses Security Breach Affecting Vibe Users|https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
+s|2026-12-28T09:57Z|UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack|https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
