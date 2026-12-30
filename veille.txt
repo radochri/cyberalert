@@ -1,4 +1,4 @@
-#maj 30/12/2026 à 23:05
+#maj 31/12/2026 à 00:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -64,6 +64,7 @@ te|2026-12-30T05:18Z|LG makes gram Pro 17 with RTX 5060 169 grams lighter|https:
 te|2026-12-29T18:15Z|Google confirms theft of Gemini code, stays silent on model weights|https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/
 te|2026-12-29T15:00Z|Business telecom subscriptions compared: who has the best offer?|https://itdaily.com/blogs/network/business-telecom-subscriptions-compared-fixed-internet/
 te|2026-12-29T13:45Z|Search engine with a mission: is Ecosia a greener alternative to Google?|https://itdaily.com/blogs/software/ecosia-green-alternative-google/
+c|2026-12-30T22:39Z|VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)|https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/
 c|2026-12-30T21:39Z|Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook|https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/
 c|2026-12-30T20:57Z|La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur|https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/
 c|2026-12-30T20:02Z|Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client|https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/
@@ -78,4 +79,3 @@ c|2026-12-29T20:48Z|GLPI : la CISA alerte sur deux failles exploitées, dont une
 c|2026-12-29T20:06Z|Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël|https://www.it-connect.fr/google-vol-code-gemini-4/
 c|2026-12-29T19:35Z|Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source|https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/
 c|2026-12-29T19:11Z|Quel iPad Air reconditionné pour vos usages professionnels ?|https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/
-c|2026-12-29T15:58Z|ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS|https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/
