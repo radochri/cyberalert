@@ -1,7 +1,7 @@
 """Actualité cyber : python3 outils/maj_veille.py  ->  veille.txt
 
-Sources : flux RSS publics de ZATAZ (français) et de SecurityWeek (anglais). Seuls le titre, la date et le lien sont repris.
-Ligne : source (z ou s)|date UTC|titre|lien. Si un flux est illisible, ses anciennes lignes sont conservées.
+Sources : flux RSS publics de ZATAZ (français), SecurityWeek (anglais), ITdaily (français, néerlandais, anglais) et IT-Connect (français). Seuls le titre, la date et le lien sont repris.
+Ligne : source (z, s, tf, tn, te ou c)|date UTC|titre|lien. Si un flux est illisible, ses anciennes lignes sont conservées.
 """
 import html
 import re
@@ -13,7 +13,14 @@ from zoneinfo import ZoneInfo
 
 FICHIER = "veille.txt"
 AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"
-FLUX = {"z": ("https://www.zataz.com/feed/", "https://www.zataz.com/"), "s": ("https://www.securityweek.com/feed/", "https://www.securityweek.com/")}
+FLUX = {
+    "z": ("https://www.zataz.com/feed/", "https://www.zataz.com/"),
+    "s": ("https://www.securityweek.com/feed/", "https://www.securityweek.com/"),
+    "tf": ("https://itdaily.fr/feed/", "https://itdaily.fr/"),
+    "tn": ("https://itdaily.be/feed/", "https://itdaily.be/"),
+    "te": ("https://itdaily.com/feed/", "https://itdaily.com/"),
+    "c": ("https://www.it-connect.fr/feed/", "https://www.it-connect.fr/"),
+}
 MAX = 20
 
 

@@ -34,7 +34,7 @@ jobs:
       - name: Fuites (FrenchBreaches)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_fuites.py || echo "::warning::Fuites non actualisées"
-      - name: Veille (ZATAZ, SecurityWeek)
+      - name: Veille (ZATAZ, SecurityWeek, ITdaily, IT-Connect)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_veille.py || echo "::warning::Veille non actualisée"
       - name: Vulnérabilités (NVD, CISA KEV, EPSS)
