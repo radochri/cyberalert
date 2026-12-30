@@ -163,6 +163,15 @@ li:nth-child(even):not(.head){background:var(--pan)}
 @media(min-width:1100px){body{display:flex;flex-direction:column}#nav{flex:none;position:relative;padding:.55rem 1.6rem;justify-content:flex-start;gap:1.4rem}#tabs{margin-left:auto}#nav button{padding:0 .9rem}.app{height:auto;flex:1 1 0;min-height:0;padding-top:1rem}}
 @media(min-width:1100px){.dash>div:first-child>p{margin-top:0;font-size:.85rem;line-height:1.25}}
 @media(min-width:1100px){.ph .cs{font-size:1rem;line-height:1.28;gap:.22rem;padding:.55rem .9rem}.ph ol{gap:.4rem}.ph .dash ol li{font-size:1rem;line-height:1.28}}
+/* Barre du haut : plus grande et plus contrastée ; data-p = profil choisi */
+#nav{background:#17333f;border-bottom:3px solid var(--slate);box-shadow:0 3px 12px rgba(0,0,0,.45)}
+#nav button{background:#0f2029;border-color:#4d7285;color:#fff;font-weight:600}#nav button:hover{background:#24495a}
+#prof button[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#07141b;font-weight:700}
+#lang button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#07141b}
+#nav #tabs button[aria-pressed=true]{background:#2f5a6e;border-color:#fff;color:#fff}
+#nav #tabs button[aria-current]{background:#fff;border-color:#fff;color:#07141b;font-weight:700;box-shadow:inset 0 -4px 0 #e0342a}
+@media(max-width:560px){#nav #tabs button{font-size:.95rem;padding:0 .7rem;min-height:46px}#nav[data-p=t] #tabs{margin-right:-12px;padding-right:12px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}#nav #tabs.fin{-webkit-mask-image:none;mask-image:none}#nav #tabs{scrollbar-width:none}}
+@media(min-width:1100px){#nav{padding:.4rem 1.6rem;flex-wrap:nowrap}#nav button{min-height:2.5rem;font-size:.95rem;padding:0 .8rem}#nav:not([data-p=t]) button{font-size:1.1rem;padding:0 1.3rem}#nav[data-p=t]{gap:.8rem}#nav[data-p=t] #tabs{gap:.3rem}:lang(nl) #nav[data-p=t] button{padding:0 .55rem;font-size:.9rem}#nav h1{font-size:1.75rem}}
 /* Signature */
 .sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig a{text-decoration:underline}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
 @media(min-width:1100px){.sig{position:fixed;right:1.6rem;bottom:.28rem;padding:0;font-size:.78rem}}
@@ -291,9 +300,11 @@ const V={f:'app',h:'h-app',p:'p-app',c:'c-app',e:'e-app',n:'n-app',k:'k-app'},N=
 const P={u:['Internaute',['f','h','k']],i:['ICT',['p','c','e','n']],t:['Les deux',['f','h','k','p','c','e','n']]};
 const H={'#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e','#veille':'n','#fakenews':'k'},HP={'#internaute':'u','#ict':'i','#utilisateur':'u','#it':'i','#tout':'t'};
 const ready={},$=i=>document.getElementById(i),T={view:'f',mode:'a',prof:'t'};
-const paint=()=>{
+const paint=()=>{$('nav').dataset.p=T.prof;
 $('prof').innerHTML=Object.keys(P).map(k=>`<button data-p="${k}" aria-pressed="${k===T.prof}">${P[k][0]}</button>`).join('');
-$('tabs').innerHTML=`<button data-v="a" class="pg" aria-pressed="${T.mode==='a'}">Alternance</button>`+P[T.prof][1].map(k=>`<button data-v="${k}" aria-pressed="${T.mode===k}"${T.view===k?' aria-current="true"':''}>${N[k]}</button>`).join('')};
+$('tabs').innerHTML=`<button data-v="a" class="pg" aria-pressed="${T.mode==='a'}">Alternance</button>`+P[T.prof][1].map(k=>`<button data-v="${k}" aria-pressed="${T.mode===k}"${T.view===k?' aria-current="true"':''}>${N[k]}</button>`).join('');
+/* Smartphone : l'onglet choisi reste visible dans la barre qui défile */
+setTimeout(()=>{const o=$('tabs');o.onscroll=()=>o.classList.toggle('fin',o.scrollLeft+o.clientWidth>=o.scrollWidth-4);const c=o.querySelector('[aria-current]');if(!c||o.scrollWidth<=o.clientWidth)return;const a=o.getBoundingClientRect(),b=c.getBoundingClientRect();o.scrollLeft+=b.left-a.left-(a.width-b.width)/2},60)};
 T.show=v=>{const autre=T.view!==v;T.view=v;for(const k in V)$(V[k]).hidden=k!==v;paint();if(autre)scrollTo(0,0);if(ready[v])ready[v]()};
 T.add=(v,f)=>{ready[v]=f;if(T.view===v)f()};
 T.has=v=>v in ready;
