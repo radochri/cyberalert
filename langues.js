@@ -371,6 +371,7 @@ Boutiques de climatiseurs|Air conditioner shops|Webshops voor airco's
 Concours de vote|Voting contests|Stemwedstrijden
 Fournisseurs|Suppliers|Leveranciers
 Hôtels|Hotels|Hotels
+Restaurants (réveillon)|Restaurants (New Year's Eve)|Restaurants (oudejaarsavond)
 Just-on-web (SPF Justice)|Just-on-web (FPS Justice)|Just-on-web (FOD Justitie)
 Police de Liège|Liège police|Politie Luik
 Police ou banque|Police or bank|Politie of bank
