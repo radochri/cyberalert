@@ -163,7 +163,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - NVD                  https://nvd.nist.gov/  (base américaine des vulnérabilités)
 - CERT-FR              https://cert.cyber.gouv.fr/  (alertes et avis français)
 - MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
-- Ransomware.live      https://www.ransomware.live/map/BE  (revendications de rançongiciels, Belgique)
 
 [Boîte à outils : Identité et vie privée]
 - Have I Been Pwned    https://haveibeenpwned.com/  (e-mail présent dans une fuite)
@@ -178,13 +177,8 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - EIZO                 https://www.eizo.be/fr/software/test-de-moniteur  (test d'écran)
 
 [Boîte à outils : Désinformation]
-- AFP Factuel          https://factuel.afp.com/  (vérification des faits)
-- EDMO Belux           https://belux.edmo.eu/  (Belgique et Luxembourg)
 - Genspark             https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
 - Manus                https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
-
-[Boîte à outils : Contenu généré par IA ?]
-- Pangram              https://www.pangram.com/fr  (détecte textes, images et vidéos IA)
 
 [Boîte à outils : Garde-fous]
 - Factoscope           https://factoscope.fr/  (vérification et éducation aux médias)

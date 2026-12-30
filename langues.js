@@ -105,6 +105,7 @@ en 30 jours|in 30 days|in 30 dagen
 en 90 jours|in 90 days|in 90 dagen
 incident|incident|incident
 incidents|incidents|incidenten
+derniers incidents|latest incidents|laatste incidenten
 confirmés|confirmed|bevestigd
 critiques|critical|kritiek
 Organisation|Organisation|Organisatie
@@ -355,6 +356,7 @@ Canaux utilisés|Channels used|Gebruikte kanalen
 Thèmes|Themes|Thema's
 campagne|campaign|campagne
 campagnes|campaigns|campagnes
+dernières campagnes|latest campaigns|laatste campagnes
 Tous les canaux|All channels|Alle kanalen
 Canal|Channel|Kanaal
 Aucune campagne pour ces filtres|No campaigns match these filters|Geen campagnes voor deze filters
