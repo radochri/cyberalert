@@ -132,12 +132,13 @@ li:nth-child(even):not(.head){background:var(--pan)}
 .vl time{display:block;color:var(--soft);font-size:.82rem}.vl .new time{color:var(--red);font-weight:600}.vl a{font-weight:600}
 .oc{border:1px solid var(--line);border-radius:4px;padding:.8rem 1rem}.ou h3{margin:.8rem 0 .3rem;font-size:1rem;color:var(--slate)}.ou ul{list-style:none;margin:0;padding:0}.ou li{padding:.2rem 0;line-height:1.3}.ou a{font-weight:600;text-decoration:underline;margin-right:.5rem}.ou span{color:var(--soft);font-size:.88rem}
 @media(min-width:1100px){.ve:not([hidden]){display:flex;flex-direction:column;padding:1rem 1.6rem 1.7rem}.ve .vi{flex:none;font-size:.85rem}
-.vg{flex:1;min-height:0;grid-template-columns:1fr 1fr 1.3fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}.vg .oc{grid-column:3;grid-row:1/3}.vg section{min-height:0;overflow:hidden;display:flex;flex-direction:column}.vl{flex:1;min-height:0;overflow:hidden}.vl li[hidden]{display:none}
-.og{columns:2;column-gap:1.4rem}.ou{break-inside:avoid}.ou:first-child h3{margin-top:.5rem}.ou li{padding:.22rem 0}.ou span{display:block}}
+.vg{flex:1;min-height:0;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr) auto}.vg .oc{grid-column:1/-1}.vg section{min-height:0;overflow:hidden;display:flex;flex-direction:column}.vl{flex:1;min-height:0;overflow:hidden}.vl li[hidden]{display:none}
+.og{display:grid;grid-template-columns:repeat(8,auto);justify-content:space-between;gap:0 1rem}}
+@media(max-width:1099px){.og{display:grid;gap:.2rem 1rem;grid-template-columns:1fr 1fr}.ve .ou li>span{display:block}}
 /* Neutralise les styles de liste des autres vues */
 .ve .vl li,.ve .ou li{display:block;height:auto;white-space:normal;grid-template-columns:none}.ve .vl li>*,.ve .ou li>*{overflow:visible;text-overflow:clip;white-space:normal;position:static;margin-left:0;text-align:left;grid-area:auto}
 .ve .ou li{border:0;background:none;padding:.18rem 0}.ve .ou li:nth-child(n){background:none}.ve .ou li>a{display:inline}.ve .vl li>a{display:block;font-size:1rem}.ve .vl li>time{display:block;font-size:.82rem}
-@media(min-width:1100px){.ve .ou li>span{display:block;font-size:.85rem;line-height:1.2}.ve .vl li{padding:.4rem .7rem}.ve .ou li{padding:.09rem 0}.ve .ou h3{margin:.5rem 0 .15rem}.ve .oc{padding:.6rem 1rem}.ve .vg{gap:1.2rem}.ve .vg>section,.ve .vg h2{margin-top:0}.ve .vi{margin-bottom:.6rem}.ve .vl li>a{font-size:.95rem}}
+@media(min-width:1100px){.ve .ou li>span{display:none}.ve .vl li{padding:.4rem .7rem}.ve .ou li{padding:.04rem 0}.ve .ou li>a{font-size:max(.85rem,11.5px);margin:0}.ve .ou h3{margin:0 0 .1rem;font-size:max(.8rem,11px);max-width:9.5rem;line-height:1.15}.ve .oc{padding:.45rem .9rem .5rem}.ve .vg .oc h2{font-size:.95rem;margin-bottom:.3rem}.ve .vg{gap:1.2rem}.ve .vg>section,.ve .vg h2{margin-top:0}.ve .vi{margin-bottom:.6rem}.ve .vl li>a{font-size:.95rem}}
 /* Bandeau fixe : profil et onglets */
 #nav{position:sticky;top:0;z-index:9;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem .6rem;padding:.5rem 16px;background:var(--bg);border-bottom:1px solid var(--line)}
 #nav h1{font-size:1.65rem;white-space:nowrap;display:flex;align-items:center;gap:.5rem}#nav h1 img{width:2.6rem;height:2.6rem;margin:-.3rem 0}
@@ -552,6 +553,7 @@ try{sessionStorage.setItem('cyberalertVu','1')}catch(e){}const v=document.getEle
 (()=>{const $=i=>document.getElementById(i),L={z:[],s:[],t:[],c:[]};let t0=0;
 const BASE={z:'https://www.zataz.com/',s:'https://www.securityweek.com/',t:{fr:'https://itdaily.fr/',nl:'https://itdaily.be/',en:'https://itdaily.com/'}[LANGUE],c:'https://www.it-connect.fr/'},IT='t'+LANGUE[0];$('n-t').lang=LANGUE;
 const draw=()=>{if($('n-app').hidden)return;const large=innerWidth>=1100;
+for(const a of document.querySelectorAll('.ou li>a'))a.title=a.nextElementSibling.textContent;
 for(const k in L){const ul=$('n-'+k);ul.innerHTML='';for(const [i,x] of L[k].entries()){if(!large&&i>=8)break;
 const li=document.createElement('li'),d=new Date(x.d),h=document.createElement('time'),a=document.createElement('a');
 h.dateTime=x.d;h.textContent=d.toLocaleDateString(LOC,{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});
