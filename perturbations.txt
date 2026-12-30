@@ -1,1 +1,11 @@
-#maj 30/12/2026 à 19:50
+#maj 30/12/2026 à 19:47
+r|2026-12-30T17:21Z|Cyberattaques : Nagelmackers rétablit progressivement ses services bancaires|||https://www.rtbf.be/article/cyberattaques-nagelmackers-retablit-progressivement-ses-services-bancaires-11835991
+i|2026-12-30T10:50Z|Beobank suspend aussi les paiements instantanés au Nouvel An face à la cybermenace|Beobank also pauses instant payments around New Year due to cyber threat|Beobank pauzeert instantbetalingen ook rond nieuwjaar wegens cyberdreiging|https://itdaily.fr/nouvelles/securite/beobank-paiements-instantanes-nouvel-an-cybermenace/
+i|2026-12-30T05:38Z|Cyberincident chez Nagelmackers toujours pas résolu, aucune donnée de clients divulguée|Cyber incident at Nagelmackers still unresolved, no customer data leaked|Cyberincident bij Nagelmackers nog steeds niet opgelost, geen klantgegevens gelekt|https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/
+r|2026-12-28T13:28Z|"On a dû revenir à l’ancienne" : quand les cyberattaques ramènent les banques au téléphone et aux guichets|||https://www.rtbf.be/article/on-a-du-revenir-a-l-ancienne-quand-les-cyberattaques-ramenent-les-banques-au-telephone-et-aux-guichets-11835326
+b|2026-12-27T11:00Z|Fédération Wallonie-Bruxelles|||https://jasperbernaers.com/belgium-breach-tracker/#2026-federation-wallonie-bruxelles
+b|2026-12-15T11:00Z|ISSeP|||https://jasperbernaers.com/belgium-breach-tracker/#2026-issep
+b|2026-12-07T11:00Z|ULB|||https://jasperbernaers.com/belgium-breach-tracker/#2026-ulb
+b|2026-11-25T11:00Z|Constructiv|||https://jasperbernaers.com/belgium-breach-tracker/#2026-constructiv
+b|2026-11-05T11:00Z|Labo Maenhout|||https://jasperbernaers.com/belgium-breach-tracker/#2026-labo-maenhout
+b|2026-11-02T11:00Z|Fridges of Delhaize, Carrefour and Spar|||https://jasperbernaers.com/belgium-breach-tracker/#2026-fridges-of-delhaize-carrefour-and-spar
