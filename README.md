@@ -9,9 +9,9 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 
 | Profil | Vues | Lien direct |
 |---|---|---|
-| Internaute | Fuites, Phishing | `#internaute` |
+| Internaute | Fuites, Phishing, Fakenews | `#internaute` |
 | ICT | Pannes, CVE, Échéances, Veille | `#ict` |
-| Les deux (par défaut) | Les six | `#tout` |
+| Les deux (par défaut) | Les sept | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).
 Liens directs vers une vue : `#fuites`, `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
@@ -33,6 +33,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
+| Fakenews | `fakenews.txt` | GitHub Actions, toutes les heures (`outils/maj_fakenews.py`, flux RSS de Faky, RTBF) ; les conseils et les sites de référence sont un texte fixe d'`index.html` et de `langues.js` |
 | Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ, SecurityWeek, ITdaily et IT-Connect) ; la boîte à outils est un texte fixe d'`index.html` |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 

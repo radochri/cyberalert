@@ -34,6 +34,21 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - IBPT               https://www.ibpt.be/consommateurs/telephonie-internet-tv/fraudes-dans-les-telecoms
 
 
+=== FAKENEWS (toutes les heures) ===
+
+[Flux RSS]
+- Faky (RTBF)        https://rss.rtbf.be/article/rss/highlight_rtbf_fact-checking.xml?source=internal
+
+[Liens simples, sans lecture automatique]
+- deCheckers         https://decheckers.be/
+- EDMO Belux         https://belux.edmo.eu/fr/
+- AFP Factuel        https://factuel.afp.com/
+- Centre de crise    https://centredecrise.be/fr/risques-en-belgique/risques-pour-la-securite/desinformation/fact-checking
+- TinEye             https://tineye.com/
+- Google Images      https://images.google.com/
+- Pangram            https://www.pangram.com/fr
+
+
 === CVE (toutes les 3 heures) ===
 
 [Fichiers de données]
