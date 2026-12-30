@@ -1,4 +1,4 @@
-#maj 30/12/2026 à 09:07
+#maj 30/12/2026 à 09:33
 2026-12-29|SPF Finances|E-mail|Faux contrôle bancaire après la cyberattaque|Service public|L'Informatique|https://www.linformatique.org/spf-finances-belgique-cyberattaque-600000-phishing-bancaire
 2026-12-21|SPF Finances et e-Box|E-mail|Faux avertissement-extrait de rôle|Service public|Police locale|https://www.police.be/5305/actualites/attention-aux-faux-e-mails-du-spf-finances-protegez-vous-contre-les-tentatives-de-fraude
 2026-12-21|Services de livraison|Non précisé|Faux message de colis en attente|Livraison|Safeonweb|https://safeonweb.be/fr/actualite/vous-attendez-un-colis-mefiez-vous-des-faux-messages-de-livraison
