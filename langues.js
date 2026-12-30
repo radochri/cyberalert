@@ -482,6 +482,7 @@ const noeud=n=>{if((n.nodeType===1?n:n.parentElement)?.closest('[data-brut]'))re
  for(const a of attrs)if(n.hasAttribute(a)){const o=n.getAttribute(a),v=t(o);if(v!==o)n.setAttribute(a,v)}
  n.childNodes.forEach(noeud)};
 document.documentElement.lang=LANGUE;
+{const d={nl:"CyberAlert.be: phishing, datalekken en CVE's in België",en:"CyberAlert.be: phishing, data breaches and CVEs in Belgium"}[LANGUE];if(d)document.title=d}
 {const d={nl:"Lopende phishing en oplichting in België, datalekken, storingen, misbruikte CVE-kwetsbaarheden en einde van ondersteuning. Gratis, dagelijks bijgewerkt.",en:"Current phishing and scams in Belgium, data breaches, outages, exploited CVE vulnerabilities and end-of-support dates. Free, updated daily."}[LANGUE];if(d)document.querySelector('meta[name=description]').content=d}
 document.querySelectorAll('[data-t]').forEach(e=>{if(BL[e.dataset.t])e.innerHTML=BL[e.dataset.t][k]});
 noeud(document.body);
