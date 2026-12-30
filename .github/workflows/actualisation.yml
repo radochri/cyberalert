@@ -6,7 +6,13 @@ on:
   push:
     branches: [main]
     paths: [.github/workflows/actualisation.yml, outils/**]
+  # Appel horaire de cron-job.org, ou bouton Run workflow
   workflow_dispatch:
+    inputs:
+      tout:
+        description: Actualiser aussi CVE et échéances, même récentes
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: actualisation
@@ -20,7 +26,7 @@ jobs:
         id: age
         run: |
           recent=$(python3 -c "import json,time;print(int(time.time()*1000-json.load(open('cve.json'))['maj_ms']<9e6))" || echo 0)
-          if [ "${{ github.event_name }}" = workflow_dispatch ]; then recent=0; fi
+          if [ "${{ inputs.tout }}" = true ]; then recent=0; fi
           echo "recent=$recent" >> "$GITHUB_OUTPUT"
           maj=$(head -1 fuites.txt | sed -E 's#^.maj ([0-9]+)/([0-9]+)/([0-9]+) à (.*)$#\3-\2-\1 \4#')
           age=$(( $(date +%s) - $(TZ=Europe/Brussels date -d "$maj" +%s || echo 0) ))
