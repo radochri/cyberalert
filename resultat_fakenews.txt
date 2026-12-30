@@ -1,12 +1,16 @@
-== Faky : HTTP 200, 21545 octets, 20 articles, de 03/05/2023 à 10/12/2026
-10/12/2026 | "Chaque voix compte, et après ?" : les présidents de partis ont-ils dit vrai face aux jeunes ? | https://www.rtbf.be/article/chaque-voix-compte-et-apres-les-presidents-de-partis-ont-ils-dit-vrai-face-aux-jeunes-11826995
-07/12/2026 | Cette image de prisonniers ukrainiens tatoués avec des croix gammées a été générée par IA | https://www.rtbf.be/article/cette-image-de-prisonniers-ukrainiens-tatoues-avec-des-croix-gammees-a-ete-generee-par-ia-11826549
-07/12/2026 | Espagne : une vague inédite de désinformation a ciblé le cœur de la démocratie avant les élections | https://www.rtbf.be/article/espagne-une-vague-inedite-de-desinformation-a-cible-le-c-ur-de-la-democratie-avant-les-elections-11823708
-04/12/2026 | En 30 ans, les prix ont quasiment doublé, et pourtant notre pouvoir d’achat a quand même augmenté : comment est-ce possible ? | https://www.rtbf.be/article/en-30-ans-les-prix-ont-quasiment-double-et-pourtant-notre-pouvoir-d-achat-a-quand-meme-augmente-comment-est-ce-possible-11821031
-03/12/2026 | La réforme des aides à l’emploi (APE) menace-t-elle 11.000 jobs, comme le dénonce le PS ? Rien ne permet encore de chiffrer les conséquences | https://www.rtbf.be/article/la-reforme-des-aides-a-l-emploi-ape-menace-t-elle-11-000-jobs-comme-le-denonce-le-ps-rien-ne-permet-encore-de-chiffrer-les-consequences-11824361
-16/11/2026 | Un blackout mondial ce 17 novembre ? Aucun élément factuel ne vient appuyer la thèse | https://www.rtbf.be/article/un-blackout-mondial-ce-17-novembre-aucun-element-factuel-ne-vient-appuyer-la-these-11816194
-10/11/2026 | Les montages présentant le tireur de Cracovie comme "d’extrême gauche" contiennent des images retouchées par IA | https://www.rtbf.be/article/les-montages-presentant-le-tireur-de-cracovie-comme-d-extreme-gauche-contiennent-des-images-retouchees-par-ia-11813771
-22/10/2026 | Les images de cette dame qui s’oppose à des pillards en France ont été détournées sur les réseaux sociaux | https://www.rtbf.be/article/les-images-de-cette-dame-qui-s-oppose-a-des-pillards-en-france-ont-ete-detournees-sur-les-reseaux-sociaux-11803687
-== EDMO FR fact-check : ÉCHEC RemoteDisconnected Remote end closed connection without response
-== EDMO FR tout : ÉCHEC RemoteDisconnected Remote end closed connection without response
-== EDMO EN : ÉCHEC RemoteDisconnected Remote end closed connection without response
+== ITdaily FR : HTTP 200, 15 articles, de 29/12 13:45 à 30/12 15:00, retenus 2
+   30/12 10:50 | Beobank suspend aussi les paiements instantanés au Nouvel An face à la cybermenace
+   30/12 05:38 | Cyberincident chez Nagelmackers toujours pas résolu, aucune donnée de clients divulguée
+== ITdaily NL : HTTP 200, 15 articles, de 29/12 13:45 à 30/12 15:00, retenus 2
+   30/12 10:50 | Beobank pauzeert instantbetalingen ook rond nieuwjaar wegens cyberdreiging
+   30/12 05:38 | Cyberincident bij Nagelmackers nog steeds niet opgelost, geen klantgegevens gelekt
+== ITdaily EN : HTTP 200, 15 articles, de 29/12 13:45 à 30/12 15:00, retenus 2
+   30/12 10:50 | Beobank also pauses instant payments around New Year due to cyber threat
+   30/12 05:38 | Cyber incident at Nagelmackers still unresolved, no customer data leaked
+== RTBF info : HTTP 200, 20 articles, de 28/12 16:34 à 30/12 18:31, retenus 0
+== RTBF économie : HTTP 200, 20 articles, de 08/11 17:01 à 30/12 17:53, retenus 1
+   28/12 14:28 | "On a dû revenir à l’ancienne" : quand les cyberattaques ramènent les banques au téléphone et aux guichets
+== RTBF Belgique : HTTP 200, 20 articles, de 08/11 17:01 à 30/12 19:18, retenus 1
+   30/12 18:21 | Cyberattaques : Nagelmackers rétablit progressivement ses services bancaires
+== RTBF dernière minute : HTTP 200, 10 articles, de 30/12 11:04 à 30/12 18:31, retenus 0
+== L'Echo : HTTP 200, 10 articles, de 28/12 20:09 à 30/12 14:02, retenus 0
