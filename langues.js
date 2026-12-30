@@ -54,6 +54,13 @@ test d'écran|screen test|schermtest
 Désinformation|Disinformation|Desinformatie
 vérification des faits|fact-checking|factchecking
 Belgique et Luxembourg|Belgium and Luxembourg|België en Luxemburg
+vérification par IA, connexion requise|AI fact check, sign-in required|factcheck met AI, aanmelden vereist
+vérification par IA, avec sources|AI fact check, with sources|factcheck met AI, met bronnen
+Contenu généré par IA ?|AI-generated content?|Door AI gemaakt?
+détecte textes, images et vidéos IA|detects AI text, images and video|herkent tekst, beeld en video van AI
+actualité par IA, sources contrôlées|AI news answers, vetted sources|nieuws via AI, gecontroleerde bronnen
+Garde-fous|Safeguards|Houvast
+vérification et éducation aux médias|fact checks and media literacy|factchecks en mediawijsheid
 Références belges|Belgian references|Belgische referenties
 autorité nationale|national authority|nationale autoriteit
 outils pour organisations|tools for organisations|tools voor organisaties

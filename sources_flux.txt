@@ -160,6 +160,15 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Boîte à outils : Désinformation]
 - AFP Factuel          https://factuel.afp.com/  (vérification des faits)
 - EDMO Belux           https://belux.edmo.eu/  (Belgique et Luxembourg)
+- Genspark             https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
+- Manus                https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
+
+[Boîte à outils : Contenu généré par IA ?]
+- Pangram              https://www.pangram.com/fr  (détecte textes, images et vidéos IA)
+- NewsGuard AI         https://www.newsguard.ai/  (actualité par IA, sources contrôlées)
+
+[Boîte à outils : Garde-fous]
+- Factoscope           https://factoscope.fr/  (vérification et éducation aux médias)
 
 [Boîte à outils : Références belges]
 - CCB                  https://ccb.belgium.be/  (autorité nationale)
