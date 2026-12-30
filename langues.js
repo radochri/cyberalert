@@ -76,7 +76,7 @@ Autre|Other|Andere
 Par mois, org. belges|By month, Belgian|Per maand, Belgisch
 Données critiques|Critical data|Kritieke gegevens
 Secteurs, organisations belges|Sectors, Belgian organisations|Sectoren, Belgische organisaties
-org. belges|Belgian org.|Belgische org.
+org. belges|Belgian org.|Belgische
 Plus gros volumes annoncés (personnes)|Largest reported volumes (people)|Grootste gemelde aantallen (personen)
 en 7 jours|in 7 days|in 7 dagen
 en 30 jours|in 30 days|in 30 dagen
