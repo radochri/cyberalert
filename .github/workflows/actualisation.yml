@@ -40,6 +40,9 @@ jobs:
       - name: Fakenews (Faky, RTBF)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_fakenews.py || echo "::warning::Fakenews non actualisées"
+      - name: Services perturbés (Belgium Breach Tracker, ITdaily, RTBF)
+        if: steps.age.outputs.fuites == '1'
+        run: python3 outils/maj_perturbations.py || echo "::warning::Services perturbés non actualisés"
       - name: Vulnérabilités (NVD, CISA KEV, EPSS)
         if: steps.age.outputs.recent == '0'
         run: python3 outils/maj_cve.py
@@ -60,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fuites.txt veille.txt fakenews.txt cve.json alertes.json echeances.json phishing.txt
+          git add fuites.txt veille.txt fakenews.txt perturbations.txt cve.json alertes.json echeances.json phishing.txt
           git diff --cached --quiet && exit 0
           git commit -m "Actualisation des données"
           git pull --rebase
