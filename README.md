@@ -1,7 +1,7 @@
 # CyberAlert.be
 
 Écran d'information à six vues, dérivé de [CyberWatch](https://github.com/radochri/artefact) et indépendant de lui. Page statique, sans installation.
-Adresse : `https://radochri.github.io/cyberalert/`
+Adresse : `https://cyberalert.be/`
 
 ## Profils
 
