@@ -29,6 +29,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Vue | Fichier | Actualisation |
 |---|---|---|
 | Fuites | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
+| Services perturbés (bandeau de Fuites) | `perturbations.txt` | GitHub Actions, toutes les heures (`outils/maj_perturbations.py`, Belgium Breach Tracker, ITdaily et RTBF, tri par mots clés) |
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |

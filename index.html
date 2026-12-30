@@ -41,6 +41,10 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:center}.count{font-size:1.25rem;font-weight:700}
 .app[hidden]{display:none}
 .rl{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between;background:var(--pan);border-left:4px solid var(--slate);border-radius:4px;padding:.45rem .8rem}.rl p{margin:0;flex:1 1 14rem;font-size:.95rem}.rl b{color:var(--ink)}.rl a{color:var(--ink);font-weight:600;border:1px solid var(--line);border-radius:4px;padding:.3rem .8rem;text-decoration:none;white-space:nowrap;background:var(--bg)}.rl a:hover,.rl a:focus-visible{text-decoration:underline}
+.gp{position:relative;background:var(--pan);border-left:4px solid var(--red);border-radius:4px;padding:.45rem .8rem}.gp p{margin:0;font-size:.85rem;color:var(--soft)}.gp p b{color:var(--red);font-size:1rem;margin-right:.3rem}.gp p a{text-decoration:underline;color:var(--ink)}
+.gp ul{margin-top:.2rem}.gp li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.1rem .7rem;height:auto;border:0;padding:.16rem 0;background:none!important;align-items:baseline}.gp li a{font-weight:600}.gp li span{color:var(--soft);font-size:.88rem}.gp button{min-height:1.6rem;font-size:.82rem;padding:0 .7rem;margin-top:.2rem}
+@media(max-width:1099px){.gp li{grid-template-columns:auto auto;justify-content:start;padding:.4rem 0}.gp li a{grid-column:1/-1;order:3}.gp button{min-height:44px}}
+@media(min-width:1100px){.gp:has(button:not([hidden])) p{padding-right:9rem}.gp button{position:absolute;top:.35rem;right:.7rem;margin:0}}
 @media(max-width:1099px){.rl a{min-height:44px;display:flex;align-items:center}}
 .g{display:flex;flex-wrap:wrap;margin:-.2rem}.g>*{margin:.2rem}
 button,select,input[type=search]{font:inherit;font-size:max(16px,.85rem);min-height:max(44px,2rem);border:1px solid var(--line);background:var(--pan);color:var(--ink);padding:0 .8rem;border-radius:4px;max-width:100%}
@@ -185,6 +189,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <select id="sta" aria-label="Statut"><option value="">Tous les statuts</option><option value="c">Confirmée</option><option value="r">Revendiquée</option></select>
 <select id="tri" aria-label="Tri"><option value="d">Plus récentes</option><option value="n">Plus de personnes</option><option value="a">Nom</option></select>
 <label class="ck"><input type="checkbox" id="crit">Données critiques</label></div></div>
+<div id="g-app" class="gp" hidden><p data-t="g"><b>Services perturbés en Belgique</b> <span>Sources : <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Jasper Bernaers), <a href="https://itdaily.fr/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.rtbf.be/info" target="_blank" rel="noopener">RTBF</a>. Articles et incidents repris automatiquement, sans valeur officielle. Vérifié le <span id="g-maj">…</span>.</span></p><ul id="g-l"></ul><button id="g-plus" aria-expanded="false" hidden></button></div>
 <div class="rl"><p><b>Ransomwares en Belgique</b> <span>Revendications de groupes criminels, non vérifiées.</span></p><a href="https://www.ransomware.live/map/BE" target="_blank" rel="noopener">Voir sur Ransomware.live</a></div>
 <ul id="list" class="list"></ul>
 </section>
@@ -278,7 +283,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=22"></script>
+<script src="langues.js?v=23"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -584,6 +589,19 @@ if(!Object.values(N).some(x=>x.length))throw Error('vide');Object.assign(L,N);$(
 load();setInterval(load,6e5);addEventListener('resize',draw);if(document.fonts)document.fonts.ready.then(draw);
 /* 40 secondes, puis vue suivante en mode Alternance */
 setInterval(()=>{if(TV.view==='n'&&innerWidth>=1100&&!document.hidden&&Date.now()-t0>=4e4){t0=Date.now();TV.end('n')}},1000)})();
+/* Services perturbés en Belgique : bandeau de l'onglet Fuites, masqué s'il n'y a rien */
+(()=>{const $=i=>document.getElementById('g-'+i),SRC={b:'Breach Tracker',i:'ITdaily',r:'RTBF'},BASE={b:['https://jasperbernaers.com/belgium-breach-tracker/'],i:['https://itdaily.fr/','https://itdaily.com/','https://itdaily.be/'],r:['https://www.rtbf.be/article/']};let L=[],tout=false;
+const ETAT={fr:' : services touchés, incident toujours ouvert',en:': services affected, incident still open',nl:': diensten getroffen, incident nog open'}[LANGUE];
+const draw=()=>{const max=innerWidth>=1100?3:4,ul=$('l');$('app').hidden=!L.length;ul.innerHTML='';
+for(const x of tout?L:L.slice(0,max)){const li=document.createElement('li'),d=document.createElement('span'),a=document.createElement('a'),s=document.createElement('span');
+d.textContent=new Date(x.d).toLocaleDateString(LOC,{day:'2-digit',month:'2-digit'});a.href=x.u;a.target='_blank';a.rel='noopener';a.textContent=a.title=x.t;if(x.l)a.lang=x.l;s.textContent=SRC[x.k];li.dataset.brut='';li.append(d,a,s);ul.append(li)}
+const b=$('plus');b.dataset.brut='';b.hidden=L.length<=max;b.setAttribute('aria-expanded',tout);b.textContent=tout?{fr:'Réduire',en:'Show less',nl:'Minder tonen'}[LANGUE]:{fr:'Tout voir',en:'Show all',nl:'Alles tonen'}[LANGUE]+' ('+L.length+')'};
+const maj=()=>{draw();if(TV.view==='f')dispatchEvent(new Event('resize'))};
+$('plus').addEventListener('click',()=>{tout=!tout;maj()});let large=innerWidth>=1100;addEventListener('resize',()=>{if(large!==innerWidth>=1100){large=!large;draw()}});
+const load=()=>lire('perturbations.txt','text').then(t=>{const [m,...r]=t.trim().split('\n');if(!m.startsWith('#maj '))throw Error('format');
+L=r.map(l=>{const [k,d,fr,en,nl,u,ue,un]=l.split('|'),v=LANGUE==='en'&&en&&ue?[en,ue,'en']:LANGUE==='nl'&&nl&&un?[nl,un,'nl']:[fr,u,k==='b'?'':'fr'];return{k,d,t:k==='b'?fr+ETAT:v[0],u:v[1],l:v[2]}}).filter(x=>SRC[x.k]&&x.u&&BASE[x.k].some(b=>x.u.startsWith(b))&&!isNaN(new Date(x.d)));
+$('maj').textContent=m.slice(5);maj()}).catch(()=>{});
+load();setInterval(load,6e5)})();
 /* Fakenews : vérifications de Faky (RTBF), titres et liens seulement */
 (()=>{const $=i=>document.getElementById(i);let L=[],t0=0;
 const draw=()=>{if($('k-app').hidden)return;const large=innerWidth>=1100,ul=$('k-l'),nb=j=>L.filter(x=>Date.now()-new Date(x.d)<j*864e5).length,n7=nb(7);
