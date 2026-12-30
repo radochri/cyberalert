@@ -18,10 +18,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Safeonweb FR       https://safeonweb.be/fr/rss
 - Safeonweb NL       https://safeonweb.be/nl/rss
 - Safeonweb EN       https://safeonweb.be/en/rss
-- News Belgium FR    https://news.belgium.be/fr/feeds/all
-- News Belgium NL    https://news.belgium.be/nl/feeds/all
-- News Belgium EN    https://news.belgium.be/en/feeds/all
-  Communiqués fédéraux : seuls ceux qui annoncent une fraude sont repris.
 
 [Ajouts à la main, sans lecture automatique]
 - Police fédérale    https://www.police.be/5998/fr/actualites
