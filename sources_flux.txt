@@ -31,6 +31,11 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Safeonweb NL       https://safeonweb.be/nl/rss
 - Safeonweb EN       https://safeonweb.be/en/rss
 
+[Liens simples : vérifier un lien ou un fichier]
+- VirusTotal           https://www.virustotal.com/  (fichiers non confidentiels, liens)
+- urlscan.io           https://urlscan.io/  (analyse d'un lien suspect)
+- ScamAdviser          https://www.scamadviser.com/fr  (fiabilité d'un site)
+
 [Ajouts à la main, sans lecture automatique]
 - Police fédérale    https://www.police.be/5998/fr/actualites
   Son flux https://www.police.be/5998/fr/actualites.rss refuse l'accès depuis GitHub.
@@ -160,13 +165,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - DNSDumpster          https://dnsdumpster.com/  (sous-domaines exposés)
 - Internet.nl          https://internet.nl/  (normes web et e-mail)
 
-[Boîte à outils : Fichiers, liens et arnaques]
-- VirusTotal           https://www.virustotal.com/  (fichiers non confidentiels, liens)
-- urlscan.io           https://urlscan.io/  (analyse d'un lien suspect)
-- CyberChef            https://gchq.github.io/CyberChef/  (décoder et analyser des données)
-- ScamAdviser          https://www.scamadviser.com/fr  (fiabilité d'un site)
-- No More Ransom       https://www.nomoreransom.org/fr/index.html  (déchiffrement gratuit)
-
 [Boîte à outils : Vulnérabilités et menaces]
 - FIRST                https://www.first.org/  (réseau mondial des CERT, CVSS et EPSS)
 - CISA                 https://www.cisa.gov/  (alertes et failles exploitées)
@@ -174,6 +172,8 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - NVD                  https://nvd.nist.gov/  (base américaine des vulnérabilités)
 - CERT-FR              https://cert.cyber.gouv.fr/  (alertes et avis français)
 - MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
+- CyberChef            https://gchq.github.io/CyberChef/  (décoder et analyser des données)
+- No More Ransom       https://www.nomoreransom.org/fr/index.html  (déchiffrement gratuit)
 
 [Boîte à outils : Identité et vie privée]
 - Have I Been Pwned    https://haveibeenpwned.com/  (e-mail présent dans une fuite)
