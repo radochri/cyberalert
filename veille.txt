@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 07:05
+#maj 31/12/2026 à 08:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -19,6 +19,7 @@ s|2026-12-29T13:02Z|CISO Conversations: James Blake, CISO of CISOs|https://www.s
 s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
 s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
 s|2026-12-29T10:25Z|HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+tf|2026-12-31T07:00Z|Gaia-X : beaucoup trop lent, ou finalement plutôt rapide ?|https://itdaily.fr/blogs/cloud/gaia-x-sept-ans-data-spaces/
 tf|2026-12-30T15:00Z|Scanner plus malin : l’IA mène la radiologie vers l’IRM autonome|https://itdaily.fr/blogs/logiciel/irm-autonome-philips-ia-radiologie/
 tf|2026-12-30T13:47Z|Le CCB passe à l’Intérieur et reçoit cinq millions d’euros en plus|https://itdaily.fr/nouvelles/securite/centre-cybersecurite-belgique-interieur/
 tf|2026-12-30T13:43Z|Des pirates volent des données de visiteurs et de collaborateurs d’Efteling|https://itdaily.fr/nouvelles/securite/piratage-efteling-donnees-visiteurs/
@@ -33,7 +34,7 @@ tf|2026-12-30T05:38Z|Cyberincident chez Nagelmackers toujours pas résolu, aucun
 tf|2026-12-30T05:18Z|LG allège le gram Pro 17 avec RTX 5060 de 169 grammes|https://itdaily.fr/nouvelles/bureau/lg-gram-pro-17-rtx-5060/
 tf|2026-12-29T18:15Z|Google confirme le vol de code Gemini et tait le sort des poids des modèles|https://itdaily.fr/blogs/securite/google-vol-code-gemini-poids-modeles/
 tf|2026-12-29T15:00Z|Abonnements télécoms professionnels comparés : qui a la meilleure offre ?|https://itdaily.fr/blogs/reseau/abonnements-telecoms-professionnels-compares-internet-fixe/
-tf|2026-12-29T13:45Z|Un moteur de recherche avec une mission : Ecosia est-il une alternative plus verte à Google ?|https://itdaily.fr/blogs/logiciel/ecosia-alternative-verte-google/
+tn|2026-12-31T07:00Z|Gaia-X: veel te traag, of eigenlijk nog wel snel?|https://itdaily.be/blogs/cloud/gaia-x-zeven-jaar-data-spaces/
 tn|2026-12-30T15:00Z|Slimmer scannen: AI stuurt radiologie richting zelfrijdende MRI|https://itdaily.be/blogs/software/zelfrijdende-mri-philips-ai-radiologie/
 tn|2026-12-30T13:47Z|CCB verhuist naar Binnenlandse Zaken en krijgt vijf miljoen euro extra|https://itdaily.be/nieuws/beveiliging/centrum-cybersecurity-belgie-binnenlandse-zaken/
 tn|2026-12-30T13:43Z|Hackers stelen gegevens van bezoekers en medewerkers van de Efteling|https://itdaily.be/nieuws/beveiliging/hack-efteling-gegevens-bezoekers/
@@ -48,7 +49,7 @@ tn|2026-12-30T05:38Z|Cyberincident bij Nagelmackers nog steeds niet opgelost, ge
 tn|2026-12-30T05:18Z|LG maakt gram Pro 17 met RTX 5060 169 gram lichter|https://itdaily.be/nieuws/werkplek/lg-gram-pro-17-rtx-5060/
 tn|2026-12-29T18:15Z|Google bevestigt diefstal van Gemini-code en zwijgt over modelgewichten|https://itdaily.be/blogs/beveiliging/google-gestolen-gemini-code-modelgewichten/
 tn|2026-12-29T15:00Z|Zakelijke telecomabonnementen vergeleken: wie heeft het beste aanbod?|https://itdaily.be/blogs/netwerk/zakelijke-telecomabonnementen-vergeleken-vast-internet/
-tn|2026-12-29T13:45Z|Zoekmachine met een missie: is Ecosia een groener alternatief voor Google?|https://itdaily.be/blogs/software/ecosia-groen-alternatief-google/
+te|2026-12-31T07:00Z|Gaia-X: far too slow, or actually still quite fast?|https://itdaily.com/blogs/cloud/gaia-x-seven-years-data-spaces/
 te|2026-12-30T15:00Z|Smarter scanning: AI steers radiology towards self-driving MRI|https://itdaily.com/blogs/software/self-driving-mri-philips-ai-radiology/
 te|2026-12-30T13:47Z|CCB moves to Home Affairs and gets an extra five million euros|https://itdaily.com/news/security/centre-cybersecurity-belgium-home-affairs/
 te|2026-12-30T13:43Z|Hackers steal data of Efteling visitors and employees|https://itdaily.com/news/security/efteling-hack-visitor-data-stolen/
@@ -63,7 +64,6 @@ te|2026-12-30T05:38Z|Cyber incident at Nagelmackers still unresolved, no custome
 te|2026-12-30T05:18Z|LG makes gram Pro 17 with RTX 5060 169 grams lighter|https://itdaily.com/news/workplace/lg-gram-pro-17-rtx-5060/
 te|2026-12-29T18:15Z|Google confirms theft of Gemini code, stays silent on model weights|https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/
 te|2026-12-29T15:00Z|Business telecom subscriptions compared: who has the best offer?|https://itdaily.com/blogs/network/business-telecom-subscriptions-compared-fixed-internet/
-te|2026-12-29T13:45Z|Search engine with a mission: is Ecosia a greener alternative to Google?|https://itdaily.com/blogs/software/ecosia-green-alternative-google/
 c|2026-12-31T06:00Z|Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables|https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/
 c|2026-12-31T05:00Z|ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance|https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/
 c|2026-12-31T02:24Z|Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519|https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/
