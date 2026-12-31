@@ -161,18 +161,18 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - ITdaily EN         https://itdaily.com/feed/
 - IT-Connect         https://www.it-connect.fr/feed/
 
-[Boîte à outils : Réseau et connexion]
+[Boîte à outils (page CVE) : Réseau et connexion]
 - MyIP.nl              https://myip.nl/  (adresse IP, VPN, fuites DNS)
 - Cloudflare Speed Testhttps://speed.cloudflare.com/  (débit et latence)
 - Shodan               https://www.shodan.io/  (appareils exposés sur Internet)
 
-[Boîte à outils : Domaines et messagerie]
+[Boîte à outils (page CVE) : Domaines et messagerie]
 - SSL Labs             https://www.ssllabs.com/ssltest/  (configuration HTTPS)
 - MXToolbox            https://mxtoolbox.com/  (DNS, e-mail, listes noires)
 - DNSDumpster          https://dnsdumpster.com/  (sous-domaines exposés)
 - Internet.nl          https://internet.nl/  (normes web et e-mail)
 
-[Boîte à outils : Vulnérabilités et menaces]
+[Boîte à outils (page CVE) : Vulnérabilités et menaces]
 - FIRST                https://www.first.org/  (réseau mondial des CERT, CVSS et EPSS)
 - CISA                 https://www.cisa.gov/  (alertes et failles exploitées)
 - CVE.org              https://www.cve.org/  (registre officiel des CVE)
@@ -181,13 +181,13 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - MITRE ATT&CK         https://attack.mitre.org/  (techniques d'attaque)
 - CyberChef            https://gchq.github.io/CyberChef/  (décoder et analyser des données)
 
-[Boîte à outils : Systèmes et poste de travail]
+[Boîte à outils (page CVE) : Systèmes et poste de travail]
 - Kali Linux           https://www.kali.org/  (tests d'intrusion)
 - Tails                https://tails.net/  (système anonyme sur clé USB)
 - NirSoft              https://www.nirsoft.net/  (utilitaires Windows)
 - EIZO                 https://www.eizo.be/fr/software/test-de-moniteur  (test d'écran)
 
-[Boîte à outils : Références belges]
+[Boîte à outils (page CVE) : Références belges]
 - CCB                  https://ccb.belgium.be/  (autorité nationale)
 - Safeonweb@work       https://atwork.safeonweb.be/  (outils pour organisations)
 

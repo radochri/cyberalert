@@ -30,12 +30,12 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 |---|---|---|
 | Fuites | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
 | Services perturbés (bandeau de Fuites) | `perturbations.txt` | GitHub Actions, toutes les heures (`outils/maj_perturbations.py`, Belgium Breach Tracker, ITdaily et RTBF, tri par mots clés) |
-| CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) |
+| CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) ; la boîte à outils est un texte fixe d'`index.html` |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
 | Fakenews | `fakenews.txt` | GitHub Actions, toutes les heures (`outils/maj_fakenews.py`, flux RSS de Faky, RTBF) ; les conseils et les sites de référence sont un texte fixe d'`index.html` et de `langues.js` |
-| Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ, SecurityWeek, ITdaily et IT-Connect) ; la boîte à outils est un texte fixe d'`index.html` |
+| Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ, SecurityWeek, ITdaily et IT-Connect) |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 
 Le programme GitHub est lancé chaque heure (h:05) par une tâche [cron-job.org](https://cron-job.org), avec une clé GitHub limitée à ce dépôt (permission **Actions**) et à renouveler avant son expiration. L'horaire interne d'`actualisation.yml` (h:17 et h:47), irrégulier, sert de secours.
