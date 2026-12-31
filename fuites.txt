@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 20:51
+#maj 31/12/2026 à 21:05
 Ixina|2026-12-31|ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26|Commerce|c|||M
 Onefield|2026-12-29|onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r|Technologie|r|||M
 TotalEnergies Belgique|2026-12-24|totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2|Industrie|c|||Nom, Prénom, Adresse e-mail, Références clients internes
