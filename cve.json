@@ -1,4 +1,4 @@
-{"maj": "30/12/2026 à 23:05", "maj_ms": 1798668342627, "nvd": "30/12/2026 02:00", "epss": "2026-12-30", "produits": 120, "suivies": 3257, "gravites": [["Critique", 300], ["Élevée", 1570], ["Moyenne", 1232], ["Faible", 155], ["Sans score", 0]], "semaines": [["2026-12-24", "2026-12-30", 95], ["2026-12-17", "2026-12-23", 146], ["2026-12-10", "2026-12-16", 816], ["2026-12-03", "2026-12-09", 2020], ["2026-11-26", "2026-12-02", 214], ["2026-11-19", "2026-11-25", 210]], "touches": [["Microsoft Windows Server", 506], ["Microsoft Windows", 491], ["Google Chrome", 489], ["Microsoft Office", 188], ["Apple macOS", 171], ["Apple iPadOS", 86], ["Apple iOS", 85]], "lignes": [
+{"maj": "31/12/2026 à 02:07", "maj_ms": 1798679247287, "nvd": "30/12/2026 02:00", "epss": "2026-12-30", "produits": 120, "suivies": 3113, "gravites": [["Critique", 286], ["Élevée", 1517], ["Moyenne", 1160], ["Faible", 150], ["Sans score", 0]], "semaines": [["2026-12-25", "2026-12-31", 87], ["2026-12-18", "2026-12-24", 82], ["2026-12-11", "2026-12-17", 794], ["2026-12-04", "2026-12-10", 2036], ["2026-11-27", "2026-12-03", 279], ["2026-11-20", "2026-11-26", 149]], "touches": [["Microsoft Windows Server", 506], ["Microsoft Windows", 491], ["Google Chrome", 489], ["Microsoft Office", 188], ["Apple macOS", 171], ["Apple iPadOS", 86], ["Apple iOS", 85]], "lignes": [
 {"d": "2026-12-30", "c": "CVE-2026-13403", "p": "Trellix HX Console", "s": "x", "v": 10.0, "e": 0.00679, "t": "Exécution de code", "w": 0, "r": 0},
 {"d": "2026-12-30", "c": "CVE-2026-94182", "p": "PaperCut NG/MF", "s": "x", "v": 9.3, "e": 0.0076, "t": "Contournement d'accès", "w": 0, "r": 0},
 {"d": "2026-12-30", "c": "CVE-2026-107101", "p": "Trellix HX Console", "s": "x", "v": 9.2, "e": 0.00808, "t": "Contournement d'accès", "w": 0, "r": 0},
@@ -71,8 +71,6 @@
 {"d": "2026-12-07", "c": "CVE-2026-145693", "p": "Microsoft Exchange Server", "s": "x", "v": 9.3, "e": 0.37377, "t": "Script intersites (XSS)", "w": 1, "r": 0},
 {"d": "2026-12-04", "c": "CVE-2026-139934", "p": "Microsoft Azure API Management (APIM)", "s": "x", "v": 9.8, "e": 0.11676, "t": "Contrôle d'accès défaillant", "w": 0, "r": 0},
 {"d": "2026-12-03", "c": "CVE-2026-87887", "p": "Acronis Backup", "s": "x", "v": 7.5, "e": 0.04853, "t": "Contrôle d'accès défaillant", "w": 0, "r": 0},
-{"d": "2026-11-30", "c": "CVE-2026-61500", "p": "Rejetto HTTP File Server (HFS)", "s": "x", "v": 9.3, "e": 0.64275, "t": "Exécution de code", "w": 0, "r": 0},
-{"d": "2026-11-30", "c": "CVE-2026-125160", "p": "TYPO3 CMS", "s": "x", "v": 5.3, "e": 0.00912, "t": "Script intersites (XSS)", "w": 0, "r": 0},
 {"d": "2026-12-27", "c": "CVE-2026-149118", "p": "Apache ActiveMQ", "s": "p", "v": 8.1, "e": 0.29311, "t": "Exécution de code", "w": 1, "n": 1},
 {"d": "2026-12-17", "c": "CVE-2026-143945", "p": "Node.js", "s": "p", "v": 9.8, "e": 0.17705, "t": "Exécution de code", "w": 1, "n": 1},
 {"d": "2026-12-15", "c": "CVE-2026-127507", "p": "Oracle Database", "s": "p", "v": 9.8, "e": 0.50645, "t": "Contrôle d'accès défaillant", "w": 1, "n": 1},
@@ -85,8 +83,5 @@
 {"d": "2026-12-17", "c": "CVE-2026-147386", "p": "Red Hat Enterprise Linux", "s": "c", "v": 9.8, "e": 0.01356, "t": "Exécution de code", "w": 1, "n": 1},
 {"d": "2026-12-17", "c": "CVE-2026-155242", "p": "Google Chrome", "s": "c", "v": 9.6, "e": 0.01192, "t": "Exécution de code", "w": 1, "n": 1},
 {"d": "2026-12-17", "c": "CVE-2026-151070", "p": "PHP", "s": "c", "v": 9.3, "e": 0.07437, "t": "Exécution de code", "w": 1, "n": 5},
-{"d": "2026-12-17", "c": "CVE-2026-137661", "p": "IBM WebSphere Application Server", "s": "c", "v": 9.1, "e": 0.00987, "t": "Contournement d'accès", "w": 1, "n": 1},
-{"d": "2026-12-16", "c": "CVE-2026-136824", "p": "Apache Tomcat", "s": "c", "v": 9.8, "e": 0.00963, "t": "Autre", "w": 1, "n": 1},
-{"d": "2026-12-16", "c": "CVE-2026-137554", "p": "Red Hat Enterprise Linux", "s": "c", "v": 9.8, "e": 0.006, "t": "Contrôle d'accès défaillant", "w": 1, "n": 1},
-{"d": "2026-12-16", "c": "CVE-2026-153100", "p": "Google Chrome", "s": "c", "v": 9.6, "e": 0.00899, "t": "Exécution de code", "w": 1, "n": 58}
+{"d": "2026-12-17", "c": "CVE-2026-137661", "p": "IBM WebSphere Application Server", "s": "c", "v": 9.1, "e": 0.00987, "t": "Contournement d'accès", "w": 1, "n": 1}
 ]}
