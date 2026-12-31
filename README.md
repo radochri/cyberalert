@@ -10,7 +10,7 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 | Profil | Vues | Lien direct |
 |---|---|---|
 | Internaute | Fuites, Phishing, Fakenews | `#internaute` |
-| ICT | Pannes, CVE, Échéances, Veille | `#ict` |
+| ICT | Veille, Pannes, CVE, Échéances | `#ict` |
 | Les deux (par défaut) | Les sept | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).

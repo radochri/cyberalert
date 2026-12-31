@@ -302,7 +302,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
 const V={f:'app',h:'h-app',p:'p-app',c:'c-app',e:'e-app',n:'n-app',k:'k-app'},N={f:'Fuites',h:'Phishing',k:'Fakenews',p:'Pannes',c:'CVE',e:'Échéances',n:'Veille'};
-const P={u:['Internaute',['f','h','k']],i:['ICT',['p','c','e','n']],t:['Les deux',['f','h','k','p','c','e','n']]};
+const P={u:['Internaute',['f','h','k']],i:['ICT',['n','p','c','e']],t:['Les deux',['f','h','k','n','p','c','e']]};
 const H={'#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e','#veille':'n','#fakenews':'k'},HP={'#internaute':'u','#ict':'i','#utilisateur':'u','#it':'i','#tout':'t'};
 const ready={},$=i=>document.getElementById(i),T={view:'f',mode:'a',prof:'t'};
 const paint=()=>{$('nav').dataset.p=T.prof;
