@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 08:05
+#maj 31/12/2026 à 09:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -19,6 +19,10 @@ s|2026-12-29T13:02Z|CISO Conversations: James Blake, CISO of CISOs|https://www.s
 s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
 s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
 s|2026-12-29T10:25Z|HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+tf|2026-12-31T07:51Z|La NSA désigne les algorithmes de chiffrement menacés par les découvertes de labos d’IA|https://itdaily.fr/nouvelles/securite/algorithmes-chiffrement-menaces-ia-nsa/
+tf|2026-12-31T07:51Z|Anthropic repousse une attaque semblable au vol de code Gemini chez Google|https://itdaily.fr/nouvelles/securite/attaque-anthropic-google-code-gemini/
+tf|2026-12-31T07:24Z|Oracle emprunterait jusqu’à 15,7 milliards de dollars à Broadcom pour des puces d’OpenAI|https://itdaily.fr/nouvelles/centre-de-donnees/oracle-broadcom-pret-puces-openai/
+tf|2026-12-31T07:08Z|Mozilla : le DMA européen a rapporté huit millions d’utilisateurs à Firefox|https://itdaily.fr/nouvelles/logiciel/firefox-huit-millions-utilisateurs-dma/
 tf|2026-12-31T07:00Z|Gaia-X : beaucoup trop lent, ou finalement plutôt rapide ?|https://itdaily.fr/blogs/cloud/gaia-x-sept-ans-data-spaces/
 tf|2026-12-30T15:00Z|Scanner plus malin : l’IA mène la radiologie vers l’IRM autonome|https://itdaily.fr/blogs/logiciel/irm-autonome-philips-ia-radiologie/
 tf|2026-12-30T13:47Z|Le CCB passe à l’Intérieur et reçoit cinq millions d’euros en plus|https://itdaily.fr/nouvelles/securite/centre-cybersecurite-belgique-interieur/
@@ -30,10 +34,10 @@ tf|2026-12-30T08:00Z|Payer pour des heures prestées ou pour un logiciel qui fon
 tf|2026-12-30T07:33Z|Altman, Musk et Zuckerberg témoigneront au Congrès américain sur la régulation de l’IA|https://itdaily.fr/nouvelles/business/regulation-ia-audition-congres-americain/
 tf|2026-12-30T06:02Z|JustGuard découvre 217 sites web belges piratés en un mois|https://itdaily.fr/nouvelles/securite/sites-pirates-belgique-justguard/
 tf|2026-12-30T05:57Z|Apple contrôle vos liens iCloud publics sans dire ce qu’elle cherche|https://itdaily.fr/blogs/securite/apple-controle-liens-icloud-publics/
-tf|2026-12-30T05:38Z|Cyberincident chez Nagelmackers toujours pas résolu, aucune donnée de clients divulguée|https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/
-tf|2026-12-30T05:18Z|LG allège le gram Pro 17 avec RTX 5060 de 169 grammes|https://itdaily.fr/nouvelles/bureau/lg-gram-pro-17-rtx-5060/
-tf|2026-12-29T18:15Z|Google confirme le vol de code Gemini et tait le sort des poids des modèles|https://itdaily.fr/blogs/securite/google-vol-code-gemini-poids-modeles/
-tf|2026-12-29T15:00Z|Abonnements télécoms professionnels comparés : qui a la meilleure offre ?|https://itdaily.fr/blogs/reseau/abonnements-telecoms-professionnels-compares-internet-fixe/
+tn|2026-12-31T07:51Z|NSA noemt encryptiealgoritmes die door ontdekkingen van AI-labs gevaar lopen|https://itdaily.be/nieuws/beveiliging/encryptiealgoritmes-gevaar-ai-nsa/
+tn|2026-12-31T07:51Z|Anthropic slaat aanval af die leek op diefstal van Gemini-code bij Google|https://itdaily.be/nieuws/beveiliging/aanval-anthropic-google-gemini-code/
+tn|2026-12-31T07:24Z|Oracle zou tot 15,7 miljard dollar lenen bij Broadcom voor chips van OpenAI|https://itdaily.be/nieuws/datacenter/oracle-broadcom-lening-openai-chips/
+tn|2026-12-31T07:08Z|Mozilla: Europese DMA leverde Firefox acht miljoen gebruikers op|https://itdaily.be/nieuws/software/firefox-acht-miljoen-gebruikers-dma/
 tn|2026-12-31T07:00Z|Gaia-X: veel te traag, of eigenlijk nog wel snel?|https://itdaily.be/blogs/cloud/gaia-x-zeven-jaar-data-spaces/
 tn|2026-12-30T15:00Z|Slimmer scannen: AI stuurt radiologie richting zelfrijdende MRI|https://itdaily.be/blogs/software/zelfrijdende-mri-philips-ai-radiologie/
 tn|2026-12-30T13:47Z|CCB verhuist naar Binnenlandse Zaken en krijgt vijf miljoen euro extra|https://itdaily.be/nieuws/beveiliging/centrum-cybersecurity-belgie-binnenlandse-zaken/
@@ -45,10 +49,10 @@ tn|2026-12-30T08:00Z|Betalen voor gewerkte uren of werkende software? AI zet zak
 tn|2026-12-30T07:33Z|Altman, Musk en Zuckerberg getuigen in Amerikaans Congres over AI-regulering|https://itdaily.be/nieuws/business/ai-regulering-hoorzitting-amerikaans-congres/
 tn|2026-12-30T06:02Z|JustGuard vindt 217 gehackte Belgische websites in één maand|https://itdaily.be/nieuws/beveiliging/gehackte-sites-belgie-justguard/
 tn|2026-12-30T05:57Z|Apple controleert je openbare iCloud-links en zegt niet wat het zoekt|https://itdaily.be/blogs/beveiliging/apple-openbare-icloud-links-controle/
-tn|2026-12-30T05:38Z|Cyberincident bij Nagelmackers nog steeds niet opgelost, geen klantgegevens gelekt|https://itdaily.be/nieuws/beveiliging/cyberincident-nagelmackers-online-bankieren/
-tn|2026-12-30T05:18Z|LG maakt gram Pro 17 met RTX 5060 169 gram lichter|https://itdaily.be/nieuws/werkplek/lg-gram-pro-17-rtx-5060/
-tn|2026-12-29T18:15Z|Google bevestigt diefstal van Gemini-code en zwijgt over modelgewichten|https://itdaily.be/blogs/beveiliging/google-gestolen-gemini-code-modelgewichten/
-tn|2026-12-29T15:00Z|Zakelijke telecomabonnementen vergeleken: wie heeft het beste aanbod?|https://itdaily.be/blogs/netwerk/zakelijke-telecomabonnementen-vergeleken-vast-internet/
+te|2026-12-31T07:51Z|NSA names encryption algorithms at risk from AI lab discoveries|https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/
+te|2026-12-31T07:51Z|Anthropic fends off attack resembling theft of Gemini code at Google|https://itdaily.com/news/security/attack-anthropic-google-gemini-code/
+te|2026-12-31T07:24Z|Oracle may borrow up to $15.7 billion from Broadcom for OpenAI chips|https://itdaily.com/news/datacenter/oracle-broadcom-loan-openai-chips/
+te|2026-12-31T07:08Z|Mozilla: European DMA brought Firefox eight million users|https://itdaily.com/news/software/firefox-eight-million-users-dma/
 te|2026-12-31T07:00Z|Gaia-X: far too slow, or actually still quite fast?|https://itdaily.com/blogs/cloud/gaia-x-seven-years-data-spaces/
 te|2026-12-30T15:00Z|Smarter scanning: AI steers radiology towards self-driving MRI|https://itdaily.com/blogs/software/self-driving-mri-philips-ai-radiology/
 te|2026-12-30T13:47Z|CCB moves to Home Affairs and gets an extra five million euros|https://itdaily.com/news/security/centre-cybersecurity-belgium-home-affairs/
@@ -60,10 +64,6 @@ te|2026-12-30T08:00Z|Paying for hours worked or for working software? AI puts bu
 te|2026-12-30T07:33Z|Altman, Musk and Zuckerberg to testify in US Congress on AI regulation|https://itdaily.com/news/business/ai-regulation-hearing-us-congress/
 te|2026-12-30T06:02Z|JustGuard finds 217 hacked Belgian websites in one month|https://itdaily.com/news/security/hacked-websites-belgium-justguard/
 te|2026-12-30T05:57Z|Apple is checking your public iCloud links and won’t say what it’s looking for|https://itdaily.com/blogs/security/apple-public-icloud-links-check/
-te|2026-12-30T05:38Z|Cyber incident at Nagelmackers still unresolved, no customer data leaked|https://itdaily.com/news/security/cyber-incident-nagelmackers-online-banking/
-te|2026-12-30T05:18Z|LG makes gram Pro 17 with RTX 5060 169 grams lighter|https://itdaily.com/news/workplace/lg-gram-pro-17-rtx-5060/
-te|2026-12-29T18:15Z|Google confirms theft of Gemini code, stays silent on model weights|https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/
-te|2026-12-29T15:00Z|Business telecom subscriptions compared: who has the best offer?|https://itdaily.com/blogs/network/business-telecom-subscriptions-compared-fixed-internet/
 c|2026-12-31T06:00Z|Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables|https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/
 c|2026-12-31T05:00Z|ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance|https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/
 c|2026-12-31T02:24Z|Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519|https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/
