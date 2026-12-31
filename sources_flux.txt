@@ -57,7 +57,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Pangram            https://www.pangram.com/fr
 - Genspark           https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
 - Manus              https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
-- Factoscope         https://factoscope.fr/  (vérification et éducation aux médias)
 - NewsGuard AI       https://www.newsguard.ai/  (actualité par IA, sources contrôlées)
 
 
