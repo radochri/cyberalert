@@ -56,6 +56,8 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - TinEye             https://tineye.com/
 - Google Images      https://images.google.com/
 - Pangram            https://www.pangram.com/fr
+- Genspark           https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
+- Manus              https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
 
 
 === CVE (toutes les 3 heures) ===
@@ -184,10 +186,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Tails                https://tails.net/  (système anonyme sur clé USB)
 - NirSoft              https://www.nirsoft.net/  (utilitaires Windows)
 - EIZO                 https://www.eizo.be/fr/software/test-de-moniteur  (test d'écran)
-
-[Boîte à outils : Désinformation]
-- Genspark             https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
-- Manus                https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
 
 [Boîte à outils : Garde-fous]
 - Factoscope           https://factoscope.fr/  (vérification et éducation aux médias)
