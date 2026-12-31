@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 11:05
+#maj 31/12/2026 à 12:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -9,6 +9,9 @@ z|2026-12-29T23:35Z|Voided : un pirate pirate des pirates et vol 14 435 comptes|
 z|2026-12-29T18:39Z|Gemini : du code de Google dérobé lors d’une cyberattaque|https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/
 z|2026-12-29T18:29Z|France Alumni victime d’un vol de données personnelles|https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
 z|2026-12-29T17:15Z|Akatsuki Cyber Team : dans les coulisses d’un pirate|https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/
+s|2026-12-31T10:47Z|In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor|https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+s|2026-12-31T10:30Z|Third VMware vCenter Flaw Flagged as Exploited in Two Months|https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+s|2026-12-31T10:11Z|Zoho Customer Data Exfiltrated in Social Engineering Attack|https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
 s|2026-12-31T08:33Z|US Government Names Crypto Algorithms at Risk From AI Discoveries|https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
 s|2026-12-30T17:34Z|CISA Urges Immediate Patching of Seven Exploited Vulnerabilities|https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
 s|2026-12-30T09:06Z|Oscar Health Data Breaches Impact 8.1 Million People|https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/
@@ -16,9 +19,7 @@ s|2026-12-30T09:03Z|Wyoming Becomes Fourth State to Declare Cyber Emergency in D
 s|2026-12-30T08:22Z|Critical ByteDance AI Agent Vulnerability Exploited in Attacks|https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/
 s|2026-12-30T07:23Z|ezTaxReturn Data Breach Impacts 2.6 Million People|https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/
 s|2026-12-29T17:58Z|Google Working to Identify Hacker Who Stole Gemini AI Code|https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/
-s|2026-12-29T13:02Z|CISO Conversations: James Blake, CISO of CISOs|https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
-s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
-s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+tf|2026-12-31T10:35Z|Test de MeisterTask : mettez de la couleur dans votre journée de travail|https://itdaily.fr/tests/logiciel/test-meistertask-logiciel-europeen/
 tf|2026-12-31T08:51Z|Les smartphones chinois perdent du terrain en Europe à cause des puces mémoire chères|https://itdaily.fr/nouvelles/business/smartphones-chinois-europe-puces-memoire/
 tf|2026-12-31T07:51Z|La NSA désigne les algorithmes de chiffrement menacés par les découvertes de labos d’IA|https://itdaily.fr/nouvelles/securite/algorithmes-chiffrement-menaces-ia-nsa/
 tf|2026-12-31T07:51Z|Anthropic repousse une attaque semblable au vol de code Gemini chez Google|https://itdaily.fr/nouvelles/securite/attaque-anthropic-google-code-gemini/
@@ -33,7 +34,7 @@ tf|2026-12-30T10:50Z|Comme les deux doigts de la main : pourquoi le quantique ne
 tf|2026-12-30T09:44Z|Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender|https://itdaily.fr/nouvelles/securite/defender-ios-27-sites-bloques/
 tf|2026-12-30T08:00Z|Payer pour des heures prestées ou pour un logiciel qui fonctionne ? L’IA met le modèle économique sous pression|https://itdaily.fr/blogs/business/logiciels-obsoletes-ia-paiement-resultat/
 tf|2026-12-30T07:33Z|Altman, Musk et Zuckerberg témoigneront au Congrès américain sur la régulation de l’IA|https://itdaily.fr/nouvelles/business/regulation-ia-audition-congres-americain/
-tf|2026-12-30T06:02Z|JustGuard découvre 217 sites web belges piratés en un mois|https://itdaily.fr/nouvelles/securite/sites-pirates-belgique-justguard/
+tn|2026-12-31T10:35Z|MeisterTask-review: geef(t) kleur aan je werkdag|https://itdaily.be/reviews/software/meistertask-review-europese-software/
 tn|2026-12-31T08:51Z|Chinese smartphones verliezen terrein in Europa door dure geheugenchips|https://itdaily.be/nieuws/business/chinese-smartphones-europa-geheugenchips/
 tn|2026-12-31T07:51Z|NSA noemt encryptiealgoritmes die door ontdekkingen van AI-labs gevaar lopen|https://itdaily.be/nieuws/beveiliging/encryptiealgoritmes-gevaar-ai-nsa/
 tn|2026-12-31T07:51Z|Anthropic slaat aanval af die leek op diefstal van Gemini-code bij Google|https://itdaily.be/nieuws/beveiliging/aanval-anthropic-google-gemini-code/
@@ -48,7 +49,7 @@ tn|2026-12-30T10:50Z|Als brood en boter: waarom HPC met kwantum niet plots zal v
 tn|2026-12-30T09:44Z|iPhones met iOS 27 openen toch sites die Microsoft Defender blokkeert|https://itdaily.be/nieuws/beveiliging/defender-ios-27-geblokkeerde-sites/
 tn|2026-12-30T08:00Z|Betalen voor gewerkte uren of werkende software? AI zet zakenmodel onder druk|https://itdaily.be/blogs/business/verouderde-software-ai-betalen-resultaat/
 tn|2026-12-30T07:33Z|Altman, Musk en Zuckerberg getuigen in Amerikaans Congres over AI-regulering|https://itdaily.be/nieuws/business/ai-regulering-hoorzitting-amerikaans-congres/
-tn|2026-12-30T06:02Z|JustGuard vindt 217 gehackte Belgische websites in één maand|https://itdaily.be/nieuws/beveiliging/gehackte-sites-belgie-justguard/
+te|2026-12-31T10:35Z|MeisterTask review: colour(s) your workday|https://itdaily.com/reviews/software/meistertask-review-european-software/
 te|2026-12-31T08:51Z|Chinese smartphones lose ground in Europe due to expensive memory chips|https://itdaily.com/news/business/chinese-smartphones-europe-memory-chips/
 te|2026-12-31T07:51Z|NSA names encryption algorithms at risk from AI lab discoveries|https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/
 te|2026-12-31T07:51Z|Anthropic fends off attack resembling theft of Gemini code at Google|https://itdaily.com/news/security/attack-anthropic-google-gemini-code/
@@ -63,7 +64,6 @@ te|2026-12-30T10:50Z|Like bread and butter: why quantum won’t suddenly make HP
 te|2026-12-30T09:44Z|iPhones on iOS 27 still open sites that Microsoft Defender blocks|https://itdaily.com/news/security/defender-ios-27-blocked-sites/
 te|2026-12-30T08:00Z|Paying for hours worked or for working software? AI puts business model under pressure|https://itdaily.com/blogs/business/outdated-software-ai-pay-for-results/
 te|2026-12-30T07:33Z|Altman, Musk and Zuckerberg to testify in US Congress on AI regulation|https://itdaily.com/news/business/ai-regulation-hearing-us-congress/
-te|2026-12-30T06:02Z|JustGuard finds 217 hacked Belgian websites in one month|https://itdaily.com/news/security/hacked-websites-belgium-justguard/
 c|2026-12-31T09:00Z|UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)|https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/
 c|2026-12-31T06:00Z|Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables|https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/
 c|2026-12-31T05:00Z|ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance|https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/
