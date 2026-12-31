@@ -59,6 +59,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 
 [Flux RSS]
 - Faky (RTBF)        https://rss.rtbf.be/article/rss/highlight_rtbf_fact-checking.xml?source=internal
+- Les Surligneurs    https://lessurligneurs.eu/feed/
 
 [Liens simples, sans lecture automatique]
 - deCheckers         https://decheckers.be/

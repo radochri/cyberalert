@@ -34,7 +34,7 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |
 | Phishing | `phishing.txt` | GitHub Actions, toutes les heures (`outils/maj_phishing.py`, flux RSS de Safeonweb) ; ajouts à la main possibles |
-| Fakenews | `fakenews.txt` | GitHub Actions, toutes les heures (`outils/maj_fakenews.py`, flux RSS de Faky, RTBF) ; les conseils et les sites de référence sont un texte fixe d'`index.html` et de `langues.js` |
+| Fakenews | `fakenews.txt` | GitHub Actions, toutes les heures (`outils/maj_fakenews.py`, flux RSS de Faky, RTBF, et des Surligneurs) ; les conseils et les sites de référence sont un texte fixe d'`index.html` et de `langues.js` |
 | Veille | `veille.txt` | GitHub Actions, toutes les heures (`outils/maj_veille.py`, flux RSS de ZATAZ, SecurityWeek, ITdaily et IT-Connect) |
 | Pannes | aucun | En direct par le navigateur, toutes les 2 minutes |
 

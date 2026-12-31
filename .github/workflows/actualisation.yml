@@ -37,7 +37,7 @@ jobs:
       - name: Veille (ZATAZ, SecurityWeek, ITdaily, IT-Connect)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_veille.py || echo "::warning::Veille non actualisée"
-      - name: Fakenews (Faky, RTBF)
+      - name: Fakenews (Faky et Les Surligneurs)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_fakenews.py || echo "::warning::Fakenews non actualisées"
       - name: Services perturbés (Belgium Breach Tracker, ITdaily, RTBF)

@@ -149,6 +149,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 /* Fakenews */
 #k-figs{margin-bottom:1rem}#k-app{--row:var(--pan)}#k-app .vl li:nth-child(odd){background:var(--pan)}#k-app .vl a{color:var(--ink)}.fb{border-left:4px solid var(--slate)}.fb h2{color:var(--slate)}.fb:nth-child(2){border-color:var(--red)}.fb:nth-child(2) h2{color:var(--red)}.fb span{color:#cbd6db!important}
 .fg{display:grid;gap:1.4rem}.fr{display:grid;gap:.8rem}.fb{background:var(--pan);border-radius:4px;padding:.8rem 1rem}.fb li{display:block;height:auto;border:0;padding:.3rem 0;line-height:1.35;background:none!important}.fb li>*{white-space:normal;overflow:visible}.fb a{font-weight:600;text-decoration:underline;margin-right:.35rem}.fb span{color:var(--soft)}
+#k-q{width:100%;box-sizing:border-box;flex:none;margin:0 0 .8rem}.k2c{display:grid;gap:1.4rem}.k2c .vl p{margin:.6rem .7rem;color:var(--soft)}@media(min-width:1100px){.k2c{flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:1.2rem}.k2c>div{min-height:0;display:flex;flex-direction:column}.k2c .vl{overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--slate) transparent}}
 .kb{flex:none;margin-bottom:1rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1.4rem}.app .kb{border-color:var(--slate)}.app .kb h2{margin:0;color:var(--slate)}.app .kb ul{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin:0;padding:0}.kb p{margin:0;flex:1 0 100%;font-size:.88rem;color:#cbd6db}
 @media(max-width:1099px){.fb li{padding:.5rem 0}}
 /* Ordinateur : pas de bandeau sur la page « Appels et mots de passe », qui occupe toute la hauteur */
@@ -266,9 +267,9 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </div>
 <div id="k-app" class="app ve" hidden>
-<p class="vi" data-t="k">Fausses informations et affirmations vérifiées. Source des articles : <a href="https://www.rtbf.be/archive/faky-fact-checking" target="_blank" rel="noopener">Faky (RTBF)</a>, en français. Vérifié le <span id="k-maj">…</span>. Date en rouge : moins de 7 jours. Prochaine mise à jour prévue vers <span data-n="k">…</span>. Cliquez sur un titre pour ouvrir l'article.</p>
+<p class="vi" data-t="k">Fausses informations et affirmations vérifiées. Sources des articles : <a href="https://www.rtbf.be/archive/faky-fact-checking" target="_blank" rel="noopener">Faky (RTBF)</a> et <a href="https://lessurligneurs.eu/" target="_blank" rel="noopener">Les Surligneurs</a>, en français. Vérifié le <span id="k-maj">…</span>. Date en rouge : moins de 7 jours. Prochaine mise à jour prévue vers <span data-n="k">…</span>. Cliquez sur un titre pour ouvrir l'article.</p>
 <div class="fg">
-<section><div class="figs" id="k-figs"></div><div class="fb kb" data-t="k3"><h2>Vérifier une affirmation avec l'IA</h2><ul><li><a href="https://www.genspark.ai/fr/tools/ai-fact-checker" target="_blank" rel="noopener">Genspark</a> <span>connexion requise</span></li><li><a href="https://manus.im/fr/playbook/fact-checker" target="_blank" rel="noopener">Manus</a> <span>avec sources</span></li><li><a href="https://www.newsguard.ai/" target="_blank" rel="noopener">NewsGuard AI</a> <span>sources contrôlées</span></li></ul><p>L'IA peut se tromper : ouvrez toujours les sources citées. N'y copiez aucune donnée personnelle.</p></div><h2>Dernières vérifications de Faky (RTBF)</h2><ul id="k-l" class="vl" data-brut lang="fr"></ul></section>
+<section><div class="figs" id="k-figs"></div><div class="fb kb" data-t="k3"><h2>Vérifier une affirmation avec l'IA</h2><ul><li><a href="https://www.genspark.ai/fr/tools/ai-fact-checker" target="_blank" rel="noopener">Genspark</a> <span>connexion requise</span></li><li><a href="https://manus.im/fr/playbook/fact-checker" target="_blank" rel="noopener">Manus</a> <span>avec sources</span></li><li><a href="https://www.newsguard.ai/" target="_blank" rel="noopener">NewsGuard AI</a> <span>sources contrôlées</span></li></ul><p>L'IA peut se tromper : ouvrez toujours les sources citées. N'y copiez aucune donnée personnelle.</p></div><input type="search" id="k-q" placeholder="Chercher une rumeur, un nom, un sujet" aria-label="Chercher dans les vérifications"><div class="k2c"><div><h2>Belgique : Faky (RTBF)</h2><ul id="k-f" class="vl" data-brut lang="fr"></ul></div><div><h2>France et monde : Les Surligneurs</h2><ul id="k-l" class="vl" data-brut lang="fr"></ul></div></div></section>
 <section class="fr"><div><h2>Par mois</h2><div id="k-mois" style="--w:5.4rem"></div></div><div class="fr" data-t="k2"><div class="fb"><h2>Sites de référence</h2><ul><li><a href="https://www.rtbf.be/archive/faky-fact-checking" target="_blank" rel="noopener">Faky</a> <span>RTBF, en français</span></li><li><a href="https://decheckers.be/" target="_blank" rel="noopener">deCheckers</a> <span>médias flamands, AFP et RTBF, en néerlandais</span></li><li><a href="https://belux.edmo.eu/fr/" target="_blank" rel="noopener">EDMO Belux</a> <span>observatoire Belgique et Luxembourg</span></li><li><a href="https://factuel.afp.com/" target="_blank" rel="noopener">AFP Factuel</a> <span>vérifications de l'Agence France-Presse</span></li></ul></div><div class="fb"><h2>Avant de partager</h2><ul><li><b>Qui ?</b> Cherchez l'auteur et la source d'origine.</li><li><b>Quand ?</b> Une vieille image ressort souvent hors contexte.</li><li><b>Ailleurs ?</b> Un fait important est repris par plusieurs médias reconnus.</li><li><b>Vraie image ?</b> Elle peut être détournée, retouchée ou générée par IA.</li><li><b>Colère, peur, urgence ?</b> Attendez avant de partager.</li></ul></div><div class="fb"><h2>Vérifier soi-même</h2><ul><li><a href="https://tineye.com/" target="_blank" rel="noopener">TinEye</a> <span>retrouver l'origine d'une image</span></li><li><a href="https://images.google.com/" target="_blank" rel="noopener">Google Images</a> <span>recherche par image</span></li><li><a href="https://www.pangram.com/fr" target="_blank" rel="noopener">Pangram</a> <span>indice de contenu généré par IA, pas une preuve</span></li></ul></div></div></section>
 </div>
 </div>
@@ -297,7 +298,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=31"></script>
+<script src="langues.js?v=32"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -618,21 +619,23 @@ const load=()=>lire('perturbations.txt','text').then(t=>{const [m,...r]=t.trim()
 L=r.map(l=>{const [k,d,fr,en,nl,u,ue,un]=l.split('|'),v=LANGUE==='en'&&en&&ue?[en,ue,'en']:LANGUE==='nl'&&nl&&un?[nl,un,'nl']:[fr,u,k==='b'?'':'fr'];return{k,d,t:k==='b'?fr+ETAT:v[0],u:v[1],l:v[2]}}).filter(x=>SRC[x.k]&&x.u&&BASE[x.k].some(b=>x.u.startsWith(b))&&!isNaN(new Date(x.d)));
 $('maj').textContent=m.slice(5);maj()}).catch(()=>{});
 load();setInterval(load,6e5)})();
-/* Fakenews : vérifications de Faky (RTBF), titres et liens seulement */
-(()=>{const $=i=>document.getElementById(i);let L=[],t0=0;
-const draw=()=>{if($('k-app').hidden)return;const large=innerWidth>=1100,ul=$('k-l'),nb=j=>L.filter(x=>Date.now()-new Date(x.d)<j*864e5).length,n7=nb(7);
+/* Fakenews : vérifications de Faky (RTBF) et des Surligneurs, titres et liens seulement */
+(()=>{const $=i=>document.getElementById(i),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ').toLowerCase(),BASE={f:'https://www.rtbf.be/article/',l:'https://lessurligneurs.eu/'};let L=[],t0=0;
+const draw=()=>{if($('k-app').hidden)return;const large=innerWidth>=1100,nb=j=>L.filter(x=>Date.now()-new Date(x.d)<j*864e5).length,n7=nb(7);
 $('k-figs').innerHTML=[[n7,'en 7 jours',n7?'hot':''],[nb(30),'en 30 jours',!n7&&nb(30)?'hot':''],[nb(90),'en 90 jours'],[L.length,'vérifications']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('');
 const M=[];for(let j=0;j<5;j++){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-j);M.push([d.toLocaleDateString(LOC,{month:'short',year:'numeric'}),L.filter(x=>{const e=new Date(x.d);return e.getMonth()===d.getMonth()&&e.getFullYear()===d.getFullYear()}).length])}
-const mx=Math.max(1,...M.map(m=>m[1]));$('k-mois').innerHTML=M.map(([m,n],j)=>`<div class="b${j?'':' r'}"><span>${m}</span><i style="width:${n/mx*100}%"></i><b>${n}</b></div>`).join('');ul.innerHTML='';
-for(const [i,x] of L.entries()){if(!large&&i>=12)break;const li=document.createElement('li'),d=new Date(x.d),h=document.createElement('time'),a=document.createElement('a');
+const mx=Math.max(1,...M.map(m=>m[1]));$('k-mois').innerHTML=M.map(([m,n],j)=>`<div class="b${j?'':' r'}"><span>${m}</span><i style="width:${n/mx*100}%"></i><b>${n}</b></div>`).join('');const q=norm($('k-q').value.trim()).split(/\s+/).filter(Boolean);
+for(const [s,id,nb] of [['f','k-f',6],['l','k-l',12]]){const ul=$(id),S=L.filter(x=>x.s===s&&q.every(m=>x.n.includes(m)));ul.innerHTML='';
+if(!S.length){const p=document.createElement('p');p.textContent=tr('Aucune vérification trouvée');ul.append(p)}
+for(const [i,x] of S.entries()){if(i>=(q.length||large?60:nb))break;const li=document.createElement('li'),d=new Date(x.d),h=document.createElement('time'),a=document.createElement('a');
 h.dateTime=x.d;h.textContent=d.toLocaleDateString(LOC,{day:'2-digit',month:'2-digit',year:'numeric'});if(Date.now()-d<6048e5)li.className='new';
-a.href=x.u;a.target='_blank';a.rel='noopener';a.textContent=x.t;li.append(h,a);ul.append(li);
-if(large&&ul.scrollHeight>ul.clientHeight+1){li.remove();break}}};
+a.href=x.u;a.target='_blank';a.rel='noopener';a.textContent=x.t;li.append(h,a);ul.append(li)}}};
+$('k-q').addEventListener('input',()=>{t0=Date.now();draw()});
 const load=()=>lire('fakenews.txt','text').then(t=>{const [m,...r]=t.trim().split('\n');if(!m.startsWith('#maj '))throw Error('format');
-const N=r.map(l=>{const [d,t,u]=l.split('|');return{d,t,u}}).filter(x=>x.u&&x.u.startsWith('https://www.rtbf.be/article/')&&!isNaN(new Date(x.d)));
+const N=r.map(l=>{const [s,d,t,u]=l.split('|');return{s,d,t,u,n:norm(t||'')}}).filter(x=>x.u&&BASE[x.s]&&x.u.startsWith(BASE[x.s])&&!isNaN(new Date(x.d)));
 if(!N.length)throw Error('vide');L=N;$('k-maj').textContent=m.slice(5);MAJ.k=dateMaj(m);suite();if(!TV.has('k'))TV.add('k',()=>{t0=Date.now();draw()});else draw()}).catch(()=>{if(!L.length)$('k-maj').textContent='n.d.'});
-load();setInterval(load,6e5);addEventListener('resize',draw);if(document.fonts)document.fonts.ready.then(draw);
-setInterval(()=>{if(TV.view==='k'&&innerWidth>=1100&&!document.hidden&&Date.now()-t0>=4e4){t0=Date.now();TV.end('k')}},1000)})();
+load();setInterval(load,6e5);let gd=innerWidth>=1100;addEventListener('resize',()=>{if(gd!==innerWidth>=1100){gd=!gd;draw()}});
+setInterval(()=>{if(TV.view==='k'&&!$('k-q').value&&innerWidth>=1100&&!document.hidden&&Date.now()-t0>=4e4){t0=Date.now();TV.end('k')}},1000)})();
 </script>
 <script>TV.boot()</script>
 </body></html>
