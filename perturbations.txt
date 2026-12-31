@@ -1,7 +1,8 @@
-#maj 31/12/2026 à 00:07
+#maj 31/12/2026 à 01:05
 r|2026-12-30T17:21Z|Cyberattaques : Nagelmackers rétablit progressivement ses services bancaires|||https://www.rtbf.be/article/cyberattaques-nagelmackers-retablit-progressivement-ses-services-bancaires-11835991||
 i|2026-12-30T10:50Z|Beobank suspend aussi les paiements instantanés au Nouvel An face à la cybermenace|Beobank also pauses instant payments around New Year due to cyber threat|Beobank pauzeert instantbetalingen ook rond nieuwjaar wegens cyberdreiging|https://itdaily.fr/nouvelles/securite/beobank-paiements-instantanes-nouvel-an-cybermenace/|https://itdaily.com/news/security/beobank-instant-payments-new-year-cyber-threat/|https://itdaily.be/nieuws/beveiliging/beobank-instantbetalingen-nieuwjaar-cyberdreiging/
 i|2026-12-30T05:38Z|Cyberincident chez Nagelmackers toujours pas résolu, aucune donnée de clients divulguée|Cyber incident at Nagelmackers still unresolved, no customer data leaked|Cyberincident bij Nagelmackers nog steeds niet opgelost, geen klantgegevens gelekt|https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/|https://itdaily.com/news/security/cyber-incident-nagelmackers-online-banking/|https://itdaily.be/nieuws/beveiliging/cyberincident-nagelmackers-online-bankieren/
+b|2026-12-29T11:00Z|VOC Malderen|||https://jasperbernaers.com/belgium-breach-tracker/#2026-voc-malderen||
 r|2026-12-28T13:28Z|"On a dû revenir à l’ancienne" : quand les cyberattaques ramènent les banques au téléphone et aux guichets|||https://www.rtbf.be/article/on-a-du-revenir-a-l-ancienne-quand-les-cyberattaques-ramenent-les-banques-au-telephone-et-aux-guichets-11835326||
 b|2026-12-27T11:00Z|Fédération Wallonie-Bruxelles|||https://jasperbernaers.com/belgium-breach-tracker/#2026-federation-wallonie-bruxelles||
 b|2026-12-15T11:00Z|ISSeP|||https://jasperbernaers.com/belgium-breach-tracker/#2026-issep||
