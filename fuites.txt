@@ -1,4 +1,5 @@
-#maj 31/12/2026 à 23:05
+#maj 01/01/2027 à 00:05
+Argen-Co|2026-12-31|argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o|Finance|c|||Noms et prénoms, Adresses postales, Dates de naissance, Coordonnées bancaires, Carte d'identité, Numéros de registre national, Signatures manuscrites, Attestations fiscales, Attestations de dividendes, Extraits du registre des coopérateurs, Formulaires de retrait de parts, Formulaires de transfert de parts
 Ixina|2026-12-31|ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26|Commerce|c|||M
 Onefield|2026-12-29|onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r|Technologie|r|||M
 TotalEnergies Belgique|2026-12-24|totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2|Industrie|c|||Nom, Prénom, Adresse e-mail, Références clients internes
