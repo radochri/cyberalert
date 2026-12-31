@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 09:05
+#maj 31/12/2026 à 09:44
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -9,6 +9,7 @@ z|2026-12-29T23:35Z|Voided : un pirate pirate des pirates et vol 14 435 comptes|
 z|2026-12-29T18:39Z|Gemini : du code de Google dérobé lors d’une cyberattaque|https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/
 z|2026-12-29T18:29Z|France Alumni victime d’un vol de données personnelles|https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
 z|2026-12-29T17:15Z|Akatsuki Cyber Team : dans les coulisses d’un pirate|https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/
+s|2026-12-31T08:33Z|US Government Names Crypto Algorithms at Risk From AI Discoveries|https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
 s|2026-12-30T17:34Z|CISA Urges Immediate Patching of Seven Exploited Vulnerabilities|https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
 s|2026-12-30T09:06Z|Oscar Health Data Breaches Impact 8.1 Million People|https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/
 s|2026-12-30T09:03Z|Wyoming Becomes Fourth State to Declare Cyber Emergency in December|https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
@@ -18,7 +19,6 @@ s|2026-12-29T17:58Z|Google Working to Identify Hacker Who Stole Gemini AI Code|h
 s|2026-12-29T13:02Z|CISO Conversations: James Blake, CISO of CISOs|https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
 s|2026-12-29T13:00Z|Red Hat Investigating Ansible Galaxy Hack|https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
 s|2026-12-29T10:50Z|Citrix Cloud Service Hacked via Known Apache Vulnerability|https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
-s|2026-12-29T10:25Z|HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure|https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
 tf|2026-12-31T07:51Z|La NSA désigne les algorithmes de chiffrement menacés par les découvertes de labos d’IA|https://itdaily.fr/nouvelles/securite/algorithmes-chiffrement-menaces-ia-nsa/
 tf|2026-12-31T07:51Z|Anthropic repousse une attaque semblable au vol de code Gemini chez Google|https://itdaily.fr/nouvelles/securite/attaque-anthropic-google-code-gemini/
 tf|2026-12-31T07:24Z|Oracle emprunterait jusqu’à 15,7 milliards de dollars à Broadcom pour des puces d’OpenAI|https://itdaily.fr/nouvelles/centre-de-donnees/oracle-broadcom-pret-puces-openai/
