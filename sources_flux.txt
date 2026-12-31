@@ -52,7 +52,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - deCheckers         https://decheckers.be/
 - EDMO Belux         https://belux.edmo.eu/fr/
 - AFP Factuel        https://factuel.afp.com/
-- Centre de crise    https://centredecrise.be/fr/risques-en-belgique/risques-pour-la-securite/desinformation/fact-checking
 - TinEye             https://tineye.com/
 - Google Images      https://images.google.com/
 - Pangram            https://www.pangram.com/fr
