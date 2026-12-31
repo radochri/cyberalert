@@ -1,4 +1,4 @@
-#maj 31/12/2026 à 15:05
+#maj 31/12/2026 à 16:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -19,6 +19,7 @@ s|2026-12-30T09:03Z|Wyoming Becomes Fourth State to Declare Cyber Emergency in D
 s|2026-12-30T08:22Z|Critical ByteDance AI Agent Vulnerability Exploited in Attacks|https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/
 s|2026-12-30T07:23Z|ezTaxReturn Data Breach Impacts 2.6 Million People|https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/
 s|2026-12-29T17:58Z|Google Working to Identify Hacker Who Stole Gemini AI Code|https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/
+tf|2026-12-31T14:19Z|La cyberassurance devient plus chère, près d’une PME belge sur deux n’en a pas|https://itdaily.fr/nouvelles/business/cyberassurance-plus-chere-pme-belges/
 tf|2026-12-31T13:00Z|L’échéance du CRA est maintenue, même si les normes sont à la traîne|https://itdaily.fr/blogs/securite/cybersecurite-echeance-cra-normes-retard/
 tf|2026-12-31T12:11Z|Ladybird, le navigateur créé de zéro, testé sous Linux et Windows|https://itdaily.fr/tests/logiciel/navigateur-ladybird-windows-version-alpha/
 tf|2026-12-31T10:35Z|Test de MeisterTask : mettez de la couleur dans votre journée de travail|https://itdaily.fr/tests/logiciel/test-meistertask-logiciel-europeen/
@@ -33,7 +34,7 @@ tf|2026-12-30T13:47Z|Le CCB passe à l’Intérieur et reçoit cinq millions d�
 tf|2026-12-30T13:43Z|Des pirates volent des données de visiteurs et de collaborateurs d’Efteling|https://itdaily.fr/nouvelles/securite/piratage-efteling-donnees-visiteurs/
 tf|2026-12-30T10:50Z|Beobank suspend aussi les paiements instantanés au Nouvel An face à la cybermenace|https://itdaily.fr/nouvelles/securite/beobank-paiements-instantanes-nouvel-an-cybermenace/
 tf|2026-12-30T10:50Z|Comme les deux doigts de la main : pourquoi le quantique ne fera pas soudainement disparaître le HPC|https://itdaily.fr/blogs/centre-de-donnees/hpe-hpc-quantique-supercalculateurs/
-tf|2026-12-30T09:44Z|Les iPhone sous iOS 27 ouvrent des sites bloqués par Microsoft Defender|https://itdaily.fr/nouvelles/securite/defender-ios-27-sites-bloques/
+tn|2026-12-31T14:19Z|Cyberverzekering wordt duurder, bijna helft van Belgische kmo’s heeft er geen|https://itdaily.be/nieuws/business/cyberverzekering-duurder-belgische-kmo/
 tn|2026-12-31T13:00Z|CRA-deadline blijft staan, ook al hinken de standaarden achter|https://itdaily.be/blogs/beveiliging/cybersecurity-cra-deadline-standaarden/
 tn|2026-12-31T12:11Z|Ladybird en zijn vanaf nul gebouwde browser getest op Linux en Windows|https://itdaily.be/reviews/software/browser-ladybird-windows-alfaversie/
 tn|2026-12-31T10:35Z|MeisterTask-review: geef(t) kleur aan je werkdag|https://itdaily.be/reviews/software/meistertask-review-europese-software/
@@ -48,7 +49,7 @@ tn|2026-12-30T13:47Z|CCB verhuist naar Binnenlandse Zaken en krijgt vijf miljoen
 tn|2026-12-30T13:43Z|Hackers stelen gegevens van bezoekers en medewerkers van de Efteling|https://itdaily.be/nieuws/beveiliging/hack-efteling-gegevens-bezoekers/
 tn|2026-12-30T10:50Z|Beobank pauzeert instantbetalingen ook rond nieuwjaar wegens cyberdreiging|https://itdaily.be/nieuws/beveiliging/beobank-instantbetalingen-nieuwjaar-cyberdreiging/
 tn|2026-12-30T10:50Z|Als brood en boter: waarom HPC met kwantum niet plots zal verdwijnen|https://itdaily.be/blogs/datacenter/hpe-hpc-kwantum-supercomputers/
-tn|2026-12-30T09:44Z|iPhones met iOS 27 openen toch sites die Microsoft Defender blokkeert|https://itdaily.be/nieuws/beveiliging/defender-ios-27-geblokkeerde-sites/
+te|2026-12-31T14:19Z|Cyber insurance gets pricier, almost half of Belgian SMEs have none|https://itdaily.com/news/business/cyber-insurance-more-expensive-belgian-smes/
 te|2026-12-31T13:00Z|CRA deadline stands, even as standards lag behind|https://itdaily.com/blogs/security/cybersecurity-cra-deadline-standards/
 te|2026-12-31T12:11Z|Ladybird, the browser built from scratch, tested on Linux and Windows|https://itdaily.com/reviews/software/ladybird-browser-windows-alpha/
 te|2026-12-31T10:35Z|MeisterTask review: colour(s) your workday|https://itdaily.com/reviews/software/meistertask-review-european-software/
@@ -63,7 +64,6 @@ te|2026-12-30T13:47Z|CCB moves to Home Affairs and gets an extra five million eu
 te|2026-12-30T13:43Z|Hackers steal data of Efteling visitors and employees|https://itdaily.com/news/security/efteling-hack-visitor-data-stolen/
 te|2026-12-30T10:50Z|Beobank also pauses instant payments around New Year due to cyber threat|https://itdaily.com/news/security/beobank-instant-payments-new-year-cyber-threat/
 te|2026-12-30T10:50Z|Like bread and butter: why quantum won’t suddenly make HPC disappear|https://itdaily.com/blogs/datacenter/hpe-hpc-quantum-supercomputers/
-te|2026-12-30T09:44Z|iPhones on iOS 27 still open sites that Microsoft Defender blocks|https://itdaily.com/news/security/defender-ios-27-blocked-sites/
 c|2026-12-31T09:00Z|UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)|https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/
 c|2026-12-31T06:00Z|Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables|https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/
 c|2026-12-31T05:00Z|ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance|https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/
