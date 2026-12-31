@@ -58,6 +58,8 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Pangram            https://www.pangram.com/fr
 - Genspark           https://www.genspark.ai/fr/tools/ai-fact-checker  (vérification par IA, connexion requise)
 - Manus              https://manus.im/fr/playbook/fact-checker  (vérification par IA, avec sources)
+- Factoscope         https://factoscope.fr/  (vérification et éducation aux médias)
+- NewsGuard AI       https://www.newsguard.ai/  (actualité par IA, sources contrôlées)
 
 
 === CVE (toutes les 3 heures) ===
@@ -186,10 +188,6 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 - Tails                https://tails.net/  (système anonyme sur clé USB)
 - NirSoft              https://www.nirsoft.net/  (utilitaires Windows)
 - EIZO                 https://www.eizo.be/fr/software/test-de-moniteur  (test d'écran)
-
-[Boîte à outils : Garde-fous]
-- Factoscope           https://factoscope.fr/  (vérification et éducation aux médias)
-- NewsGuard AI         https://www.newsguard.ai/  (actualité par IA, sources contrôlées)
 
 [Boîte à outils : Références belges]
 - CCB                  https://ccb.belgium.be/  (autorité nationale)
