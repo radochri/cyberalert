@@ -11,7 +11,7 @@ vues|views|weergaven
 Vue affichée|Displayed view|Weergave
 Langue|Language|Taal
 Alternance|Rotate|Afwisselen
-Fuites|Breaches|Datalekken
+Incidents|Incidents|Incidenten
 Pannes|Outages|Storingen
 Échéances|End of life|Einddata
 Veille|News|Nieuws
@@ -105,6 +105,24 @@ Tous les secteurs|All sectors|Alle sectoren
 Tous les statuts|All statuses|Alle statussen
 Confirmée|Confirmed|Bevestigd
 Revendiquée|Claimed|Opgeëist
+Possible|Possible|Mogelijk
+Perturbé|Disrupted|Verstoord
+Sans fuite|No leak|Geen lek
+Aucune fuite établie|No leak established|Geen lek vastgesteld
+Toutes les sources|All sources|Alle bronnen
+Tourisme et loisirs|Travel and leisure|Toerisme, vrije tijd
+Services|Services|Diensten
+Associations|Associations|Verenigingen
+Réservations|Bookings|Reservaties
+Fichiers partagés|Shared files|Gedeelde bestanden
+Contenu d'e-mails|E-mail content|Inhoud van e-mails
+Formulaires de contact|Contact forms|Contactformulieren
+Données professionnelles|Job details|Beroepsgegevens
+Noms d'utilisateur|Usernames|Gebruikersnamen
+Photos|Photos|Foto's
+magasins|shops|winkels
+formulaires|forms|formulieren
+hôtels|hotels|hotels
 Prestataire|Supplier|Leverancier
 Plus récentes|Most recent|Meest recent
 Plus de personnes|Most people|Meeste personen
@@ -441,8 +459,8 @@ k2:[`<div class="fb"><h2>Reference sites</h2><ul><li><a href="https://www.rtbf.b
 `<div class="fb"><h2>Referentiesites</h2><ul><li><a href="https://www.rtbf.be/archive/faky-fact-checking" target="_blank" rel="noopener">Faky</a> <span>RTBF, in het Frans</span></li><li><a href="https://decheckers.be/" target="_blank" rel="noopener">deCheckers</a> <span>Vlaamse media, AFP en RTBF, in het Nederlands</span></li><li><a href="https://belux.edmo.eu/fr/" target="_blank" rel="noopener">EDMO Belux</a> <span>observatorium voor België en Luxemburg</span></li><li><a href="https://factuel.afp.com/" target="_blank" rel="noopener">AFP Factuel</a> <span>factchecks van Agence France-Presse, in het Frans</span></li></ul></div><div class="fb"><h2>Voor u deelt</h2><ul><li><b>Wie?</b> Zoek de auteur en de oorspronkelijke bron.</li><li><b>Wanneer?</b> Oude beelden duiken vaak op zonder context.</li><li><b>Elders?</b> Belangrijk nieuws staat in meerdere erkende media.</li><li><b>Echt beeld?</b> Het kan misbruikt, bewerkt of door AI gemaakt zijn.</li><li><b>Woede, angst, haast?</b> Wacht met delen.</li></ul></div><div class="fb"><h2>Zelf controleren</h2><ul><li><a href="https://tineye.com/" target="_blank" rel="noopener">TinEye</a> <span>de herkomst van een beeld vinden</span></li><li><a href="https://images.google.com/" target="_blank" rel="noopener">Google Images</a> <span>zoeken op beeld</span></li><li><a href="https://www.pangram.com/fr" target="_blank" rel="noopener">Pangram</a> <span>aanwijzing voor AI-inhoud, geen bewijs</span></li></ul></div>`],
 n:[`Cyber and tech news. Sources: <a href="https://itdaily.com/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>, <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> and <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Checked on <span id="n-maj">…</span>. Red time: less than 24 hours old. Next update expected around <span data-n="n">…</span>. Click a headline or name to open it.`,
 `Cyber- en technieuws. Bronnen: <a href="https://itdaily.be/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>, <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> en <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Gecontroleerd op <span id="n-maj">…</span>. Tijd in het rood: minder dan 24 uur oud. Volgende update verwacht rond <span data-n="n">…</span>. Klik op een titel of naam om te openen.`],
-f:[`Data breaches in Belgium, source: ${FB}. Checked on <span id="maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="f">…</span>. Click a name to open its documentation.`,
-`Datalekken in België, bron: ${FB}. Gecontroleerd op <span id="maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="f">…</span>. Klik op een naam om de documentatie te openen.`],
+f:[`Data breaches and disrupted services in Belgium. Sources: ${FB} and <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Tracker BE). Checked on <span id="maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="f">…</span>. Click a name to open its documentation.`,
+`Datalekken en verstoorde diensten in België. Bronnen: ${FB} en <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Tracker BE). Gecontroleerd op <span id="maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="f">…</span>. Klik op een naam om de documentatie te openen.`],
 c:[`Vulnerabilities (CVEs) to handle first. Sources: NVD, CISA KEV, EPSS and CERT-FR. Checked on <span id="c-maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="c">…</span>. Click a name to open its documentation.`,
 `Kwetsbaarheden (CVE's) met prioriteit. Bronnen: NVD, CISA KEV, EPSS en CERT-FR. Gecontroleerd op <span id="c-maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="c">…</span>. Klik op een naam om de documentatie te openen.`],
 cn:[`<b>Exploited</b>: added to the CISA KEV catalogue in the last 30 days, all products (date added). <b>Likely</b>: EPSS of 10% or more. <b>Critical</b>: CVSS of 9 or more, published in the last 14 days. These two statuses cover <span id="c-np"></span> products common in businesses. A product being listed does not prove that your version is affected.`,

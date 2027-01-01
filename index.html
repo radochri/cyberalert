@@ -41,10 +41,6 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem;align-items:center}.count{font-size:1.25rem;font-weight:700}
 .app[hidden]{display:none}
 .rl{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between;background:var(--pan);border-left:4px solid var(--slate);border-radius:4px;padding:.45rem .8rem}.rl p{margin:0;flex:1 1 14rem;font-size:.95rem}.rl b{color:var(--ink)}.rl a{color:var(--ink);font-weight:600;border:1px solid var(--line);border-radius:4px;padding:.3rem .8rem;text-decoration:none;white-space:nowrap;background:var(--bg)}.rl a:hover,.rl a:focus-visible{text-decoration:underline}
-.gp{position:relative;background:var(--pan);border-left:4px solid var(--red);border-radius:4px;padding:.45rem .8rem}.gp p{margin:0;font-size:.85rem;color:var(--soft)}.gp p b{color:var(--red);font-size:1rem;margin-right:.3rem}.gp p a{text-decoration:underline;color:var(--ink)}
-.gp ul{margin-top:.2rem}.gp li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.1rem .7rem;height:auto;border:0;padding:.16rem 0;background:none!important;align-items:baseline}.gp li a{font-weight:600}.gp li span{color:var(--soft);font-size:.88rem}.gp button{min-height:1.6rem;font-size:.82rem;padding:0 .7rem;margin-top:.2rem}
-@media(max-width:1099px){.gp li{grid-template-columns:auto auto;justify-content:start;padding:.4rem 0}.gp li a{grid-column:1/-1;order:3}.gp button{min-height:44px}}
-@media(min-width:1100px){.gp:has(button:not([hidden])) p{padding-right:9rem}.gp button{position:absolute;top:.35rem;right:.7rem;margin:0}}
 @media(max-width:1099px){.rl a{min-height:44px;display:flex;align-items:center}}
 .g{display:flex;flex-wrap:wrap;margin:-.2rem}.g>*{margin:.2rem}
 button,select,input[type=search]{font:inherit;font-size:max(16px,.85rem);min-height:max(44px,2rem);border:1px solid var(--line);background:var(--pan);color:var(--ink);padding:0 .8rem;border-radius:4px;max-width:100%}
@@ -64,6 +60,7 @@ button,select,input[type=search]{min-height:2rem;font-size:.85rem}
 .list{overflow:hidden;flex:1 1 0;min-height:0}
 li{grid-template-columns:4.4rem minmax(0,1.15fr) 8.4rem 6.2rem 8.2rem minmax(0,1fr);gap:.8rem;padding:0;height:2.15rem;align-items:center}
 li .n,li .t{grid-column:auto}li>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#app .so a{color:var(--soft)}@media(min-width:1100px){#app .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,1fr) 13.4rem}}
 li.head{display:grid;color:var(--soft);font-size:.85rem;border:0;height:1.6rem}
 li:nth-child(even):not(.head){background:var(--pan)}
 }
@@ -188,7 +185,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </header>
 <div id="app" class="app">
 <section id="dash" class="dash">
-<div><p data-t="f">Fuites de données en Belgique, source : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
+<div><p data-t="f">Fuites de données et pannes en Belgique. Sources : <a href="https://frenchbreaches.com/?q=Belgique" target="_blank" rel="noopener">FrenchBreaches</a> et <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Tracker BE). Vérifié le <span id="maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="f">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="figs"></div>
 <div class="two"><div><h2>Par mois, org. belges</h2><div id="months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="crits" style="--w:8.2rem"></div></div></div>
 <div><h2>Secteurs, organisations belges</h2><div id="secs"></div></div>
@@ -199,10 +196,10 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <div id="tools" class="tools" hidden><div class="g"><span class="g" id="scope" role="group" aria-label="Périmètre"></span>
 <input type="search" id="q" placeholder="Rechercher" aria-label="Rechercher une organisation ou une donnée">
 <select id="sec" aria-label="Secteur"><option value="">Tous les secteurs</option></select>
-<select id="sta" aria-label="Statut"><option value="">Tous les statuts</option><option value="c">Confirmée</option><option value="r">Revendiquée</option></select>
+<select id="sta" aria-label="Statut"><option value="">Tous les statuts</option><option value="c">Confirmée</option><option value="o">Possible</option><option value="r">Revendiquée</option><option value="s">Perturbé</option><option value="n">Sans fuite</option></select>
 <select id="tri" aria-label="Tri"><option value="d">Plus récentes</option><option value="n">Plus de personnes</option><option value="a">Nom</option></select>
+<select id="srx" aria-label="Source"><option value="">Toutes les sources</option><option value="f">FrenchBreaches</option><option value="t">Belgium Breach Tracker</option></select>
 <label class="ck"><input type="checkbox" id="crit">Données critiques</label></div></div>
-<div id="g-app" class="gp" hidden><p data-t="g"><b>Services perturbés en Belgique</b> <span>Sources : <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Jasper Bernaers), <a href="https://itdaily.fr/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.rtbf.be/info" target="_blank" rel="noopener">RTBF</a>. Articles et incidents repris automatiquement, sans valeur officielle. Vérifié le <span id="g-maj">…</span>.</span></p><ul id="g-l"></ul><button id="g-plus" aria-expanded="false" hidden></button></div>
 <div class="rl"><p><b>Ransomwares en Belgique</b> <span>Revendications de groupes criminels, non vérifiées.</span></p><a href="https://www.ransomware.live/map/BE" target="_blank" rel="noopener">Voir sur Ransomware.live</a></div>
 <ul id="list" class="list"></ul>
 </section>
@@ -298,13 +295,13 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=33"></script>
+<script src="langues.js?v=34"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
-const V={f:'app',h:'h-app',p:'p-app',c:'c-app',e:'e-app',n:'n-app',k:'k-app'},N={f:'Fuites',h:'Phishing',k:'Fakenews',p:'Pannes',c:'CVE',e:'Échéances',n:'Veille'};
+const V={f:'app',h:'h-app',p:'p-app',c:'c-app',e:'e-app',n:'n-app',k:'k-app'},N={f:'Incidents',h:'Phishing',k:'Fakenews',p:'Pannes',c:'CVE',e:'Échéances',n:'Veille'};
 const P={u:['Internaute',['f','h','k']],i:['ICT',['n','p','c','e']],t:['Les deux',['f','h','k','n','p','c','e']]};
-const H={'#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e','#veille':'n','#fakenews':'k'},HP={'#internaute':'u','#ict':'i','#utilisateur':'u','#it':'i','#tout':'t'};
+const H={'#incidents':'f','#fuites':'f','#phishing':'h','#pannes':'p','#cve':'c','#echeances':'e','#veille':'n','#fakenews':'k'},HP={'#internaute':'u','#ict':'i','#utilisateur':'u','#it':'i','#tout':'t'};
 const ready={},$=i=>document.getElementById(i),T={view:'f',mode:'a',prof:'t'};
 const paint=()=>{$('nav').dataset.p=T.prof;
 $('prof').innerHTML=Object.keys(P).map(k=>`<button data-p="${k}" aria-pressed="${k===T.prof}">${P[k][0]}</button>`).join('');
@@ -339,17 +336,20 @@ const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#
 const nf=n=>n.toLocaleString(LOC),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const K=[['Banque',/iban|banca|num[eé]ros de comptes/i],['Registre national',/registre national|s[eé]curit[eé] sociale/i],["Carte d'identité",/carte d'identit/i],['Santé',/m[eé]dica/i],['Mots de passe',/mots? de passe/i]];
 const isC=t=>K.some(k=>k[1].test(t));
-const SEC={Sante:'Santé',Education:'Éducation','Telecom / Media':'Télécom / Médias'},ST={c:'Confirmée',r:'Revendiquée',p:'Prestataire'};
+const SEC={Sante:'Santé',Education:'Éducation','Telecom / Media':'Télécom / Médias'},ST={c:'Confirmée',o:'Possible',r:'Revendiquée',s:'Perturbé',n:'Sans fuite'},BT='https://jasperbernaers.com/belgium-breach-tracker/';
 let D=[],B=[],SC=[];const parse=t=>t.map(l=>{const [t,d,s,sec,st,n,v,ty,be]=l.split('|'),m=ty==='M',types=m||!ty?[]:ty.split(', ');types.sort((a,b)=>isC(b)-isC(a));
- return{t,d,s,sec:SEC[sec]||sec||'Non précisé',st,n:+n||0,v,types,be,m,crit:types.some(isC)}});
-const url=x=>'https://frenchbreaches.com/alertes/'+esc(x.s);
+ return{t,d,s,sec:SEC[sec]||sec||'Non précisé',st:st==='p'?'o':st,n:+n||0,v,types,be,m,crit:types.some(isC)}});
+/* Une ligne par incident : le Tracker complète FrenchBreaches ; en cas de doublon, son statut prime, car il exige une confirmation */
+const unir=(F,t)=>{const S=new Map(F.map(x=>[x.s,x])),L=t.trim().split('\n').filter(l=>l.split('|').length===10).map(l=>{const [id,d,fr,or,sec,st,n,v,ty,s]=l.split('|'),f=S.get(s),x=parse([[LANGUE==='en'?or:fr,d,s,sec,st,n,v,ty].join('|')])[0];x.id=id;
+ if(f){S.delete(s);if(f.sec!=='Non précisé')x.sec=f.sec;x.n=x.n||f.n;x.v=x.v||f.v;if(f.types.length){x.types=f.types;x.crit=f.crit}}return x});return L.concat([...S.values()])};
+const fb=x=>'https://frenchbreaches.com/alertes/'+esc(x.s),url=x=>x.id?BT+'#'+esc(x.id):fb(x),src=x=>[x.s&&`<a href="${fb(x)}" target="_blank" rel="noopener">FrenchBreaches</a>`,x.id&&`<a href="${BT}#${esc(x.id)}" target="_blank" rel="noopener">Tracker BE</a>`].filter(Boolean).join(', ');
 const age=x=>{const [y,m,d]=x.d.split('-'),n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(y,m-1,d))/864e5)};
 const bars=(id,L)=>{const mx=Math.max(1,...L.map(l=>l[1]));$(id).innerHTML=L.map(([a,n,h,u])=>`<div class="b${h?' r':''}">${u?`<a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>`:`<span>${esc(a)}</span>`}<div><i style="width:${n/mx*100}%"></i></div><b>${nf(n)}</b></div>`).join('')};
 const dash=()=>{
 $('figs').innerHTML=[[D.filter(x=>age(x)<7).length,'en 7 jours','hot'],[D.length,'incidents'],[B.length,'org. belges'],[B.filter(x=>x.crit).length,'critiques']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('')};
-const apply=text=>{
+const apply=(text,tb)=>{
 const lines=text.trim().split('\n'),head=lines[0].startsWith('#maj ')?lines.shift().slice(5):'';if(lines.length<5)throw Error('vide');
-D=parse(lines);B=D.filter(x=>!x.m);$('maj').textContent=head;MAJ.f=dateMaj(head);suite();
+D=parse(lines);if(tb)D=unir(D,tb);B=D.filter(x=>!x.m);$('maj').textContent=head;MAJ.f=dateMaj(head);suite();
 const M={},S={};B.forEach(x=>{const k=x.d.slice(0,7);M[k]=(M[k]||0)+1;S[x.sec]=(S[x.sec]||0)+1});
 const [Y,N]=Object.keys(M).sort().pop().split('-').map(Number),ks=[];
 for(let i=0;i<7;i++){const d=new Date(Y,N-1-i,1),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');ks.push([d.toLocaleDateString(LOC,{month:'short',year:'numeric'}),M[k]||0,i===0])}
@@ -363,28 +363,28 @@ $('scope').innerHTML=SC.map(([k,l,n])=>`<button id="s-${k}" data-k="${k}">${l} (
 };
 let pages=1,scope='a',pg=0,run=true,at=Date.now();
 const dt=x=>x.d.slice(2).split('-').reverse().join('/'),data=x=>K.filter(k=>x.types.some(t=>k[1].test(t))).map(k=>'<b>'+k[0]+'</b>').concat(x.types.filter(t=>!isC(t)).map(esc)).join(', ');
-const row=x=>`<li><span class="d">${age(x)<3?'<b>'+dt(x)+'</b>':dt(x)}</span><a class="n" href="${url(x)}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="se">${esc(x.sec)}</span><span class="${x.st==='c'?'c':'rv'}">${ST[x.st]}</span><span class="v">${x.n?nf(x.n)+' pers.':x.v?esc(x.v):'Inconnu'}</span><span class="t" title="${esc(x.types.join(', '))}">${x.m?(x.be?'Belgique : '+esc(x.be):'Mention de la Belgique'):x.types.length?data(x):'Non précisées'}</span></li>`;
+const row=x=>`<li><span class="d">${age(x)<3?'<b>'+dt(x)+'</b>':dt(x)}</span><a class="n" href="${url(x)}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="${x.st==='c'?'c':'rv'}">${ST[x.st]}</span><span class="v">${x.n?nf(x.n)+' pers.':x.v?esc(x.v):'Inconnu'}</span><span class="t" title="${esc(x.types.join(', '))}">${x.m?(x.be?'Belgique : '+esc(x.be):'Mention de la Belgique'):x.types.length?data(x):x.st==='s'||x.st==='n'?'Aucune fuite établie':'Non précisées'}</span><span class="so">${src(x)}</span></li>`;
 const draw=()=>{
  SC.forEach(([k])=>$('s-'+k).setAttribute('aria-pressed',k===scope));
  const q=norm($('q').value.trim()),o=$('tri').value,big=innerWidth>=1100;
- const L=D.filter(x=>(scope==='a'||x.m===(scope==='m'))&&(!$('sec').value||x.sec===$('sec').value)&&(!$('sta').value||x.st===$('sta').value)&&(!$('crit').checked||x.crit)&&(!q||norm(x.t+' '+x.types.join(' ')+' '+x.types.map(tr).join(' ')).includes(q)))
+ const L=D.filter(x=>(scope==='a'||x.m===(scope==='m'))&&(!$('sec').value||x.sec===$('sec').value)&&(!$('sta').value||x.st===$('sta').value)&&(!$('srx').value||($('srx').value==='f'?x.s:x.id))&&(!$('crit').checked||x.crit)&&(!q||norm(x.t+' '+x.types.join(' ')+' '+x.types.map(tr).join(' ')).includes(q)))
  .sort((a,b)=>o==='n'?b.n-a.n:o==='a'?a.t.localeCompare(b.t,'fr'):b.d.localeCompare(a.d));
  // Sans filtre : les deux premières pages seulement (40 lignes sur petit écran) ; avec un filtre, une recherche ou un autre tri : tout l'historique
- const rem=parseFloat(getComputedStyle(document.documentElement).fontSize),tout=scope!=='a'||q||o!=='d'||$('sec').value||$('sta').value||$('crit').checked,haut=Math.max(4,Math.floor(($('list').clientHeight-1.6*rem)/(2.15*rem))),coupe=!tout&&L.length>(big?haut*2:40);if(coupe)L.length=big?haut*2:40;
+ const rem=parseFloat(getComputedStyle(document.documentElement).fontSize),tout=scope!=='a'||q||o!=='d'||$('sec').value||$('sta').value||$('srx').value||$('crit').checked,haut=Math.max(4,Math.floor(($('list').clientHeight-1.6*rem)/(2.15*rem))),coupe=!tout&&L.length>(big?haut*2:40);if(coupe)L.length=big?haut*2:40;
  const per=big?haut:L.length||1,P=Math.max(1,Math.ceil(L.length/per));
  pages=P;pg=(pg%P+P)%P;
  $('count').textContent=L.length?L.length+(coupe?' derniers incidents':L.length>1?' incidents':' incident')+(P>1?', page '+(pg+1)+'/'+P:''):'Aucun incident pour ces filtres';
- $('list').innerHTML='<li class="head"><span>Date</span><span>Organisation</span><span>Secteur</span><span>Statut</span><span>Volume</span><span>Données exposées</span></li>'+L.slice(pg*per,pg*per+per).map(row).join('');
+ $('list').innerHTML='<li class="head"><span>Date</span><span>Organisation</span><span>Statut</span><span>Volume</span><span>Données exposées</span><span>Source</span></li>'+L.slice(pg*per,pg*per+per).map(row).join('');
 };
 const go=n=>{pg+=n;at=Date.now();draw()},reset=()=>{pg=0;at=Date.now();draw()};
 $('scope').addEventListener('click',e=>{const b=e.target.closest('button');if(b){scope=b.dataset.k;reset()}});
-['q','sec','sta','tri','crit'].forEach(i=>$(i).addEventListener('input',reset));
+['q','sec','sta','tri','srx','crit'].forEach(i=>$(i).addEventListener('input',reset));
 $('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
 $('play').addEventListener('click',()=>{run=!run;at=Date.now();$('play').textContent=run?'Pause':'Reprendre'});
 $('flt').addEventListener('click',()=>{const h=$('tools').hidden=!$('tools').hidden;$('flt').setAttribute('aria-expanded',!h);draw()});
 $('full').addEventListener('click',()=>{const e=document.documentElement;try{const p=document.fullscreenElement?document.exitFullscreen():e.requestFullscreen();if(p)p.catch(()=>{$('full').textContent='Utilisez F11'})}catch(_){$('full').textContent='Utilisez F11'}});
 addEventListener('keydown',e=>{if(TV.view!=='f'||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
-addEventListener('resize',()=>{if(TV.view==='f')draw()});const go0=()=>lire('fuites.txt','text').then(t=>{apply(t);if(!TV.has('f'))TV.add('f',()=>{dash();reset()});else if(TV.view==='f'){dash();draw()}}).catch(()=>{if(!D.length)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
+addEventListener('resize',()=>{if(TV.view==='f')draw()});const go0=()=>Promise.all([lire('fuites.txt','text'),lire('tracker.txt','text').catch(()=>'')]).then(([t,b])=>{apply(t,b);if(!TV.has('f'))TV.add('f',()=>{dash();reset()});else if(TV.view==='f'){dash();draw()}}).catch(()=>{if(!D.length)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
 go0();setInterval(go0,6e5);
 setInterval(()=>{if(TV.view==='f'&&run&&innerWidth>=1100&&Date.now()-at>=15000){dash();if(pg+1>=pages&&TV.end('f'))return;go(1)}},1000);
 if(document.fonts)document.fonts.ready.then(()=>{if(D.length&&TV.view==='f')draw()});
@@ -606,19 +606,6 @@ if(!Object.values(N).some(x=>x.length))throw Error('vide');Object.assign(L,N);$(
 load();setInterval(load,6e5);addEventListener('resize',draw);if(document.fonts)document.fonts.ready.then(draw);
 /* 40 secondes, puis vue suivante en mode Alternance */
 setInterval(()=>{if(TV.view==='n'&&innerWidth>=1100&&!document.hidden&&Date.now()-t0>=4e4){t0=Date.now();TV.end('n')}},1000)})();
-/* Services perturbés en Belgique : bandeau de l'onglet Fuites, masqué s'il n'y a rien */
-(()=>{const $=i=>document.getElementById('g-'+i),SRC={b:'Breach Tracker',i:'ITdaily',r:'RTBF'},BASE={b:['https://jasperbernaers.com/belgium-breach-tracker/'],i:['https://itdaily.fr/','https://itdaily.com/','https://itdaily.be/'],r:['https://www.rtbf.be/article/']};let L=[],tout=false;
-const ETAT={fr:' : services touchés, incident toujours ouvert',en:': services affected, incident still open',nl:': diensten getroffen, incident nog open'}[LANGUE];
-const draw=()=>{const max=innerWidth>=1100?3:4,ul=$('l');$('app').hidden=!L.length;ul.innerHTML='';
-for(const x of tout?L:L.slice(0,max)){const li=document.createElement('li'),d=document.createElement('span'),a=document.createElement('a'),s=document.createElement('span');
-d.textContent=new Date(x.d).toLocaleDateString(LOC,{day:'2-digit',month:'2-digit'});a.href=x.u;a.target='_blank';a.rel='noopener';a.textContent=a.title=x.t;if(x.l)a.lang=x.l;s.textContent=SRC[x.k];li.dataset.brut='';li.append(d,a,s);ul.append(li)}
-const b=$('plus');b.dataset.brut='';b.hidden=L.length<=max;b.setAttribute('aria-expanded',tout);b.textContent=tout?{fr:'Réduire',en:'Show less',nl:'Minder tonen'}[LANGUE]:{fr:'Tout voir',en:'Show all',nl:'Alles tonen'}[LANGUE]+' ('+L.length+')'};
-const maj=()=>{draw();if(TV.view==='f')dispatchEvent(new Event('resize'))};
-$('plus').addEventListener('click',()=>{tout=!tout;maj()});let large=innerWidth>=1100;addEventListener('resize',()=>{if(large!==innerWidth>=1100){large=!large;draw()}});
-const load=()=>lire('perturbations.txt','text').then(t=>{const [m,...r]=t.trim().split('\n');if(!m.startsWith('#maj '))throw Error('format');
-L=r.map(l=>{const [k,d,fr,en,nl,u,ue,un]=l.split('|'),v=LANGUE==='en'&&en&&ue?[en,ue,'en']:LANGUE==='nl'&&nl&&un?[nl,un,'nl']:[fr,u,k==='b'?'':'fr'];return{k,d,t:k==='b'?fr+ETAT:v[0],u:v[1],l:v[2]}}).filter(x=>SRC[x.k]&&x.u&&BASE[x.k].some(b=>x.u.startsWith(b))&&!isNaN(new Date(x.d)));
-$('maj').textContent=m.slice(5);maj()}).catch(()=>{});
-load();setInterval(load,6e5)})();
 /* Fakenews : vérifications de Faky (RTBF) et des Surligneurs, titres et liens seulement */
 (()=>{const $=i=>document.getElementById(i),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ').toLowerCase(),BASE={f:'https://www.rtbf.be/article/',l:'https://lessurligneurs.eu/'};let L=[],t0=0;
 const draw=()=>{if($('k-app').hidden)return;const large=innerWidth>=1100,nb=j=>L.filter(x=>Date.now()-new Date(x.d)<j*864e5).length,n7=nb(7);
