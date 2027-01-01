@@ -60,7 +60,7 @@ button,select,input[type=search]{min-height:2rem;font-size:.85rem}
 .list{overflow:hidden;flex:1 1 0;min-height:0}
 li{grid-template-columns:4.4rem minmax(0,1.15fr) 8.4rem 6.2rem 8.2rem minmax(0,1fr);gap:.8rem;padding:0;height:2.15rem;align-items:center}
 li .n,li .t{grid-column:auto}li>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.inc .so a{color:var(--soft)}@media(min-width:1100px){.inc .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,1fr) 13.4rem}}@media(min-width:1100px){#x-app .list li{grid-template-columns:4.8rem minmax(0,.9fr) 7.4rem 7.9rem minmax(0,1.3fr) 8.9rem}#r-app .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,.9fr) 15.4rem}}
+.inc .so a{color:var(--soft)}@media(min-width:1100px){.inc .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,1fr) 13.4rem}}@media(min-width:1100px){#x-app .list li{grid-template-columns:4.8rem minmax(0,.9fr) 7.4rem 7.9rem minmax(0,1.9fr)}#r-app .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,.9fr) 15.4rem}}
 li.head{display:grid;color:var(--soft);font-size:.85rem;border:0;height:1.6rem}
 li:nth-child(even):not(.head){background:var(--pan)}
 }
@@ -232,7 +232,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <div id="x-app" class="app inc" hidden>
 <section id="x-dash" class="dash">
 <div class="pays" role="group" aria-label="Pays"><strong>ENO = Europe du Nord-Ouest</strong><button data-c="fr" title="France">FR</button><button data-c="lu" title="Luxembourg">LU</button><button data-c="nl" title="Pays-Bas">NL</button><button data-c="de" title="Allemagne">DE</button><button data-c="uk" title="Royaume-Uni">UK</button></div>
-<div><p data-t="x">Cyberattaques rendues publiques <span id="x-ou">…</span>, 12 derniers mois. Source : <a href="https://fmcybersecurity.com/en/insights/attacks/" target="_blank" rel="noopener">FM CyberSecurity</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), registre tenu par une IA, résumés en anglais. Vérifié le <span id="x-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="x">…</span>. Cliquez sur un nom pour ouvrir l'article d'origine.</p></div>
+<div><p data-t="x">Cyberattaques rendues publiques <span id="x-ou">…</span>, 12 derniers mois. Données sous licence <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, secteurs et types traduits. Vérifié le <span id="x-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="x">…</span>. Cliquez sur un nom pour ouvrir l'article d'origine.</p></div>
 <div class="figs" id="x-figs"></div>
 <div class="two"><div><h2>Par jour</h2><div id="x-months" style="--w:5.4rem"></div></div><div><h2>Types d'attaque</h2><div id="x-crits" style="--w:8.2rem"></div></div></div>
 <div><h2>Attaques passées par un prestataire</h2><div id="x-secs"></div></div>
@@ -244,6 +244,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <select id="x-sta" aria-label="Statut"><option value="">Tous les statuts</option><option value="c">Confirmée</option><option value="x">Non confirmée</option></select>
 <select id="x-tri" aria-label="Tri"><option value="d">Plus récentes</option><option value="a">Nom</option></select>
 <select id="x-sec" aria-label="Secteur"><option value="">Tous les secteurs</option></select></div></div>
+<div class="rl"><p><b>Source : FM CyberSecurity</b> <span>Registre tenu par une IA, résumés en anglais.</span></p><a id="x-fm" href="https://fmcybersecurity.com/en/insights/attacks/" target="_blank" rel="noopener">Voir sur FM CyberSecurity</a></div>
 <div class="rl"><p><b id="x-rt"></b> <span>Revendications de groupes criminels, non vérifiées.</span></p><a id="x-rl" href="https://www.ransomware.live/" target="_blank" rel="noopener">Voir sur Ransomware.live</a></div>
 <ul id="x-list" class="list"></ul>
 </section>
@@ -339,7 +340,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=40"></script>
+<script src="langues.js?v=41"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -475,16 +476,16 @@ $('figs').innerHTML=[[D.filter(x=>age(x)<7).length,'en 7 jours','hot'],[D.length
 const ks=[];for(let i=0;i<7;i++){const d=new Date();d.setDate(d.getDate()-i);const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');ks.push([d.toLocaleDateString(LOC,{weekday:'short',day:'2-digit',month:'2-digit'}),D.filter(x=>x.d===k).length,i===0])}
 bars('months',ks);bars('crits',compte(x=>x.ty||'Non précisé',6).map(l=>[...l,true]));bars('secs',compte(x=>x.via,5));bars('tops',compte(x=>x.sec,4));
 if(!$('secs').innerHTML)$('secs').innerHTML='<p>Aucune attaque de ce type</p>'};
-const row=x=>`<li><span class="d">${age(x)<3?'<b>'+x.d.slice(2).split('-').reverse().join('/')+'</b>':x.d.slice(2).split('-').reverse().join('/')}</span><a class="n" data-brut lang="en" href="${esc(x.u||fiche(x))}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="${x.st==='c'?'c':'rv'}">${x.st==='c'?'Confirmée':'Non confirmée'}</span><span class="v">${esc(x.ty||'Non précisé')}</span><span class="t" data-brut lang="en" title="${esc(x.r)}">${esc(x.r)}</span><span class="so"><a href="${fiche(x)}" target="_blank" rel="noopener">FM CyberSecurity</a></span></li>`;
+const row=x=>`<li><span class="d">${age(x)<3?'<b>'+x.d.slice(2).split('-').reverse().join('/')+'</b>':x.d.slice(2).split('-').reverse().join('/')}</span><a class="n" data-brut lang="en" href="${esc(x.u||fiche(x))}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="${x.st==='c'?'c':'rv'}">${x.st==='c'?'Confirmée':'Non confirmée'}</span><span class="v">${esc(x.ty||'Non précisé')}</span><span class="t" data-brut lang="en" title="${esc(x.r)}">${esc(x.r)}</span></li>`;
 const draw=()=>{const q=norm($('q').value.trim()),o=$('tri').value,big=innerWidth>=1100;
 const L=D.filter(x=>(!$('sec').value||x.sec===$('sec').value)&&(!$('sta').value||x.st===$('sta').value)&&(!q||x.n.includes(q))).sort((a,b)=>o==='a'?a.t.localeCompare(b.t,'fr'):b.d.localeCompare(a.d));
 const rem=parseFloat(getComputedStyle(document.documentElement).fontSize),tout=q||o!=='d'||$('sec').value||$('sta').value,haut=Math.max(4,Math.floor(($('list').clientHeight-1.6*rem)/(2.15*rem))),max=big?haut*2:40,coupe=!tout&&L.length>max;if(coupe)L.length=max;
 const per=big?haut:L.length||1,P=Math.max(1,Math.ceil(L.length/per));pages=P;pg=(pg%P+P)%P;
 $('count').textContent=L.length?L.length+(coupe?' derniers incidents':L.length>1?' incidents':' incident')+(P>1?', page '+(pg+1)+'/'+P:''):'Aucun incident pour ces filtres';
-$('list').innerHTML='<li class="head"><span>Date</span><span>Organisation</span><span>Statut</span><span>Type</span><span>Résumé (en anglais)</span><span>Source</span></li>'+L.slice(pg*per,pg*per+per).map(row).join('')};
+$('list').innerHTML='<li class="head"><span>Date</span><span>Organisation</span><span>Statut</span><span>Type</span><span>Résumé (en anglais)</span></li>'+L.slice(pg*per,pg*per+per).map(row).join('')};
 const go=n=>{pg+=n;at=Date.now();draw()},reset=()=>{pg=0;at=Date.now();draw()};
 const montrer=()=>{const c=ENO.c;if(c==='fr'||!C[c])return;const neuf=lu!==c;lu=c;D=C[c].L;$('maj').textContent=C[c].m;MAJ.x=dateMaj(C[c].m);suite();
-$('ou').textContent=PAYS[c][0];$('rt').textContent=PAYS[c][1];$('rl').href='https://www.ransomware.live/map/'+PAYS[c][3];
+$('ou').textContent=PAYS[c][0];$('rt').textContent=PAYS[c][1];$('fm').href='https://fmcybersecurity.com/en/insights/attacks/'+PAYS[c][2]+'/';$('rl').href='https://www.ransomware.live/map/'+PAYS[c][3];
 if(neuf){$('sec').length=1;[...new Set(D.map(x=>x.sec).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')).forEach(s=>$('sec').add(new Option(s,s)));$('sec').value='';$('q').value='';$('sta').value=''}
 if(actif()){dash();if(neuf)reset();else draw()}};
 const charger=()=>{const c=ENO.c;if(c==='fr')return;if(C[c])montrer();else{$('count').textContent='Chargement des données…';$('list').innerHTML=''}
