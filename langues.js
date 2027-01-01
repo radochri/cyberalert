@@ -110,6 +110,9 @@ Perturbé|Disrupted|Verstoord
 Sans fuite|No leak|Geen lek
 Aucune fuite établie|No leak established|Geen lek vastgesteld
 Toutes les sources|All sources|Alle bronnen
+Cyberattaques en France|Cyberattacks in France|Cyberaanvallen in Frankrijk
+Site centré sur la France, attaques pas toutes confirmées.|French site focused on France, not all attacks confirmed.|Franstalige site over Frankrijk, niet alle aanvallen bevestigd.
+Voir sur Cyberattaque.org|View on Cyberattaque.org|Bekijken op Cyberattaque.org
 Tourisme et loisirs|Travel and leisure|Toerisme, vrije tijd
 Services|Services|Diensten
 Associations|Associations|Verenigingen
