@@ -174,7 +174,9 @@ li:nth-child(even):not(.head){background:var(--pan)}
 @media(max-width:560px){#nav #tabs button{font-size:.95rem;padding:0 .7rem;min-height:46px}#nav[data-p=t] #tabs{margin-right:-12px;padding-right:12px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}#nav #tabs.fin{-webkit-mask-image:none;mask-image:none}#nav #tabs{scrollbar-width:none}}
 @media(min-width:1100px){#nav{padding:.4rem 1.6rem;flex-wrap:nowrap}#nav button{min-height:2.5rem;font-size:.95rem;padding:0 .8rem}#nav:not([data-p=t]) button{font-size:1.1rem;padding:0 1.3rem}#nav[data-p=t]{gap:.8rem}#nav[data-p=t] #tabs{gap:.25rem}#nav[data-p=t] button{padding:0 .5rem;font-size:.9rem;white-space:nowrap}#nav[data-p=t] h1{flex:none}#nav h1{font-size:1.75rem}}
 /* Incidents : boutons de pays, source sur toute la largeur sur petit écran */
-.app .pays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.3rem;width:100%}.app .pays button{width:100%;margin:0;border-radius:4px;font-weight:700;padding:0}.pays strong{grid-column:1/-1;font-size:1rem;line-height:1.3}.pays button[aria-pressed=true]{background:var(--ink);color:#07141b;border-color:var(--ink);box-shadow:inset 0 -3px 0 #e0342a}@media(min-width:1100px){.pays button{min-height:2rem}}@media(max-width:1099px){.inc .so{grid-column:1/-1}}
+.app .pays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.3rem;width:100%}.app .pays button{width:100%;margin:0;border-radius:4px;font-weight:700;padding:0}.pays strong{grid-column:1/-1;font-size:1rem;line-height:1.3}.pays button[aria-pressed=true]{background:var(--ink);color:#07141b;border-color:var(--ink);box-shadow:inset 0 -3px 0 #e0342a}@media(min-width:1100px){.pays button{min-height:2rem}}@media(max-width:1099px){.inc .so{grid-column:1/-1}
+/* Smartphone : les boutons de pays restent sous la barre du haut pendant le défilement (le titre ENO passe dessous) */
+:is(#r-dash,#x-dash){display:contents}:is(#r-app,#x-app){overflow-anchor:none}.app .pays{position:sticky;top:calc(var(--nav,7.25rem) - 1.7rem);z-index:8;width:auto;margin:-.4rem -16px -.5rem;padding:.4rem 16px .5rem;background:var(--bg);border-bottom:1px solid var(--line)}}
 /* Signature */
 .sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig a{text-decoration:underline}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
 @media(min-width:1100px){.sig{position:fixed;right:1.6rem;bottom:.28rem;padding:0;font-size:.78rem}}
@@ -384,7 +386,14 @@ E.a=k=>k in F;E.pret=(k,f)=>{F[k]=f;if(!TV.has('r'))TV.add('r',()=>{const g=F[E.
 E.charger=f=>{F.charger=f};
 E.fin=()=>{if(!TV.end('r'))return false;if(!choisi)E.mettre(O[(O.indexOf(E.c)+1)%O.length]);return true};
 const adresse=()=>{const m=location.hash.match(/^#incidents-(fr|lu|nl|de|uk)$/);if(m){choisi=true;E.mettre(m[1])}};
-document.querySelectorAll('.pays').forEach(p=>p.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;choisi=true;try{localStorage.setItem('cyberalertPays',b.dataset.c)}catch(_){}E.mettre(b.dataset.c);const n=document.querySelector('#'+(E.c==='fr'?'r':'x')+'-app .pays [data-c="'+E.c+'"]');if(n)n.focus({preventScroll:true})}));
+document.querySelectorAll('.pays').forEach(p=>p.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;choisi=true;try{localStorage.setItem('cyberalertPays',b.dataset.c)}catch(_){}const bas=descendu();E.mettre(b.dataset.c);if(bas)remonter();const n=document.querySelector('#'+(E.c==='fr'?'r':'x')+'-app .pays [data-c="'+E.c+'"]');if(n)n.focus({preventScroll:true})}));
+/* Smartphone : --nav = hauteur visible de la barre du haut ; après un changement de pays en cours de lecture, retour au début de la liste */
+const petit=matchMedia('(max-width:1099px)'),nav=document.getElementById('nav'),barre=()=>document.querySelector('#'+(E.c==='fr'?'r-bar':'x-bar')),pays=()=>document.querySelector('#'+(E.c==='fr'?'r':'x')+'-app .pays');
+const mesurer=()=>{const t=parseFloat(getComputedStyle(nav).top)||0;document.documentElement.style.setProperty('--nav',Math.floor(nav.offsetHeight+t)+'px')};
+new ResizeObserver(mesurer).observe(nav);addEventListener('resize',mesurer);
+const descendu=()=>petit.matches&&!!barre()&&barre().getBoundingClientRect().top<pays().getBoundingClientRect().bottom-1;
+const remonter=()=>{let stop=false,n=0;const arret=()=>{stop=true};addEventListener('touchstart',arret,{once:true,passive:true});addEventListener('wheel',arret,{once:true,passive:true});
+const aller=()=>{if(stop)return;const e=barre().getBoundingClientRect().top-pays().getBoundingClientRect().bottom-10;if(Math.abs(e)>2)scrollBy({top:e,behavior:'instant'});const plein=document.querySelector('#'+(E.c==='fr'?'r':'x')+'-list').children.length>1;if(++n<(plein?8:60))setTimeout(aller,60)};aller()};
 E.depart=()=>{let c='';try{c=localStorage.getItem('cyberalertPays')}catch(_){}if(O.includes(c)){choisi=true;E.mettre(c)}else peindre();adresse();addEventListener('hashchange',adresse)};
 return E})();
 const incidents=(vue,FR)=>{
