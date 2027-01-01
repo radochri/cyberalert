@@ -9,7 +9,7 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 
 | Profil | Vues | Lien direct |
 |---|---|---|
-| Internaute | Fuites, Phishing, Fakenews | `#internaute` |
+| Internaute | Incidents BE, Phishing, Fakenews, Incidents ENO | `#internaute` |
 | ICT | Veille, Pannes, CVE, Échéances | `#ict` |
 | Les deux (par défaut) | Les sept | `#tout` |
 
