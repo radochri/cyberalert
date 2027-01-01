@@ -27,6 +27,10 @@ BELGE = PAYS + "|" + VILLES
 # FrenchBreaches traite surtout de la France : un incident y est français sauf s'il est belge ou présenté comme étranger
 FRANCE = r"\bfran[çc]ais|\bfrance\b|hexagon"
 ETRANGER = r"\bsuisses?\b|lausanne|gen[èe]ve|zurich|n[ée]erland|pays-bas|allemand|allemagne|espagn|\bitalien|\bitalie\b|luxembourg|am[ée]ricain|[ée]tats-unis|britanni|royaume-uni|canad|qu[ée]bec|portug|polon|autrich|su[ée]d|danois|norv[ée]g|irland|isra[ée]l|japon|chinois|\bchine\b|cor[ée]en|indien|br[ée]sil|austral|maroc|tunisi|alg[ée]ri|russe|turc|turquie"
+# Organisations étrangères que le texte ne signale pas assez clairement
+HORS_FRANCE = r"^(?:goudwisselkantoor|magic-pass|le-temps)-"
+# Une liste sans aucun de ces mots n'énumère pas des données (filiales, sites touchés…)
+DONNEES = r"\bnoms?\b|pr[ée]nom|adresse|mail|t[ée]l[ée]phone|num[ée]ro|naissance|iban|bancaire|donn[ée]es|identit|identifiant|mots? de passe|carte|commande|contrat|m[ée]dical|sant[ée]|compte|coordonn|document|photo|facture|postal"
 CONTENU = "{http://purl.org/rss/1.0/modules/content/}encoded"
 
 SECTEURS = [
@@ -101,7 +105,7 @@ def types(a):
             continue
         vus = []
         for li in re.findall(r"<li[^>]*>(.*?)</li>", m[1], re.S):
-            t = re.sub(r"^(?:les?|la|des|du|de|l'|d'|leurs?|certain(?:e?s)?)\s*", "", texte(li).rstrip(" .;,"), flags=re.I)
+            t = re.sub(r"^(?:(?:les?|la|des|du|de|leurs?|certain(?:e?s)?)\s+|[ld]')", "", texte(li).rstrip(" .;,"), flags=re.I)
             t = re.sub(r"\s*\([^)]*\)", "", t).replace(",", " et")
             t = re.sub(r"\s+(?:dans certains cas|pour certains?.*|le cas échéant)$", "", t, flags=re.I)
             t = t[:1].upper() + t[1:]
@@ -110,7 +114,7 @@ def types(a):
             t = next((v for r, v in TYPES if re.search(r, t, re.I)), t)
             if t not in vus:
                 vus.append(t)
-        if vus:
+        if any(re.search(DONNEES, v, re.I) for v in vus):
             return ", ".join(vus[:12])
     return ""
 
@@ -165,7 +169,7 @@ def fusionner(actuel, articles):
 
 
 def francais(a):
-    if belge(a) == "o":
+    if belge(a) == "o" or re.search(HORS_FRANCE, a["s"]):
         return False
     return bool(re.search(FRANCE, a["tete"], re.I)) or not re.search(ETRANGER, a["tete"], re.I)
 
@@ -178,9 +182,11 @@ def actualiser_france(articles):
     par_lien = {l.split("|")[2]: l for l in anciennes}
     for a in articles:
         if francais(a):
-            par_lien[a["s"]] = ligne(a, "o")
+            c = ligne(a, "o").split("|")
+            c[3] = ""  # secteur deviné trop souvent faux pour la France : non repris
+            par_lien[a["s"]] = "|".join(c)
     debut = (datetime.now(ICI) - timedelta(days=GARDE)).strftime("%Y-%m-%d")
-    lignes = sorted((l for l in par_lien.values() if l.split("|")[1] >= debut), key=lambda l: l.split("|")[1], reverse=True)[:MAX_FR]
+    lignes = sorted((l for l in par_lien.values() if l.split("|")[1] >= debut and not re.search(HORS_FRANCE, l.split("|")[2])), key=lambda l: l.split("|")[1], reverse=True)[:MAX_FR]
     with open(FICHIER_FR, "w", encoding="utf-8") as f:
         f.write("#maj " + datetime.now(ICI).strftime("%d/%m/%Y à %H:%M") + "\n" + "\n".join(lignes) + "\n")
     print(f"France : {len(lignes)} incidents sur {GARDE} jours")
