@@ -1,24 +1,19 @@
 CyberAlert.be - Sources et flux par catégorie
 Dépôt : https://github.com/radochri/cyberalert
-Mis à jour le 30/12/2026
+Mis à jour le 01/01/2027
 
 Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vérifié le » de chaque page fait foi.
 
 
-=== FUITES (toutes les heures) ===
+=== INCIDENTS (toutes les heures) ===
 
 [Flux RSS]
 - FrenchBreaches     https://frenchbreaches.com/feed.xml
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
 
-[Bandeau « Services perturbés en Belgique »]
+[Données JSON, reprise admise avec un lien vers la page]
 - Belgium Breach Tracker (Jasper Bernaers)  https://jasperbernaers.com/belgium-breach-tracker/incidents.json
-  Filtre : pannes et rançongiciels encore ouverts, 30 jours. Page à citer : https://jasperbernaers.com/belgium-breach-tracker/
-- ITdaily FR, NL, EN  https://itdaily.fr/feed/  https://itdaily.be/feed/  https://itdaily.com/feed/
-- RTBF Info           https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml?source=internal
-- RTBF Belgique       https://rss.rtbf.be/article/rss/highlight_rtbf_info-belgique.xml?source=internal
-- RTBF Économie       https://rss.rtbf.be/article/rss/highlight_rtbf_info-economie.xml?source=internal
-  Filtre ITdaily et RTBF : mots clés, 5 jours.
+  Tous les incidents depuis 2025, doublons avec FrenchBreaches fusionnés. Page à citer : https://jasperbernaers.com/belgium-breach-tracker/
 
 [Lien simple, aucune donnée reprise]
 - Ransomware.live    https://www.ransomware.live/map/BE  (revendications non vérifiées)

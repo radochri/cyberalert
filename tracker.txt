@@ -1,0 +1,136 @@
+#maj 01/01/2027 à 10:10
+2026-argen-co|2026-12-31|Argen-Co|Argen-Co|Finance|o|||Noms, Adresses, Dates de naissance, Numéros de comptes bancaires, Carte d'identité, Numéros de registre national, Documents|argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o
+2026-connections-wetu|2026-12-30|Connections|Connections|Tourisme et loisirs|o|||Noms, Adresses e-mail, Réservations|
+2026-tui-fly|2026-12-30|TUI fly|TUI fly|Tourisme et loisirs|c|||Noms, Adresses, Adresses e-mail, Réservations, Numéros de comptes bancaires|
+2026-foodmaker|2026-12-30|Foodmaker|Foodmaker|Commerce|c|||Noms, Adresses e-mail, Références de commandes|
+2026-voc-malderen|2026-12-29|VOC Malderen|VOC Malderen|Associations|s||||
+2026-proxy-delhaize-betekom|2026-12-29|Proxy Delhaize Betekom|Proxy Delhaize Betekom|Commerce|o|||Noms, Numéros de téléphone, Adresses e-mail|
+2026-ugent-serrala|2026-12-28|UGent|UGent|Education|o|||Adresses e-mail|
+2026-nagelmackers|2026-12-28|Nagelmackers|Nagelmackers|Finance|n||||
+2026-inagro|2026-12-28|Inagro|Inagro|Associations|o|||Adresses e-mail|
+2026-federation-wallonie-bruxelles|2026-12-27|Fédération Wallonie-Bruxelles|Fédération Wallonie-Bruxelles|Secteur public|s||||federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g
+2026-ku-leuven-blackboard|2026-12-26|KU Leuven, UAntwerpen, ULiège et UHasselt (Blackboard)|KU Leuven, UAntwerpen, ULiège and UHasselt (Blackboard)|Education|o||||
+2026-goudwisselkantoor|2026-12-26|Goudwisselkantoor / Comptoir de l'Or|Goudwisselkantoor / Comptoir de l'Or|Commerce|c|||Noms, Adresses, Références de commandes|goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl
+2026-mr|2026-12-25|MR (Mouvement Réformateur)|MR (Mouvement Réformateur)|Associations|c|100000||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Numéros de comptes bancaires, Documents, Dates de naissance|mouvement-reformateur-mr-piratage-fuite-donnees-belgique-my4b6wncw6rdcx4i5a
+2026-europabank|2026-12-24|Europabank|Europabank|Finance|o|20000|||
+2026-proximus|2026-12-24|Proximus|Proximus|Technologie|o|||Noms, Adresses e-mail, Numéros de téléphone|
+2026-totalenergies-belgium|2026-12-24|TotalEnergies Belgique|TotalEnergies Belgium|Industrie|o|||Noms, Adresses e-mail|totalenergies-belgique-cyberattaque-fuite-donnees-clients-my20iavgshy0f8u2
+2026-equans-belux|2026-12-24|Equans Belux|Equans Belux|Services|o|||Noms, Adresses, Adresses e-mail, Numéros de comptes bancaires|equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce
+2026-argentor|2026-12-23|Argentor|Argentor|Commerce|c|||Adresses, Références de commandes|
+2026-the-house|2026-12-23|The House|The House|Commerce|o|||Numéros de registre national, Références de commandes|
+2026-atelier-rebul|2026-12-22|Atelier Rebul Benelux|Atelier Rebul Benelux|Commerce|c|||Noms, Adresses e-mail, Numéros de téléphone, Références de commandes|
+2026-tadaam|2026-12-22|TADAAM (Telenet)|TADAAM (Telenet)|Technologie|c|||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Références de commandes|tadaam-cyberattaque-fuite-donnees-clients-shopwedo-qls-belgique-mxxrqynxfrudvg0dr9f
+2026-zenfactuur-cashaca|2026-12-22|ZenFacture et Cashaca|ZenFactuur and Cashaca|Technologie|o|||Numéros de comptes bancaires, Adresses e-mail|zenfacture-cyberattaque-fuite-donnees-bancaires-entreprises-belgique-my1vv09g0whpjzup
+2026-engie-belgium|2026-12-22|ENGIE Belgique|ENGIE Belgium|Industrie|o||||
+2026-mozzeno|2026-12-22|Mozzeno|Mozzeno|Finance|c|||Noms, Adresses e-mail|
+2026-large-emp|2026-12-22|Large (EMP)|Large (EMP)|Commerce|o|||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Références de commandes|
+2026-signpost|2026-12-21|Signpost|Signpost|Technologie|o|||Noms, Adresses e-mail, Numéros de comptes bancaires|signpost-cyberattaque-piratage-fuite-donnees-ecoles-europe-mxyzm90y8o9ave4bscr
+2026-awbb|2026-12-21|AWBB, basket francophone|AWBB, French-speaking basketball|Associations|c|||Noms, Adresses, Numéros de téléphone, Adresses e-mail|
+2026-securex|2026-12-21|Securex|Securex|Services|o|||Noms|securex-cyberattaque-fuite-donnees-clients-belgique-mxxoq90tff7xvaqeg97
+2026-carrefour-belgium|2026-12-20|Carrefour Belgique|Carrefour Belgium|Commerce|o|||Noms, Adresses, Dates de naissance, Numéros de téléphone, Adresses e-mail|carrefour-belgique-cyberattaque-fuite-donnees-carte-fidelite-mxx712i0e2rha76u9u
+2026-eurostar|2026-12-20|Eurostar|Eurostar|Tourisme et loisirs|o|||Noms, Adresses e-mail, Numéros de téléphone, Dates de naissance, Réservations|eurostar-cyberattaque-fuite-donnees-voyageurs-mxvu0jwi0nmwai30
+2026-argenta|2026-12-20|Argenta|Argenta|Finance|c||3 000 formulaires|Formulaires de contact|argenta-cyberattaque-piratage-fuite-donnees-banque-belgique-mxxcv7nyp9opd3x0wu
+2026-bpost|2026-12-19|bpost|bpost|Transport|c|292000||Carte d'identité, Noms, Adresses e-mail, Adresses|bpost-cyberattaque-poste-belge-services-perturbes-mxusjj5x3t2ohv4dnme
+2026-unigift|2026-12-19|Unigift|Unigift|Commerce|o|||Noms, Adresses e-mail, Adresses, Numéros de téléphone, Références de commandes|unigift-cyberattaque-fuite-donnees-clients-cartes-cadeaux-mxv0zft4hkdr508h4kc
+2026-exalate|2026-12-19|Exalate|Exalate|Technologie|o||||
+2026-fod-financien|2026-12-18|SPF Finances|FOD Financiën|Secteur public|c|600000||Noms, Codes postaux, Adresses, Numéros de comptes bancaires|belgique-spf-finances-cyberattaque-fuite-donnees-600000-personnes-mxtc8fk7j2wpx9dy
+2026-plopsaland-resort|2026-12-18|Plopsaland Resort|Plopsaland Resort|Tourisme et loisirs|c|||Noms, Réservations|
+2026-ikea-belgium|2026-12-17|IKEA Belgique|IKEA Belgium|Commerce|c|935000||Noms, Adresses e-mail|ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x
+2026-solidaris-brabant|2026-12-17|Solidaris Brabant|Solidaris Brabant|Sante|c|||Noms, Numéros de registre national, Numéros de téléphone, Numéros de comptes bancaires|solidaris-brabant-cyberattaque-fuite-donnees-bancaires-mxuffqouxgyjsb2unm
+2026-loop-earplugs|2026-12-17|Loop Earplugs|Loop Earplugs|Commerce|c|||Noms, Adresses e-mail, Numéros de téléphone, Références de commandes|loop-earplugs-cyberattaque-yotpo-fuite-donnees-clients-mxwar8rsubjy9n4da1
+2026-c-and-a-belgium|2026-12-17|C&A Belgique|C&A Belgium|Commerce|c|||Noms, Adresses e-mail, Références de commandes|
+2026-helan|2026-12-16|Helan|Helan|Sante|c|1276|||
+2026-issep|2026-12-15|ISSeP|ISSeP|Secteur public|s||||issep-cyberattaque-fuite-donnees-wallonie-belgique-mxuiedhyc01jzgoka4q
+2026-adecco-belgium|2026-12-15|Adecco Belgique|Adecco Belgium|Services|c|60000||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Dates de naissance, Numéros de registre national, Numéros de comptes bancaires|adecco-belgique-cyberattaque-fuite-donnees-60000-personnes-mxqljh9wy4lifpkw6l
+2026-parliament-of-wallonia|2026-12-14|Parlement de Wallonie|Parliament of Wallonia|Secteur public|s||||
+2026-lffs|2026-12-11|LFFS, futsal francophone|LFFS, French-speaking futsal|Associations|c|||Noms, Dates de naissance|lffs-football-en-salle-belgique-fuite-donnees-bigleagues-mxm69v3j8auqsjidqds
+2026-hey|2026-12-10|hey! (Orange Belgique)|hey! (Orange Belgium)|Technologie|c|29946||Noms, Dates de naissance, Numéros de registre national, Numéros de carte d'identité, Numéros de comptes bancaires|hey-orange-belgique-cyberattaque-fuite-donnees-abonnes-mxic8n7876qstf8lhw5
+2026-lighthouse|2026-12-10|Lighthouse|Lighthouse|Technologie|c||1 200 hôtels|Noms, Numéros de téléphone, Adresses e-mail, Réservations|lighthouse-stardekk-cyberattaque-fuite-donnees-hotels-mxitsmn541rb1tuj71l
+2026-de-lilse-bergen|2026-12-09|De Lilse Bergen|De Lilse Bergen|Tourisme et loisirs|c|||Noms, Adresses e-mail, Numéros de téléphone, Réservations|
+2026-tommy-booking-support|2026-12-09|Tommy Booking Support|Tommy Booking Support|Tourisme et loisirs|c|81000||Noms, Adresses e-mail, Numéros de téléphone, Réservations|
+2026-ag-insurance|2026-12-08|AG Insurance|AG Insurance|Finance|o|||Noms, Adresses, Adresses e-mail, Numéros de comptes bancaires, Numéros de registre national|ag-insurance-cyberattaque-fuite-donnees-clients-belgique-mxgfxc72tc2xes2xbf
+2026-intersolve|2026-12-08|Cartes-cadeaux Intersolve|Intersolve gift cards|Finance|c||||
+2026-ulb|2026-12-07|ULB|ULB|Education|s||||
+2026-jbc|2026-12-03|JBC|JBC|Commerce|c|26000||Adresses e-mail, Références de commandes|
+2026-formitable|2026-12-02|Formitable (Zenchef)|Formitable (Zenchef)|Technologie|c|||Noms, Réservations|
+2026-inovim|2026-12-01|Inovim, collecte de déchets pour IMOG|Inovim, waste collection for IMOG|Technologie|o|||Noms, Adresses, Numéros de registre national|
+2026-thomas-more|2026-11-27|Thomas More|Thomas More|Education|c||||
+2026-eneco-belgium|2026-11-26|Eneco Belgique|Eneco Belgium|Industrie|c|||Adresses, Numéros de comptes bancaires|fuite-donnees-eneco-belgique-iban-clients-mww3l5sd1gjun7n5fs7
+2026-energie-be|2026-11-26|Energie.be|Energie.be|Industrie|c|||Noms, Adresses, Numéros de comptes bancaires|
+2026-shopwedo|2026-11-26|ShopWeDo|ShopWeDo|Transport|c|||Noms, Adresses, Adresses e-mail|
+2026-tws-software-for-recycling-centres|2026-11-25|TWS, logiciel de recyparcs|TWS, software for recycling centres|Technologie|c|||Noms, Adresses, Numéros de registre national|total-waste-solutions-cyberattaque-fuite-donnees-communes-belgique-my040ghiev2tuztkkk7
+2026-constructiv|2026-11-25|Constructiv|Constructiv|Services|s||||
+2026-neckermann-belgium|2026-11-16|Neckermann Belgique|Neckermann Belgium|Tourisme et loisirs|c|||Adresses e-mail|
+2026-bongo|2026-11-09|Bongo (Smartbox)|Bongo (Smartbox)|Commerce|o|||Noms, Adresses e-mail|
+2026-city-of-saint-hubert|2026-11-08|Ville de Saint-Hubert|City of Saint-Hubert|Secteur public|o|||Noms d'utilisateur|
+2026-labo-maenhout|2026-11-05|Labo Maenhout|Labo Maenhout|Sante|o|||Données médicales et de santé|
+2026-pluxee-belgium|2026-11-04|Pluxee Belgique|Pluxee Belgium|Finance|o|||Noms, Adresses e-mail, Numéros de téléphone|
+2026-fridges-of-delhaize-carrefour-and-spar|2026-11-02|Frigos de Delhaize, Carrefour et Spar|Fridges of Delhaize, Carrefour and Spar|Commerce|s||76 magasins||
+2026-avocats-be|2026-10-29|AVOCATS.BE|AVOCATS.BE|Services|c||27 500 contacts|Noms, Adresses e-mail, Numéros de téléphone, Adresses|cyberattaque-avocats-be-fuite-donnees-122000-avocats-contacts-mvtdqn0in7s29avy7cj
+2026-institute-of-tropical-medicine|2026-10-29|Institut de Médecine Tropicale|Institute of Tropical Medicine|Sante|c|2300||Données médicales et de santé|belgique-institut-medecine-tropicale-anvers-cyberattaque-2300-personnes-mvxl597yo144e46lfj
+2026-fod-financien-10|2026-10-28|SPF Finances|FOD Financiën|Secteur public|s||||belgique-cyberattaque-ministere-finances-myminfin-fuite-donnees-mvsmhff1or8rv1qbcab
+2026-hub-brussels-university-hospital|2026-10-28|HUB, Hôpital universitaire de Bruxelles|HUB, Brussels University Hospital|Sante|c|||Données professionnelles|
+2026-gob-brussels|2026-10-28|Service public régional de Bruxelles|Brussels Regional Public Service|Secteur public|c|||Noms, Adresses e-mail|
+2026-vanden-broele|2026-10-26|Vanden Broele (eSignFlow)|Vanden Broele (eSignFlow)|Technologie|c|||Documents|
+2026-taekwondo-vlaanderen|2026-10-22|Taekwondo Vlaanderen|Taekwondo Vlaanderen|Associations|c|||Noms, Adresses, Dates de naissance, Adresses e-mail, Numéros de téléphone, Noms d'utilisateur, Mots de passe|
+2026-afpadel|2026-10-21|AFPadel, padel francophone|AFPadel, French-speaking padel|Associations|c|||Noms, Adresses e-mail|afpadel-fuite-de-donnees-10226-joueurs-padel-belgique-mvgxh2pryxyvw87o0t
+2026-kbdb|2026-10-14|RFCB, colombophilie|KBDB, pigeon racing federation|Associations|o|||Noms, Adresses, Dates de naissance, Numéros de téléphone, Adresses e-mail|
+2026-albert-heijn-and-delhaize|2026-10-12|Albert Heijn et Delhaize|Albert Heijn and Delhaize|Commerce|s||||
+2026-tui-belgium|2026-10-10|TUI Belgique|TUI Belgium|Tourisme et loisirs|c|||Noms, Réservations|
+2026-judo-vlaanderen|2026-10-06|Judo Vlaanderen|Judo Vlaanderen|Associations|c|||Noms, Adresses e-mail, Numéros de téléphone, Adresses, Dates de naissance, Numéros de comptes bancaires, Mots de passe|f-d-ration-flamande-de-judo-mulg7iicslkivaezmf9
+2026-ead-online|2026-10-05|EAD-online|EAD-online|Education|c|||Noms, Adresses e-mail|
+2026-bernardusscholen-oudenaarde|2026-10-02|Bernardusscholen Oudenaarde|Bernardusscholen Oudenaarde|Education|c|4200||Noms, Adresses e-mail, Adresses|
+2026-royal-belgian-chess-federation|2026-10-02|Fédération royale belge des échecs|Royal Belgian Chess Federation|Associations|c||||
+2026-belnet|2026-10-01|Belnet|Belnet|Technologie|c|||Contenu d'e-mails, Fichiers partagés|belnet-munsqkj0sc95q8fxu2r
+2026-jims|2026-09-28|Jims|Jims|Tourisme et loisirs|c|150000||Noms, Adresses e-mail, Dates de naissance, Numéros de comptes bancaires|jims-mucy4j69k4im0qnlul
+2026-twizzit|2026-09-26|Twizzit|Twizzit|Associations|c|||Noms, Adresses e-mail, Photos|twizzit-mud9l0fmn55odchtxul
+2026-international-meteor-organization|2026-09-23|International Meteor Organization|International Meteor Organization|Associations|s||||
+2026-royal-belgian-table-tennis-federation|2026-09-19|Fédération royale belge de tennis de table|Royal Belgian Table Tennis Federation|Associations|o||||
+2026-french-speaking-gymnastics-federation|2026-09-17|Fédération francophone de gymnastique|French-speaking Gymnastics Federation|Associations|o||||f-d-ration-francophone-de-gymnastique-mu038ez5nh94acseflc
+2026-flemish-department-of-mobility|2026-09-16|Département flamand de la Mobilité (MOW)|Flemish Department of Mobility (MOW)|Secteur public|n||||
+2026-municipality-of-machelen|2026-09-14|Commune de Machelen|Municipality of Machelen|Secteur public|c||||
+2026-revolut|2026-09-13|Revolut|Revolut|Finance|c|10|||
+2026-studio-s|2026-09-09|Studio S|Studio S|Telecom / Media|c||||
+2026-christeyns|2026-08-28|Christeyns|Christeyns|Industrie|n||||
+2026-weba|2026-08-19|WEBA|WEBA|Commerce|o|||Noms, Adresses, Adresses e-mail, Numéros de téléphone|
+2026-fire-service-vlaams-brabant-west|2026-08-19|Pompiers du Brabant flamand Ouest|Fire service Vlaams-Brabant West|Secteur public|n||||
+2026-lidl-belgium|2026-07-10|Lidl Belgique|Lidl Belgium|Commerce|c|||Noms, Numéros de téléphone, Adresses e-mail, Dates de naissance|lidl-belgique-mrgbqgxr7sq3kig2v4r
+2026-iok-afvalbeheer|2026-05-19|IOK Afvalbeheer|IOK Afvalbeheer|Secteur public|o||||
+2026-vub-and-flemish-colleges|2026-05-06|VUB et hautes écoles flamandes (Canvas)|VUB and Flemish colleges (Canvas)|Education|c|||Noms, Adresses e-mail|
+2026-rituals|2026-04-22|Rituals|Rituals|Commerce|c|||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Dates de naissance|
+2026-athenee-royal-d-izel|2026-04-14|Athénée royal d'Izel|Athénée royal d'Izel|Education|s||||
+2026-basic-fit|2026-04-13|Basic-Fit|Basic-Fit|Tourisme et loisirs|c|200000||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Dates de naissance, Numéros de comptes bancaires|
+2026-municipality-of-anderlues|2026-04-10|Commune d'Anderlues|Municipality of Anderlues|Secteur public|c||||
+2026-zas-and-other-hospitals|2026-04-10|ZAS et autres hôpitaux (ChipSoft)|ZAS and other hospitals (ChipSoft)|Sante|n||||
+2026-ifapme|2026-04-09|IFAPME|IFAPME|Education|c||||
+2026-fountain|2026-04-03|Fountain|Fountain|Services|c||||
+2026-olv-pulhof-berchem|2026-01-30|OLV Pulhof, Berchem|OLV Pulhof, Berchem|Education|s||||
+2026-az-monica|2026-01-13|AZ Monica|AZ Monica|Sante|s||||
+2026-de-casino-sint-niklaas|2026-01-13|De Casino, Sint-Niklaas|De Casino, Sint-Niklaas|Tourisme et loisirs|o||||
+2025-proximus-worker|2025-12-23|Proximus, travailleur externe|Proximus, external worker|Technologie|o|||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Dates de naissance|
+2025-lokerse-feesten|2025-12-19|Lokerse Feesten|Lokerse Feesten|Tourisme et loisirs|c|||Noms, Adresses, Adresses e-mail, Références de commandes|
+2025-bpost|2025-12-02|bpost, plateforme d'échange|bpost, exchange platform|Transport|c|||Fichiers partagés|
+2025-agfa|2025-11-13|Agfa|Agfa|Industrie|c|||Documents|
+2025-adiv|2025-11-07|SGRS, renseignement militaire|ADIV, military intelligence|Secteur public|s||||
+2025-proximus-sites|2025-11-05|Proximus et Scarlet, sites web|Proximus and Scarlet, websites|Technologie|s||||
+2025-uz-gent|2025-11-05|UZ Gent|UZ Gent|Sante|s||||
+2025-avalon|2025-11-03|Avalon, maison de repos à Buggenhout|Avalon, care home in Buggenhout|Sante|c|||Documents|
+2025-brussels-airport|2025-09-20|Brussels Airport|Brussels Airport|Transport|o||||
+2025-belfius|2025-09-09|Belfius|Belfius|Finance|c|4000||Documents|
+2025-orange-belgium|2025-08-20|Orange Belgique|Orange Belgium|Technologie|c|850000||Noms, Numéros de téléphone|
+2025-fedasil|2025-08-16|Fedasil|Fedasil|Secteur public|c|250||Noms, Dates de naissance, Photos, Données médicales et de santé, Documents|
+2025-belnet|2025-07-18|Belnet|Belnet|Technologie|s||||
+2025-parking-brussels|2025-06-26|parking.brussels|parking.brussels|Secteur public|c|130000||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Numéros de registre national|
+2025-brussels-parliament|2025-06-12|Parlement bruxellois|Brussels Parliament|Secteur public|s||||
+2025-roularta|2025-06-10|Roularta Media Group|Roularta Media Group|Telecom / Media|s||||
+2025-kbc-securities|2025-05-22|KBC Securities Services|KBC Securities Services|Finance|c|5000||Documents|
+2025-maison-liegeoise|2025-05-21|La Maison Liégeoise|La Maison Liégeoise|Services|s||||
+2025-cpas-rebecq|2025-04-30|CPAS et maison de repos de Rebecq|CPAS and care home of Rebecq|Secteur public|s||||
+2025-carrefour-mobile|2025-04-24|Carrefour Mobile, Undo et Neibo|Carrefour Mobile, Undo and Neibo|Technologie|c|64000||Noms, Adresses, Adresses e-mail, Numéros de téléphone, Dates de naissance|
+2025-spw|2025-04-17|Service public de Wallonie (SPW)|Public Service of Wallonia (SPW)|Secteur public|n||||
+2025-jemeppe-sur-sambre|2025-04-15|Commune de Jemeppe-sur-Sambre|Municipality of Jemeppe-sur-Sambre|Secteur public|c||||
+2025-government-sites|2025-03-24|MyGov.be, SPF Économie et autres sites publics|MyGov.be, FPS Economy and other government sites|Secteur public|s||||
+2025-vsse|2025-02-26|Sûreté de l'État (VSSE)|State Security (VSSE)|Secteur public|o|||Carte d'identité, Contenu d'e-mails|
+2025-muntpunt|2025-02-20|Muntpunt, bibliothèque à Bruxelles|Muntpunt, library in Brussels|Education|s||||
+2025-port-ostend|2025-02-11|Port d'Ostende|Port of Ostend|Transport|s||||
+2025-heron|2025-01-29|Commune d'Héron|Municipality of Héron|Secteur public|c||||
