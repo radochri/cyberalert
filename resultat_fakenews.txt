@@ -1,104 +1,274 @@
-## 0 0 incident(s) ajouté(s), 0 confirmé(s), 100 articles lus
-France : 92 incidents sur 30 jours
- 
-EXCLUS
-   Argen-Co | o | Belgique : des copies de cartes d'identité, des IBAN et même des actes de décès potentiellement accessibles chez Argen-Co . Argen-
-   La ville de Lausanne | None | Suisse : la ville de Lausanne confirme son piratage après les menaces de cybercriminels . . Suisse : la ville de Lausanne confirme
-   LANDI | None | Cyberattaque chez LANDI : l'enseigne suisse de bricolage et de jardinage alerte ses clients . Une nouvelle enseigne de grande dist
-   Datasport | None | Cyberattaque dans le sport : les données de plus d'un million de sportifs dérobées, des IBAN concernés . Vous avez déjà participé 
-   Fédération Wallonie-Bruxelles | o | Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité . . Cyberattaque en Be
-   Equans Belux (via Basware) | o | Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware . Factures, coordonnées professionne
-#maj 01/01/2027 à 20:57
-Ministère de la Ville et du Logement (DGALN|2027-01-01|ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1|Secteur public|r|||Noms et prénoms, Dates de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Revenus et ressources, Composition des foyers, Informations relatives aux enfants et personnes à charge, Mandes de logement, Dossiers d'urbanisme, Informations relatives aux propriétaires et bailleurs, Numéros SIRET et SIREN
-Accor|2027-01-01|accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky|Commerce|c|||Noms et prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Références et identifiants de réservation, Identifiants client, Numéro de membre du programme de fidélité ALL, Statut de fidélité, Nom de l'hôtel, Dates de séjour, Type de chambre, Détails de la réservation
-VINCI Autoroutes (via Basware)|2027-01-01|vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao||c|||Noms et prénoms, Adresse e-mail professionnelle, Adresses postales, Fonction professionnelle, Identité et références des fournisseurs, IBAN, Code BIC, Nom de l'établissement bancaire, Références de commandes, Références des factures, Montants des factures, Échéances de paiement
-Michelin|2027-01-01|michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma|Industrie|c|||
-Up Kalidea (via Tick&Shop)|2027-01-01|up-kalidea-piratage-billetterie-cse-tickandshop-mybw48fwmam9kswey0l|Transport|c|||Noms, Adresses postales, Adresses e-mail, Numéros de téléphone, Informations relatives aux commandes, Informations relatives aux billets électroniques
-IMT Nord Europe|2027-01-01|imt-nord-europe-alumni-donnees-personnelles-prestataire-cnil-myd0x65w79793ol2tqd|Technologie|c|||Adresses e-mail, Dates de naissance, Adresses postales, Numéros de téléphone
-Atrium Gestion (via Neoteem)|2027-01-01|atrium-gestion-neoteem-lojii-vol-adresses-email-myd0w46z73uzr8rbarf||c|||Adresses e-mail associées aux comptes de l'extranet
-Skello|2027-01-01|skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h||c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Mots de passe hachés, Conversations avec l'Assistant Skello
-Eaux de l'Est (via Suez)|2027-01-01|societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu||c|||
-École de Navigation Française (ENF Paris)|2027-01-01|permis-bateau-enf-paris-naviforma-fuite-donnees-myd0bxvku9rq6eihmyh|Education|c|||Noms et prénoms, Adresses e-mail, Nom du bateau-école, Ancien code d'accès à la plateforme de révision, Date de naissance dans de nombreux cas
-Banque Populaire (via iPaidThat)|2027-01-01|banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m|Finance|p|||IBAN
-ShopWeDo|2027-01-01|shopwedo-fuite-3-millions-fiches-clients-france-mycx0d5wjpkm8mkwn9n|Transport|r|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Adresses de livraison et de facturation, Noms d'entreprises et numéros de TVA, Historique et statut des commandes, Articles achetés et quantités, Modes et dates de paiement, Transporteurs et références et liens de suivi des colis
-CEVA Logistics|2027-01-01|ceva-logistics-piratage-colis-prive-livraison-donnees-mycvgh4asnmf1io4s6b|Transport|r|||Adresses e-mail, Numéros de téléphone, Adresses postales, Identifiants de contacts, Informations relatives aux commandes, Informations de suivi des colis, Informations relatives aux retours de marchandises, Informations relatives aux comptes clients, Documents commerciaux et logistiques
-JCDecaux (via Basware)|2027-01-01|jcdecaux-cyberattaque-fuite-donnees-basware-mycvd89n0aoacojm3xx||c|||JCDecaux SE, JCDecaux France, Displayce, Cyclocity, Stratus
-Goudwisselkantoor|2027-01-01|goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl|Commerce|c|||Belgique, Pays-Bas, Allemagne
-Thrustmaster (Guillemot Corporation)|2026-12-31|thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a|Industrie|r|67462||Noms et prénoms de collaborateurs, Adresse e-mail professionnelle, Numéros de téléphone, Fonctions professionnelles, Identifiants de comptes clients, Identifiants internes, Informations de contact, Identifiants de notifications mobiles, Jetons d'authentification, Documents internes, Informations techniques confidentielles, Clés de sécurité informatiques
-Ville de Bourges|2026-12-31|bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch|Secteur public|r|||
-Parcoursup|2026-12-31|parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q|Secteur public|c|||
-Jeunes sapeurs-pompiers de Suippes|2026-12-31|jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav||r|||Noms et prénoms, Date et lieu de naissance, Sexe, Adresses postales, Adresses e-mail, Numéros de téléphone, Section de rattachement et statut de formation, Informations relatives à la scolarité, Identité et coordonnées de proches ou représentants légaux
-Fitness Park (via Resamania)|2026-12-31|fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9|Commerce|c|||Noms et prénoms, Dates de naissance, Adresses e-mail, Numéros de téléphone, Adresses postales, Informations relatives à l'inscription, Informations relatives à l'abonnement Fitness Park, Identifiants d'accès aux clubs, Informations relatives à la fréquentation des salles
-France Titres (ANTS)|2026-12-31|france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he|Sante|r|||Avis médical, Handicap, Correction de la vision, Pension d'invalidité, Véhicule aménagé
-Alptis Assurances|2026-12-31|alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l|Finance|c|||Noms et prénoms, Sexe, Dates de naissance, Adresse postale et adresse électronique, Numéros de téléphone fixe et portable, Numéro de Sécurité sociale, Données médicales et de santé, Numéro client
-Properstar|2026-12-31|properstar-cyberattaque-donnees-immobilieres-mybnewa9fpvv90jx||c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Mandes concernant des biens immobiliers
-Ixina|2026-12-31|ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26|Commerce|c|||Civilité, Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Numéro de commande, Montant de la commande, Moyen de paiement utilisé, Dates des paiements
-L'École nationale de l'aviation civile (ENAC)|2026-12-31|enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2|Education|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Liens vers les profils en ligne, Offres d'emploi visées, Étapes du processus de candidature
-Galeries Lafayette|2026-12-31|galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Adresse de livraison, Adresse de facturation, Numéro de carte de fidélité, Liste des achats effectués
-Régie Janin (via Neoteem)|2026-12-31|regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj||c|||
-Magic Pass|2026-12-31|magic-pass-cyberattaque-fuite-donnees-ski-mybd65jg31lxu0e6xbo||c|||Noms et prénoms, Civilité, Adresses e-mail, Numéros de téléphone, Adresse de livraison, Adresse de facturation
-La Ville de Rochefort|2026-12-31|rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7|Secteur public|c|||Noms et prénoms, Adresses postales, Plaques d'immatriculation des véhicules, Avis de paiement, Forfaits de post-stationnement et leurs montants
-Ville de Paris (Decider Paris)|2026-12-30|ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt|Secteur public|c|6400||Noms et prénoms, Adresses e-mail, Identifiants techniques
-Assemblée Nationale|2026-12-30|assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v||c|58594||Noms et prénoms d'élus et d'utilisateurs et de visiteurs, Dates et lieux de naissance, Adresses e-mail, Numéros de téléphone et coordonnées de réservation, Identifiants de connexion, Mots de passe hachés
-Ekobutiks|2026-12-30|ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l|Commerce|c|||Noms et prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Historiques d'achats de jouets, Éventuels échanges avec le service client, Mots de passe
-Interflora|2026-12-30|interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme|Commerce|r|||Noms et prénoms, Civilités, Noms d'entreprises, Adresses e-mail, Numéros de téléphone, Adresses postales, Compléments d'adresse, Codes postaux, Villes, Pays, Numéros de commande, Dates de commande
-Ultra Premium Direct|2026-12-30|ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua||c|||Noms et prénoms, Genre et dates de naissance, Adresses électroniques et numéros de téléphone, Adresses postales, Informations liées aux comptes et aux abonnements, Commentaires laissés par le service client, Dates et montants et références des paiements, Premiers et derniers chiffres du numéro de carte bancaire, Dates d'expiration des cartes bancaires
-Caisse d'Épargne (via iPaidThat)|2026-12-30|caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m|Finance|c|||Raison sociale, IBAN
-Pixmania|2026-12-30|pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt|Commerce|c|||
-B2C Immobilier|2026-12-30|b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo|Technologie|c|||Mots de passe
-Thierry Immobilier (via Neoteem)|2026-12-30|thierry-immobilier-cyberattaque-neoteem-fuite-donnees-mya9e1i95ma9gip9bs|Technologie|c|||
-Timhotel Le Louvre|2026-12-30|timhotel-le-louvre-paris-cyberattaque-fuite-donnees-mya9co59bqni4ragplk|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours dans l'établissement
-BRAS Immobilier|2026-12-30|bras-immobilier-cyberattaque-fuite-donnees-clients-mya9b8zh6g7i837eljh|Technologie|c|||
-Bert Enchères|2026-12-30|bert-encheres-piratage-vol-donnees-faux-mails-amazon-mya5sbvdb4wmpjddc0i||c|||Noms et prénoms, Dates de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Mots de passe, Adresses IP et données de connexion, Raisons sociales et numéros SIRET et de TVA, Profils vendeurs, Abonnements aux listes de diffusion
-Libertic|2026-12-30|libertic-piratage-fuite-donnees-intimes-messages-prives-mya5cbviuv3onqvive9||c|||Adresses e-mail, Pseudonymes, Codes postaux, Années de naissance, Orientations sexuelles, Couleur des yeux, Couleur des cheveux, Informations descriptives des profils, Mots de passe hachés, Une partie limitée des messages privés du chat
-Fédération française de pétanque et de jeu provençal (FFPJP)|2026-12-30|federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h|Secteur public|c|||Noms et prénoms, Numéros de licence, Identifiants des QR codes des licences, Adresses e-mail de certains licenciés, Dates de naissance et dans de rares cas identifiés, Numéros de téléphone et potentiellement exposés
-Sanofi|2026-12-30|sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp|Sante|r|||
-Neoness|2026-12-30|neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp|Sante|c|||Nom et prénom et civilité, Dates de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Numéro de pièce d'identité, Coordonnées bancaires, Informations liées aux mandats de prélèvement, Numéro d'adhérent et club de rattachement, Informations d'abonnement et de facturation, Codes de parrainage, Préférences de communication
-Keepcool|2026-12-30|keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv|Sante|c|||Civilité et nom et prénom, Dates de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Numéro de pièce d'identité, Coordonnées bancaires, Informations relatives aux mandats de prélèvement, Numéro d'adhérent et club de rattachement, Statut de l'abonnement et fréquence de facturation, Codes de parrainage, Préférences de communication
-Gouvernement de la Nouvelle-Calédonie|2026-12-30|nouvelle-caledonie-gouvernement-cyberattaque-donnees-sante-my9z0fe5h1kzmglko7w|Sante|c|||Données personnelles, Données d'identité, Fichiers liés à la santé, Documents détenus par les services du gouvernement, Messages électroniques
-iAdvize|2026-12-30|iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo||c|||Noms des utilisateurs, Adresse e-mail professionnelle, Rôles et fonctions sur la plateforme, Sites Internet associés aux comptes, Clés de connexion SSO, Comptes désactivés et supprimés, Liste des entreprises clientes d'iAdvize
-SYNLAB France|2026-12-30|synlab-piratage-laboratoires-donnees-sante-securite-sociale-my9tcm322wqp2b0s47p|Sante|c|||Noms et prénoms, Adresses e-mail
-Polylang|2026-12-29|piratage-polylang-wordpress-cles-licence-donnees-clients-my9awraosxmtfopr0ul||c|||Noms et prénoms, Adresses e-mail, Informations de facturation, Adresse IP, Empreintes de mots de passe, Clés de licence, Noms de domaine sur lesquels les licences ont été activées
-Monoprix|2026-12-29|monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly|Commerce|c|||Noms et prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Dates de naissance, Informations relatives au compte de fidélité Monoprix
-Plombier.in|2026-12-29|plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj||r|||Plombier.in, Bordeaux-Plombier.com, PlombierToulouse.eu
-CROUS|2026-12-29|cyberattaque-crous-32000-etudiants-fuite-donnees-restauration-my8x5shor0g92yw86o|Education|c|32000||Noms, Prénoms, Adresses e-mail, Numéros d'identification nationale des étudiants
-Virtual Regatta|2026-12-29|virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct||c|820000||Adresses e-mail, Pseudonymes, Mots de passe hachés, Pays des joueurs, Historiques des achats
-Canal + (via Isoskèle)|2026-12-29|canal-plus-fuite-donnees-abonnes-isoskele-la-poste-my8v7xtqu06oalks||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone
-FIP Syndic|2026-12-29|fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz|Technologie|c|||
-Alumni INSA Lyon (Via Eudonet / NetAnswer)|2026-12-29|alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn|Education|c|||Noms, Prénoms, Adresses e-mail, Numéros de téléphone
-Hôtel 37 Lodge (Courbevoie, Paris La Défense)|2026-12-29|hotel-37-lodge-courbevoie-paris-fuite-donnees-reservations-my8rbhvjy0q42mn1z1q|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours dans l'établissement
-Contrôle technique CT34 (Autoplanning)|2026-12-29|autoplanning-piratage-controle-technique-plaques-immatriculation-my8ra688ltkzb1of4pp|Industrie|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Dates des rendez-vous, Heures des rendez-vous, Plaques d'immatriculation des véhicules
-Icade Promotion (Via Kaliti)|2026-12-29|icade-promotion-piratage-kaliti-fuite-donnees-immobilier-my8r8rswywkz1nmwya||c|||Adresses e-mail, Identifiants de connexion Kaliti, Mots de passe hachés, Potentiellement et des jetons de session
-KDDI France|2026-12-29|kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn||c|||Empreintes numériques des mots de passe, Secrets d'authentification associés aux comptes, Tickets d'assistance informatique, Messages échangés avec le support technique
-Hôtel LodgeIn (via Experience CRM)|2026-12-29|hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-Oney Trust|2026-12-29|oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr|Finance|c|||Identité et les coordonnées de consommateurs, Informations relatives à leurs commandes, Résultats des analyses antifraude
-Hôtel Diva Opéra (via Experience CRM)|2026-12-29|hotel-diva-opera-paris-fuite-donnees-experience-crm-my8pwhagw4x4y3ayf1s|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-Abo-Online|2026-12-29|abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl||c|||
-TAMA Hôtel (via Experience CRM)|2026-12-29|tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-Sodiparc (Citalis)|2026-12-29|sodiparc-citalis-cyberattaque-ransomware-reunion-my8jsapakvv0cqyfut|Transport|c|||
-Onefield|2026-12-29|onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r||r|||Noms et prénoms, Civilités, Adresses postales, Numéros de téléphone, Codes et références clients, Raisons sociales, Coordonnées professionnelles, Identités de responsables d'entreprises
-Hôtel Les Charmettes (via Experience CRM)|2026-12-29|les-charmettes-fuite-donnees-clients-experience-crm-reservations-my8h8h72iro1nwm77v9|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-Grande Loge De France (GLDF)|2026-12-29|grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc||c|||
-Simulassur (Groupe Magnolia)|2026-12-29|simulassur-cyberattaque-fuite-donnees-iban-pret-immobilier-my7w3eduvdu6mozyahj|Finance|c|||
-Cadastre (DGFiP)|2026-12-28|dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8|Secteur public|c|524902||Comptes utilisateurs de cadastre.gouv.fr, Informations relatives aux parcelles cadastrales, Informations relatives aux locaux
-Vision Intérim|2026-12-28|vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl|Sante|r|||Noms et prénoms, Numéros de sécurité sociale, Informations relatives aux salaires, Numéros de téléphone, Adresses e-mail, Adresses postales, Notes et commentaires internes, Relevés d'identité bancaire, Numéros de comptes bancaires, Cartes nationales d'identité, Justificatifs de domicile, Permis de conduire
-Magnolia|2026-12-28|magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme|Finance|c|||Noms et prénoms, Coordonnées personnelles et de contact, Montant des crédits immobiliers, Durée de remboursement des emprunts, Nom des établissements bancaires, Coordonnées bancaires, Questionnaires de souscription à l'assurance, Documents contractuels signés électroniquement
-Campus France|2026-12-28|campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79|Education|c|687000||Noms et prénoms, Noms de naissance, Dates et lieux de naissance, Adresses e-mail, Numéros de téléphone, Informations professionnelles, Statuts et commentaires de profils, Photographies, Identifiants de connexion, Mots de passe hachés
-Les Orres (via e-Liberty)|2026-12-28|les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Adresses postales, Références de commandes
-XEFI Grand Lyon|2026-12-28|xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5||r|||
-Lojii (Neoteem)|2026-12-28|lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq||c|||
-Alstom (via Basware)|2026-12-28|alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56|Transport|p|||Raisons sociales des fournisseurs, Identifiants fiscaux et professionnels, Adresses postales et électroniques, Coordonnées des interlocuteurs professionnels, Coordonnées bancaires, Numéros de factures et de commandes, Dates et montants des factures, Informations et conditions de paiement
-GEODIS - Groupe SNCF (via Basware)|2026-12-28|geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj|Transport|c|||Coordonnées des partenaires et sous-traitants, Données bancaires, Informations de facturation
-Le Temps|2026-12-28|le-temps-cyberattaque-fuite-donnees-abonnes-my7baq9can7bhthwrf|Telecom / Media|c|||Noms des utilisateurs, Adresses e-mail, Type d'abonnement souscrit et consulté par les pirates
-Hôtel Pashmina – Le Refuge (via Experience CRM)|2026-12-28|hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-Grand Hôtel Abbatiale Bénodet (via Experience CRM)|2026-12-28|grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations et aux séjours
-Hôtel Littéraire Gustave Flaubert (via Experience CRM)|2026-12-28|hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk|Commerce|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Informations relatives aux réservations, Informations relatives aux séjours
-La Déferlante (via OPPER)|2026-12-28|la-deferlante-cyberattaque-fuite-donnees-abonnes-my79vpxaonqrd7ur1i||c|||Noms, Adresses postales, Adresses e-mail, Numéros de téléphone, Informations relatives aux abonnements, Quatre derniers chiffres des cartes bancaires, Dates d'expiration des cartes bancaires
-L'Union Sportive de Sartrouville (via MonClub)|2026-12-28|union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6|Technologie|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Dates de naissance
-Ville de Yerres (Mairie)|2026-12-27|yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u|Secteur public|r|||Noms et prénoms, Dates et lieux de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Informations relatives aux enfants et aux parents, Établissements scolaires et classes, Informations relatives au handicap, Données d'aide sociale, IBAN, Plaques d'immatriculation, Rendez-vous administratifs
-Deboisec (via Arobases)|2026-12-27|deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m|Transport|c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Dates de naissance, Adresses postales et de livraison, Mots de passe hachés, Factures et montants des commandes, Informations de livraison et de suivi des colis, Correspondances électroniques commerciales
-Twimmo|2026-12-27|twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq||r|2500||Cartes nationales d'identité, Justificatifs de domicile, Documents relatifs aux bâtiments, Autres documents liés aux dossiers immobiliers
-SUEZ|2026-12-25|suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h|Secteur public|c|||Distribution d'eau potable, Collecte des eaux usées, Assainissement non collectif
-PSG|2026-12-21|psg-piratage-cyberattaque-fuite-donnees-supporters-billetterie-mxxdjapjoz8bosbs57||c|||Noms, Prénoms, Adresses e-mail, Genre, Dates de naissance, Numéros de téléphone, Adresses postales
-Mouvement Européen France|2026-12-21|mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p||c|||Nom du titulaire de la carte bancaire, Numéro de carte bancaire, Cryptogramme visuel, Date d'expiration de la carte bancaire
+clone 0 
+$ cd /tmp/blf; git log -1 --format='%ci %s'; ls -la; git ls-files | sed 's#/[^/]*$##' | sort | uniq -c | sort -rn | head -20; git ls-files | grep -v -i 'png\|svg\|jpg\|webp' | head -60 
+2027-01-01 20:23:48 +0100 My Little Box
+total 500
+drwxr-xr-x  7 runner runner   4096 Jan  1 20:07 .
+drwxrwxrwt 12 root   root     4096 Jan  1 20:07 ..
+-rw-r--r--  1 runner runner    676 Jan  1 20:07 .eleventy.js
+-rw-r--r--  1 runner runner    437 Jan  1 20:07 .eslintrc.js
+drwxr-xr-x  7 runner runner   4096 Jan  1 20:07 .git
+-rw-r--r--  1 runner runner     44 Jan  1 20:07 .gitignore
+-rw-r--r--  1 runner runner    719 Jan  1 20:07 .gitlab-ci.yml
+-rw-r--r--  1 runner runner    126 Jan  1 20:07 .prettierrc
+-rw-r--r--  1 runner runner    161 Jan  1 20:07 Dockerfile
+-rw-r--r--  1 runner runner   1068 Jan  1 20:07 LICENSE
+-rw-r--r--  1 runner runner   2787 Jan  1 20:07 README.md
+-rwxr-xr-x  1 runner runner   1499 Jan  1 20:07 announce.mjs
+-rwxr-xr-x  1 runner runner   1836 Jan  1 20:07 commit.mjs
+-rwxr-xr-x  1 runner runner    274 Jan  1 20:07 dev.sh
+drwxr-xr-x  2 runner runner   4096 Jan  1 20:07 docs
+drwxr-xr-x  2 runner runner  53248 Jan  1 20:07 leaks
+drwxr-xr-x  2 runner runner   4096 Jan  1 20:07 lib
+-rwxr-xr-x  1 runner runner    582 Jan  1 20:07 new.rb
+-rw-r--r--  1 runner runner 378681 Jan  1 20:07 package-lock.json
+-rw-r--r--  1 runner runner   1297 Jan  1 20:07 package.json
+drwxr-xr-x  8 runner runner   4096 Jan  1 20:07 src
+    934 leaks
+    815 src/img
+      5 src/fonts/roboto-slab-v34-latin
+      5 src/fonts/hind-vadodara-v13-latin
+      5 src/css
+      4 src/_data
+      4 src
+      4 docs
+      3 src/fonts/fa
+      2 lib
+      1 src/js
+      1 src/_includes
+      1 package.json
+      1 package-lock.json
+      1 new.rb
+      1 dev.sh
+      1 commit.mjs
+      1 announce.mjs
+      1 README.md
+      1 LICENSE
+.eleventy.js
+.eslintrc.js
+.gitignore
+.gitlab-ci.yml
+.prettierrc
+Dockerfile
+LICENSE
+README.md
+announce.mjs
+commit.mjs
+dev.sh
+leaks/20161001-dailymotion.yml
+leaks/20240206-almerys_viamedis.yml
+leaks/20240301-ldlc.yml
+leaks/20240308-france_travail.yml
+leaks/20240401-latex_bio.yml
+leaks/20240415-le_slip_francais.yml
+leaks/20240428-ticketmaster.yml
+leaks/20240907-boulanger.yml
+leaks/20240910-cultura.yml
+leaks/20240912-cybertek.yml
+leaks/20240913-assurance_retraite.yml
+leaks/20240918-red_by_sfr.yml
+leaks/20240930-meilleurtaux.yml
+leaks/20241024-ornikar.yml
+leaks/20241025-free.yml
+leaks/20241025-free_mobile.yml
+leaks/20241112-picard.yml
+leaks/20241113-molotov.yml
+leaks/20241114-huttopia.yml
+leaks/20241118-le_point.yml
+leaks/20241119-auchan.yml
+leaks/20241119-direct_assurance.yml
+leaks/20241119-mediboard.yml
+leaks/20241121-chambres_d_agriculture.yml
+leaks/20241122-companie_de_transport_strasbourgeoise.yml
+leaks/20241123-banque_de_france.yml
+leaks/20241124-sfr.yml
+leaks/20241126-jvs.yml
+leaks/20241127-ze_camping.yml
+leaks/20241202-norauto.yml
+leaks/20241203-guy_demarle.yml
+leaks/20241204-deloitte.yml
+leaks/20241210-ldlc.yml
+leaks/20241212-top_achat.yml
+leaks/20241220-electro_depot.yml
+leaks/20241220-go_sport.yml
+leaks/20241220-sport_2000.yml
+leaks/20241220-wakanim.yml
+leaks/20241225-cyberhaven.yml
+leaks/20241226-peugeot.yml
+leaks/20241227-arsoe.yml
+leaks/20241227-volkswagen.yml
+leaks/20241230-atos.yml
+leaks/20241231-cogitis.yml
+leaks/20250114-federation_francaise_de_force.yml
+leaks/20250114-federation_francaise_de_roller_skateboard.yml
+leaks/20250114-kiabi.yml
+leaks/20250120-federation_francaise_de_tir_a_l_arc.yml
+leaks/20250123-federation_francaise_de_la_montagne_et_de_l_escalade.yml
+
+$ cd /tmp/blf; cat README* | head -60; head -25 LICENSE* 
+# Bonjour la fuite
+
+Sources de [bonjourlafuite.eu.org](https://bonjourlafuite.eu.org).
+
+## Contribuer aux fuites
+
+Les contributions sont appréciées, via des MR ou en se manifestant sur le
+fédiverse. ☺️
+
+Les fuites se trouvent dans `leaks/*.yml`. Les pièces-jointes (eg.
+captures d'écran) sont dans le dossier `src/img/`.
+
+### Champs
+
+Les données à mettre sont relativement explicites :
+
+- `processor`: Responsable de traitement concerné
+- `subcontractor`: sous-traitant éventuel
+- `organization_type`: type d'organisation (pour la page stats)
+  - `private_company`
+  - `public_authority`
+  - `association`
+  - `federation`
+- `date` date de fuite ou de publication
+- `status`: `claimed` | `untrusted`, si absent interprété comme "confirmé".
+- `volume`: volume de données concernées
+- `sensitive`: si les données sont sensibles ou non au sens de l’article 9 du
+  RGPD
+- `data`: les données concernées
+- `links`: les liens vers les éléments de preuve liens distants ou locaux (ex.
+  `https://...` ou `img/...`)
+
+Le `status` est à choisir entre :
+
+- 🟢 confirmed : pour celles confirmées (par la presse, notification de données,
+  communiqué de presse…)
+- 🟠 claimed : pour une fuite seulement suspectée (publication sur BreachForum…)
+- 🔴 untrusted : pour celles seulement suspectées et où on aurait un doute sur
+  la véracité de la fuite
+
+Le 🔴 untrusted est à éviter autant que possible, si on a un doute mieux vaut ne
+pas déclarer de fuite du tout. Ce dernier est réservé à des cas « d’intérêt
+public » si la fuite s’avérait réelle à la fin (cas du Ministère de la Défense).
+
+### Tips
+
+**La fuite doit concerner un public français.** En général des organismes
+français ou fournissant un service en France. _Sinon on s'en sort plus…_
+
+**Les éventuelles images jointes doivent être anonymisées**, autant sur les
+données personnelles directement visibles que sur l’identité du pirate si ça
+vient d’une vente type BreachForum (pseudo, avatar, ID session, etc, pour leur
+éviter la pub gratos), ainsi que les liens de téléchargement.
+
+**Insérez la/les fuites dans l'ordre chronologique inverse** (la plus récente en
+haut).
+
+## Contribuer au code
+
+### Depuis un container
+MIT License
+
+Copyright (c) 2021 Molly White
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+$ cd /tmp/blf; for f in $(git ls-files | grep -i 'ya\?ml$\|json$' | grep -v ci | head -3); do echo "== $f"; wc -c $f; head -c 1800 $f; done 
+== leaks/20161001-dailymotion.yml
+276 leaks/20161001-dailymotion.yml
+---
+processor: Dailymotion
+organization_type: private_company
+date: 2016-10-01
+volume: 85 millions de personnes
+data:
+- nom d'utilisateur
+- adresse email
+- Hachage des mots de passe
+links:
+- text: Source
+  href: https://thehackernews.com/2016/12/dailymotion-video-hacked.html
+== leaks/20240206-almerys_viamedis.yml
+409 leaks/20240206-almerys_viamedis.yml
+---
+processor: Almerys, Viamedis
+organization_type: private_company
+date: 2024-02-06
+sensitive: true
+volume: 33 millions de personnes
+data:
+- nom, prénom
+- date de naissance
+- numéro de sécurité sociale
+- nom de l’assureur de santé
+- contrat souscrit
+links:
+- text: Source
+  href: https://www.cnil.fr/fr/violation-de-donnees-de-deux-operateurs-de-tiers-payant-la-cnil-ouvre-une-enquete-et-rappelle-aux
+== leaks/20240301-ldlc.yml
+473 leaks/20240301-ldlc.yml
+---
+processor: LDLC
+organization_type: private_company
+date: 2024-03-01
+volume: 1,5 millions de personnes
+data:
+- nom, prénom
+- adresse email
+- adresse postale
+- numéro de téléphone
+links:
+- text: Source
+  href: https://www.01net.com/actualites/les-donnees-de-15-million-de-clients-ldlc-ont-ete-piratees.html
+- text: Source
+  href: "/img/ldlc.png"
+- text: Communiqué de presse
+  href: https://www.groupe-ldlc.com/information-relative-a-un-incident-de-cybersecurite-2/
+
+$ curl -s -m 20 https://bonjourlafuite.eu.org/robots.txt | head -20; curl -sI -m 20 https://bonjourlafuite.eu.org/feed.xml | head -3; curl -s -m 30 https://bonjourlafuite.eu.org/ | grep -i 'rel=.\?alternate\|atom\|rss' | head 
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport">
+  <title>The page you're looking for could not be found (404)</title>
+  <style>
+    :root {
+      --background: white;
+      --border: #dcdcde;
+      --color: #3a383f;
+      --subtle: #626168;
+      --link: #0b5cad;
+
+      background-color: var(--background);
+      color: var(--color);
+    }
+
+    body {
+      text-align: center;
+HTTP/2 200 
+cache-control: max-age=600
+content-type: text/xml; charset=utf-8
+<link rel="alternate" type="application/rss+xml" title="" href="/feed.xml" />
+                <a href="https://x.com/seblatombe/status/2026048207516807666" target="_blank">Source</a>
+                <a href="https://x.com/seblatombe/status/2024834322692293114" target="_blank">Source</a>
+          data-title="URSSAF"
+              <a id="URSSAF-2026-01-19" href="#URSSAF-2026-01-19"><i class="fas fa-link"></i></a>🟢 URSSAF
+                <a href="https://www.20minutes.fr/faits_divers/4196942-20260119-urssaf-victime-acces-frauduleux-donnees-12-millions-salaries-potentiellement-concernes" target="_blank">Source</a>
+                <a href="https://xcancel.com/seblatombe/status/2003030362046304642/" target="_blank">Source</a>
+                <a href="https://www.urssaf.fr/accueil/actualites/pajemploi-vol-de-donnees.html" target="_blank">Source</a>
 
