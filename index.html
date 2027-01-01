@@ -60,7 +60,7 @@ button,select,input[type=search]{min-height:2rem;font-size:.85rem}
 .list{overflow:hidden;flex:1 1 0;min-height:0}
 li{grid-template-columns:4.4rem minmax(0,1.15fr) 8.4rem 6.2rem 8.2rem minmax(0,1fr);gap:.8rem;padding:0;height:2.15rem;align-items:center}
 li .n,li .t{grid-column:auto}li>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.inc .so a{color:var(--soft)}@media(min-width:1100px){.inc .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,1fr) 13.4rem}}
+.inc .so a{color:var(--soft)}@media(min-width:1100px){.inc .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,1fr) 13.4rem}}@media(min-width:1100px){#r-app .list li{grid-template-columns:4.8rem minmax(0,1.1fr) 6.5rem 6.6rem minmax(0,.9fr) 15.4rem}}@media(max-width:1099px){.inc .so{grid-column:1/-1}}
 li.head{display:grid;color:var(--soft);font-size:.85rem;border:0;height:1.6rem}
 li:nth-child(even):not(.head){background:var(--pan)}
 }
@@ -206,7 +206,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="r-app" class="app inc" hidden>
 <section id="r-dash" class="dash">
-<div><p data-t="r">Cyberattaques et fuites de données en France, 30 derniers jours. Source : <a href="https://frenchbreaches.com/" target="_blank" rel="noopener">FrenchBreaches</a>. Vérifié le <span id="r-maj">…</span>. Date en rouge : aujourd'hui. Prochaine mise à jour prévue vers <span data-n="r">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
+<div><p data-t="r">Cyberattaques et fuites de données en France, 12 derniers mois. Sources : <a href="https://frenchbreaches.com/" target="_blank" rel="noopener">FrenchBreaches</a> et <a href="https://bonjourlafuite.eu.org/" target="_blank" rel="noopener">Bonjour la fuite</a>. Vérifié le <span id="r-maj">…</span>. Date en rouge : aujourd'hui. Prochaine mise à jour prévue vers <span data-n="r">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="r-figs"></div>
 <div class="two"><div><h2>Par jour</h2><div id="r-months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="r-crits" style="--w:8.2rem"></div></div></div>
 <div><h2>Attaques passées par un prestataire</h2><div id="r-secs"></div></div>
@@ -217,6 +217,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 <div id="r-tools" class="tools" hidden><div class="g"><input type="search" id="r-q" placeholder="Rechercher" aria-label="Rechercher une organisation ou une donnée">
 <select id="r-sta" aria-label="Statut"><option value="">Tous les statuts</option><option value="c">Confirmée</option><option value="o">Possible</option><option value="r">Revendiquée</option></select>
 <select id="r-tri" aria-label="Tri"><option value="d">Plus récentes</option><option value="n">Plus de personnes</option><option value="a">Nom</option></select>
+<select id="r-srx" aria-label="Source"><option value="">Toutes les sources</option><option value="f">FrenchBreaches</option><option value="t">Bonjour la fuite</option></select>
 <label class="ck"><input type="checkbox" id="r-crit">Données critiques</label></div></div>
 <div class="rl"><p><b>Ransomwares en France</b> <span>Revendications de groupes criminels, non vérifiées.</span></p><a href="https://www.ransomware.live/map/FR" target="_blank" rel="noopener">Voir sur Ransomware.live</a></div>
 <div class="rl"><p><b>Autre site de suivi</b> <span>Attaques en France, pas toutes confirmées.</span></p><a href="https://www.cyberattaque.org/" target="_blank" rel="noopener">Voir sur Cyberattaque.org</a></div>
@@ -314,7 +315,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=36"></script>
+<script src="langues.js?v=37"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -356,13 +357,13 @@ const $=i=>document.getElementById(FR?'r-'+i:i),sel=i=>$(i)?$(i).value:'',esc=s=
 const nf=n=>n.toLocaleString(LOC),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const K=[['Banque',/iban|banca|num[eé]ros de comptes/i],[FR?'Sécurité sociale':'Registre national',/registre national|s[eé]curit[eé] sociale/i],["Carte d'identité",/carte d'identit/i],['Santé',/m[eé]dica/i],['Mots de passe',/mots? de passe/i]];
 const isC=t=>K.some(k=>k[1].test(t));
-const SEC={Sante:'Santé',Education:'Éducation','Telecom / Media':'Télécom / Médias'},ST={c:'Confirmée',o:'Possible',r:'Revendiquée',s:'Perturbé',n:'Sans fuite'},BT='https://jasperbernaers.com/belgium-breach-tracker/';
+const SEC={Sante:'Santé',Education:'Éducation','Telecom / Media':'Télécom / Médias'},ST={c:'Confirmée',o:'Possible',r:'Revendiquée',s:'Perturbé',n:'Sans fuite'},BT=FR?'https://bonjourlafuite.eu.org/':'https://jasperbernaers.com/belgium-breach-tracker/',LB=FR?'Bonjour la fuite':'Tracker BE',lb=x=>BT+'#'+esc(FR?encodeURIComponent(x.id):x.id);
 let D=[],B=[],SC=[];const parse=t=>t.map(l=>{const [t,d,s,sec,st,n,v,ty,be]=l.split('|'),m=ty==='M',types=m||!ty?[]:ty.split(', ');types.sort((a,b)=>isC(b)-isC(a));
  return{t,d,s,sec:SEC[sec]||sec||'Non précisé',st:st==='p'?'o':st,n:+n||0,v,types,be,m,crit:types.some(isC)}});
 /* Une ligne par incident : le Tracker complète FrenchBreaches ; en cas de doublon, son statut prime, car il exige une confirmation */
 const unir=(F,t)=>{const S=new Map(F.map(x=>[x.s,x])),L=t.trim().split('\n').filter(l=>l.split('|').length===10).map(l=>{const [id,d,fr,or,sec,st,n,v,ty,s]=l.split('|'),f=S.get(s),x=parse([[LANGUE==='en'?or:fr,d,s,sec,st,n,v,ty].join('|')])[0];x.id=id;
- if(f){S.delete(s);if(f.sec!=='Non précisé')x.sec=f.sec;x.n=x.n||f.n;x.v=x.v||f.v;if(f.types.length){x.types=f.types;x.crit=f.crit}}return x});return L.concat([...S.values()])};
-const fb=x=>'https://frenchbreaches.com/alertes/'+esc(x.s),url=x=>x.id?BT+'#'+esc(x.id):fb(x),src=x=>[x.s&&`<a href="${fb(x)}" target="_blank" rel="noopener">FrenchBreaches</a>`,x.id&&`<a href="${BT}#${esc(x.id)}" target="_blank" rel="noopener">Tracker BE</a>`].filter(Boolean).join(', ');
+ if(f){S.delete(s);if(FR){x.t=f.t;if(f.d<x.d)x.d=f.d;if(f.st==='c')x.st='c'}if(f.sec!=='Non précisé')x.sec=f.sec;x.n=x.n||f.n;x.v=x.v||f.v;if(f.types.length){x.types=f.types;x.crit=f.crit}}return x});return L.concat([...S.values()])};
+const fb=x=>'https://frenchbreaches.com/alertes/'+esc(x.s),url=x=>FR?x.s?fb(x):lb(x):x.id?lb(x):fb(x),src=x=>[x.s&&`<a href="${fb(x)}" target="_blank" rel="noopener">FrenchBreaches</a>`,x.id&&`<a href="${lb(x)}" target="_blank" rel="noopener">${LB}</a>`].filter(Boolean).join(', ');
 const age=x=>{const [y,m,d]=x.d.split('-'),n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(y,m-1,d))/864e5)};
 const bars=(id,L)=>{const mx=Math.max(1,...L.map(l=>l[1]));$(id).innerHTML=L.map(([a,n,h,u])=>`<div class="b${h?' r':''}">${u?`<a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>`:`<span>${esc(a)}</span>`}<div><i style="width:${n/mx*100}%"></i></div><b>${nf(n)}</b></div>`).join('')};
 const dash=()=>{
@@ -407,7 +408,7 @@ $('play').addEventListener('click',()=>{run=!run;at=Date.now();$('play').textCon
 $('flt').addEventListener('click',()=>{const h=$('tools').hidden=!$('tools').hidden;$('flt').setAttribute('aria-expanded',!h);draw()});
 $('full').addEventListener('click',()=>{const e=document.documentElement;try{const p=document.fullscreenElement?document.exitFullscreen():e.requestFullscreen();if(p)p.catch(()=>{$('full').textContent='Utilisez F11'})}catch(_){$('full').textContent='Utilisez F11'}});
 addEventListener('keydown',e=>{if(TV.view!==vue||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
-addEventListener('resize',()=>{if(TV.view===vue)draw()});const go0=()=>Promise.all(FR?[lire('fuites_fr.txt','text')]:[lire('fuites.txt','text'),lire('tracker.txt','text').catch(()=>'')]).then(([t,b])=>{apply(t,b);if(!TV.has(vue))TV.add(vue,()=>{dash();reset()});else if(TV.view===vue){dash();draw()}}).catch(()=>{if(!D.length)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
+addEventListener('resize',()=>{if(TV.view===vue)draw()});const go0=()=>Promise.all(FR?[lire('fuites_fr.txt','text'),lire('bonjour.txt','text').catch(()=>'')]:[lire('fuites.txt','text'),lire('tracker.txt','text').catch(()=>'')]).then(([t,b])=>{apply(t,b);if(!TV.has(vue))TV.add(vue,()=>{dash();reset()});else if(TV.view===vue){dash();draw()}}).catch(()=>{if(!D.length)$('count').textContent='Données illisibles. Nouvel essai dans 10 minutes.'});
 go0();setInterval(go0,6e5);
 setInterval(()=>{if(TV.view===vue&&run&&innerWidth>=1100&&Date.now()-at>=15000){dash();if(pg+1>=pages&&TV.end(vue))return;go(1)}},1000);
 if(document.fonts)document.fonts.ready.then(()=>{if(D.length&&TV.view===vue)draw()});

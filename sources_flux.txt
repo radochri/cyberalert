@@ -10,7 +10,9 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Flux RSS]
 - FrenchBreaches     https://frenchbreaches.com/feed.xml
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
-  Onglet Incidents FR : mêmes articles, sans les incidents belges ou étrangers, 30 derniers jours
+  Onglet Incidents FR : mêmes articles, sans les incidents belges ou étrangers, 90 derniers jours
+- Bonjour la fuite   https://framagit.org/aeris/bonjour-la-fuite  (onglet Incidents FR, 12 derniers mois, licence MIT)
+  Site : https://bonjourlafuite.eu.org/
 
 [Données JSON, reprise admise avec un lien vers la page]
 - Belgium Breach Tracker (Jasper Bernaers)  https://jasperbernaers.com/belgium-breach-tracker/incidents.json

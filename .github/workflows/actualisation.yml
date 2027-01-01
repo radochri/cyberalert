@@ -34,6 +34,10 @@ jobs:
       - name: Incidents BE et FR (FrenchBreaches)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_fuites.py || echo "::warning::Fuites non actualisées"
+      - name: Incidents FR, Bonjour la fuite (après les fuites, pour repérer les doublons)
+        if: steps.age.outputs.fuites == '1'
+        run: |
+          (python3 -c "import yaml" || sudo apt-get install -y python3-yaml) && python3 outils/maj_bonjour.py || echo "::warning::Bonjour la fuite non actualisé"
       - name: Veille (ZATAZ, SecurityWeek, ITdaily, IT-Connect)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_veille.py || echo "::warning::Veille non actualisée"
@@ -63,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fuites.txt fuites_fr.txt veille.txt fakenews.txt tracker.txt cve.json alertes.json echeances.json phishing.txt
+          git add fuites.txt fuites_fr.txt bonjour.txt veille.txt fakenews.txt tracker.txt cve.json alertes.json echeances.json phishing.txt
           git diff --cached --quiet && exit 0
           git commit -m "Actualisation des données"
           git pull --rebase
