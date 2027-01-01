@@ -14,7 +14,7 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 | Les deux (par défaut) | Les sept | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).
-Liens directs vers une vue : `#incidents` (ou `#fuites`), `#incidents-fr`, `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
+Liens directs vers une vue : `#incidents` (ou `#fuites`), `#incidents-eno`, `#incidents-fr`, `#incidents-lu`, `#incidents-nl`, `#incidents-de`, `#incidents-uk`, `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
 Pour modifier la répartition : constante `P` dans `index.html`.
 
 ## Langues
@@ -29,8 +29,9 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 | Vue | Fichier | Actualisation |
 |---|---|---|
 | Incidents BE | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
-| Incidents FR | `fuites_fr.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, même flux, 90 derniers jours) |
-| Incidents FR | `bonjour.txt` | GitHub Actions, toutes les heures (`outils/maj_bonjour.py`, dépôt de Bonjour la fuite, licence MIT, voir `LICENCE_bonjour-la-fuite.txt`) |
+| Incidents ENO (France) | `fuites_fr.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, même flux, 90 derniers jours) |
+| Incidents ENO (France) | `bonjour.txt` | GitHub Actions, toutes les heures (`outils/maj_bonjour.py`, dépôt de Bonjour la fuite, licence MIT, voir `LICENCE_bonjour-la-fuite.txt`) |
+| Incidents ENO (LU, NL, DE, UK) | `eno_*.txt` | GitHub Actions, toutes les heures (`outils/maj_eno.py`, fichiers CSV de [FM CyberSecurity](https://fmcybersecurity.com/en/insights/attacks/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), secteurs et types traduits) |
 | Incidents BE | `tracker.txt` | GitHub Actions, toutes les heures (`outils/maj_tracker.py`, données du Belgium Breach Tracker, doublons rapprochés de `fuites.txt`) |
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) ; la boîte à outils est un texte fixe d'`index.html` |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |

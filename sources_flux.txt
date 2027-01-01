@@ -10,9 +10,11 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Flux RSS]
 - FrenchBreaches     https://frenchbreaches.com/feed.xml
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
-  Onglet Incidents FR : mêmes articles, sans les incidents belges ou étrangers, 90 derniers jours
-- Bonjour la fuite   https://framagit.org/aeris/bonjour-la-fuite  (onglet Incidents FR, 12 derniers mois, licence MIT)
+  Onglet Incidents ENO, France : mêmes articles, sans les incidents belges ou étrangers, 90 derniers jours
+- Bonjour la fuite   https://framagit.org/aeris/bonjour-la-fuite  (onglet Incidents ENO, France, 12 derniers mois, licence MIT)
   Site : https://bonjourlafuite.eu.org/
+- FM CyberSecurity   https://fmcybersecurity.com/data/attacks/c-lu-en.csv (aussi nl, de, gb)  (onglet Incidents ENO, CC BY 4.0, source à citer)
+  Page : https://fmcybersecurity.com/en/insights/attacks/
 
 [Données JSON, reprise admise avec un lien vers la page]
 - Belgium Breach Tracker (Jasper Bernaers)  https://jasperbernaers.com/belgium-breach-tracker/incidents.json
@@ -20,7 +22,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 
 [Lien simple, aucune donnée reprise]
 - Ransomware.live    https://www.ransomware.live/map/BE  (revendications non vérifiées)
-- Cyberattaque.org   https://www.cyberattaque.org/  (onglet Incidents FR, centré sur la France ; reproduction interdite sans accord)
+- Cyberattaque.org   https://www.cyberattaque.org/  (onglet Incidents ENO, France, centré sur la France ; reproduction interdite sans accord)
 
 
 === PHISHING (toutes les heures) ===
