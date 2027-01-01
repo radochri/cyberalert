@@ -1,4 +1,5 @@
-import subprocess, sys
-for _ in range(2):
-    r = subprocess.run([sys.executable, "outils/maj_fakenews.py"], capture_output=True, text=True); print("##", r.returncode, r.stdout, r.stderr[-800:])
-print(open("fakenews.txt", encoding="utf-8").read())
+import json, urllib.request
+r = urllib.request.Request("https://jasperbernaers.com/belgium-breach-tracker/incidents.json", headers={"User-Agent": "CyberAlert.be (+https://github.com/radochri/cyberalert)"})
+d = json.load(urllib.request.urlopen(r, timeout=30))
+for i in d["incidents"]: i.pop("summary", 0); i.pop("updates", 0); i.pop("sources", 0)
+print(json.dumps(d, ensure_ascii=False))
