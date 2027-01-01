@@ -1,4 +1,4 @@
-#maj 01/01/2027 à 10:50
+#maj 01/01/2027 à 11:05
 Goudwisselkantoor|2027-01-01|goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl|Commerce|c|||M
 Argen-Co|2026-12-31|argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o|Finance|c|||Noms et prénoms, Adresses postales, Dates de naissance, Coordonnées bancaires, Carte d'identité, Numéros de registre national, Signatures manuscrites, Attestations fiscales, Attestations de dividendes, Extraits du registre des coopérateurs, Formulaires de retrait de parts, Formulaires de transfert de parts
 Ixina|2026-12-31|ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26|Commerce|c|||M
