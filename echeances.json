@@ -1,26 +1,8 @@
 {
-"maj": "31/12/2026 à 23:05",
-"maj_ms": 1798754756933,
+"maj": "01/01/2027 à 02:06",
+"maj_ms": 1798765562397,
 "produits": 40,
 "lignes": [
-{
-"p": "Citrix Virtual Apps 2407",
-"f": "Virtualisation",
-"d": "2025-12-31",
-"s": "citrix-vad"
-},
-{
-"p": "PHP 8.1",
-"f": "Développement",
-"d": "2025-12-31",
-"s": "php"
-},
-{
-"p": "Zabbix 7.2",
-"f": "Réseau",
-"d": "2025-12-31",
-"s": "zabbix"
-},
 {
 "p": "Cisco IOS XE 17.16",
 "f": "Réseau",
