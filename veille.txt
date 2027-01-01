@@ -1,4 +1,4 @@
-#maj 01/01/2027 à 15:05
+#maj 01/01/2027 à 16:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -64,6 +64,7 @@ te|2026-12-30T13:47Z|CCB moves to Home Affairs and gets an extra five million eu
 te|2026-12-30T13:43Z|Hackers steal data of Efteling visitors and employees|https://itdaily.com/news/security/efteling-hack-visitor-data-stolen/
 te|2026-12-30T10:50Z|Beobank also pauses instant payments around New Year due to cyber threat|https://itdaily.com/news/security/beobank-instant-payments-new-year-cyber-threat/
 te|2026-12-30T10:50Z|Like bread and butter: why quantum won’t suddenly make HPC disappear|https://itdaily.com/blogs/datacenter/hpe-hpc-quantum-supercomputers/
+c|2027-01-01T14:46Z|Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels|https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/
 c|2026-12-31T23:00Z|Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?|https://www.it-connect.fr/grok-5-beta-ia-elon-musk/
 c|2026-12-31T19:35Z|GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !|https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/
 c|2026-12-31T16:03Z|Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby|https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/
@@ -78,4 +79,3 @@ c|2026-12-30T20:57Z|La fondation Apache piratée à cause d’une démo en ligne
 c|2026-12-30T20:02Z|Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client|https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/
 c|2026-12-30T14:12Z|Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente|https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/
 c|2026-12-30T14:00Z|Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€|https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/
-c|2026-12-30T07:30Z|pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux|https://www.it-connect.fr/pyclishot-capture-terminal-linux/
