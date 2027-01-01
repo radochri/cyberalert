@@ -14,7 +14,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 FICHIER, FICHIER_FR = "fuites.txt", "fuites_fr.txt"
-GARDE, MAX_FR = 30, 600
+GARDE, MAX_FR = 90, 1500
 FLUX = "https://frenchbreaches.com/feed.xml"
 LIEN = "https://frenchbreaches.com/alertes/"
 AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"

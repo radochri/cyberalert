@@ -22,7 +22,7 @@ ECART, GARDE = 12, 365
 # Mots trop courants pour identifier une organisation
 COURANTS = set("la le les de du des et en au aux sur pour par the of and france francais francaise groupe group ville mairie commune societe ste sas sa sarl service site".split())
 # Même incident, noms trop différents : (Bonjour la fuite, FrenchBreaches)
-MEMES = [(r"plan cadastral|cadastre", r"^Cadastre")]
+MEMES = [(r"plan cadastral|cadastre", r"^Cadastre"), (r"^ANTS$", r"\(ANTS\)"), (r"^Tim ?h[ôo]tel le louvre", r"^Timhotel Le Louvre"), (r"Abbatiale B[ée]no", r"Abbatiale B[ée]no")]
 
 
 def propre(t):
@@ -48,7 +48,7 @@ def types(donnees):
 
 def volume(v):
     v = propre(v)
-    m = re.search(r"(\d{1,3}(?:[ .\u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?)\s*(millions?|milliers|milliards?)?\s*(?:d'|de |des )?(?:" + PERSONNES + r")", v, re.I)
+    m = re.search(r"(\d{1,3}(?:[ .\u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?)\s*(millions?|milliers|milliards?)?\s*(?:d'|de |des )?(?:" + PERSONNES + r"|agents|adh[ée]rents|personnels)", v, re.I)
     if not m or re.search(r"\d\s*(?:à|-)\s*\d", v):
         return "", v[:40]
     n = m[1]
@@ -77,17 +77,20 @@ def convertir(dossier, fuites):
         try:
             d = yaml.safe_load(f.read_text(encoding="utf-8"))
             jour = d["date"] if isinstance(d["date"], date) else date.fromisoformat(str(d["date"]))
-            if jour >= debut and propre(d["processor"]):
-                incidents.append((jour, d))
+            ancre = re.sub(r"[|<>\n]", "", f"{d['processor']}-{jour}")
+            if jour > datetime.now(ICI).date() + timedelta(days=1):
+                jour = jour.replace(year=jour.year - 1)  # année mal saisie à la source
+            if debut <= jour <= datetime.now(ICI).date() and propre(d["processor"]) not in ("", "Bonjour la fuite"):
+                incidents.append((jour, ancre, d))
         except (yaml.YAMLError, KeyError, TypeError, ValueError) as e:
             print(f"::warning::{f.name} ignoré ({type(e).__name__})")
-    for jour, d in sorted(incidents, key=lambda x: x[0], reverse=True):
+    for jour, ancre, d in sorted(incidents, key=lambda x: x[0], reverse=True):
         nom, via = propre(d["processor"]), propre(d.get("subcontractor"))
         s = doublon(nom, jour, fuites, pris)
         pris.add(s)
         n, autre = volume(d.get("volume"))
         affiche = nom + (f" (via {via})" if via else "")
-        lignes.append("|".join([f"{nom}-{jour}", str(jour), affiche, affiche, "", "r" if d.get("status") in ("claimed", "untrusted") else "c", n, autre, types(d.get("data")), s]))
+        lignes.append("|".join([ancre, str(jour), affiche, affiche, "", "r" if d.get("status") in ("claimed", "untrusted") else "c", n, autre, types(d.get("data")), s]))
     return lignes
 
 
