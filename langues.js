@@ -11,7 +11,13 @@ vues|views|weergaven
 Vue affichée|Displayed view|Weergave
 Langue|Language|Taal
 Alternance|Rotate|Afwisselen
-Incidents|Incidents|Incidenten
+Incidents BE|Incidents BE|Incidenten BE
+Incidents FR|Incidents FR|Incidenten FR
+confirmés|confirmed|bevestigd
+Par jour|By day|Per dag
+Attaques passées par un prestataire|Attacks through a supplier|Aanvallen via een leverancier
+Sécurité sociale|Social security no.|Sociale zekerheid
+Ransomwares en France|Ransomware in France|Ransomware in Frankrijk
 Pannes|Outages|Storingen
 Échéances|End of life|Einddata
 Veille|News|Nieuws
@@ -110,8 +116,8 @@ Perturbé|Disrupted|Verstoord
 Sans fuite|No leak|Geen lek
 Aucune fuite établie|No leak established|Geen lek vastgesteld
 Toutes les sources|All sources|Alle bronnen
-Cyberattaques en France|Cyberattacks in France|Cyberaanvallen in Frankrijk
-Site centré sur la France, attaques pas toutes confirmées.|French site focused on France, not all attacks confirmed.|Franstalige site over Frankrijk, niet alle aanvallen bevestigd.
+Autre site de suivi|Another tracker|Andere opvolgsite
+Attaques en France, pas toutes confirmées.|Attacks in France, not all confirmed.|Aanvallen in Frankrijk, niet allemaal bevestigd.
 Voir sur Cyberattaque.org|View on Cyberattaque.org|Bekijken op Cyberattaque.org
 Tourisme et loisirs|Travel and leisure|Toerisme, vrije tijd
 Services|Services|Diensten
@@ -460,6 +466,8 @@ k2:[`<div class="fb"><h2>Reference sites</h2><ul><li><a href="https://www.rtbf.b
 `<div class="fb"><h2>Referentiesites</h2><ul><li><a href="https://www.rtbf.be/archive/faky-fact-checking" target="_blank" rel="noopener">Faky</a> <span>RTBF, in het Frans</span></li><li><a href="https://decheckers.be/" target="_blank" rel="noopener">deCheckers</a> <span>Vlaamse media, AFP en RTBF, in het Nederlands</span></li><li><a href="https://belux.edmo.eu/fr/" target="_blank" rel="noopener">EDMO Belux</a> <span>observatorium voor België en Luxemburg</span></li><li><a href="https://factuel.afp.com/" target="_blank" rel="noopener">AFP Factuel</a> <span>factchecks van Agence France-Presse, in het Frans</span></li></ul></div><div class="fb"><h2>Voor u deelt</h2><ul><li><b>Wie?</b> Zoek de auteur en de oorspronkelijke bron.</li><li><b>Wanneer?</b> Oude beelden duiken vaak op zonder context.</li><li><b>Elders?</b> Belangrijk nieuws staat in meerdere erkende media.</li><li><b>Echt beeld?</b> Het kan misbruikt, bewerkt of door AI gemaakt zijn.</li><li><b>Woede, angst, haast?</b> Wacht met delen.</li></ul></div><div class="fb"><h2>Zelf controleren</h2><ul><li><a href="https://tineye.com/" target="_blank" rel="noopener">TinEye</a> <span>de herkomst van een beeld vinden</span></li><li><a href="https://images.google.com/" target="_blank" rel="noopener">Google Images</a> <span>zoeken op beeld</span></li><li><a href="https://www.pangram.com/fr" target="_blank" rel="noopener">Pangram</a> <span>aanwijzing voor AI-inhoud, geen bewijs</span></li></ul></div>`],
 n:[`Cyber and tech news. Sources: <a href="https://itdaily.com/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>, <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> and <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Checked on <span id="n-maj">…</span>. Red time: less than 24 hours old. Next update expected around <span data-n="n">…</span>. Click a headline or name to open it.`,
 `Cyber- en technieuws. Bronnen: <a href="https://itdaily.be/" target="_blank" rel="noopener">ITdaily</a>, <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>, <a href="https://www.zataz.com/" target="_blank" rel="noopener">ZATAZ</a> en <a href="https://www.securityweek.com/" target="_blank" rel="noopener">SecurityWeek</a>. Gecontroleerd op <span id="n-maj">…</span>. Tijd in het rood: minder dan 24 uur oud. Volgende update verwacht rond <span data-n="n">…</span>. Klik op een titel of naam om te openen.`],
+r:[`Cyberattacks and data breaches in France, last 30 days. Source: <a href="https://frenchbreaches.com/" target="_blank" rel="noopener">FrenchBreaches</a>. Checked on <span id="r-maj">…</span>. Red date: today. Next update expected around <span data-n="r">…</span>. Click a name to open its documentation.`,
+`Cyberaanvallen en datalekken in Frankrijk, laatste 30 dagen. Bron: <a href="https://frenchbreaches.com/" target="_blank" rel="noopener">FrenchBreaches</a>. Gecontroleerd op <span id="r-maj">…</span>. Datum in het rood: vandaag. Volgende update verwacht rond <span data-n="r">…</span>. Klik op een naam om de documentatie te openen.`],
 f:[`Data breaches and disrupted services in Belgium. Sources: ${FB} and <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Tracker BE). Checked on <span id="maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="f">…</span>. Click a name to open its documentation.`,
 `Datalekken en verstoorde diensten in België. Bronnen: ${FB} en <a href="https://jasperbernaers.com/belgium-breach-tracker/" target="_blank" rel="noopener">Belgium Breach Tracker</a> (Tracker BE). Gecontroleerd op <span id="maj">…</span>. Datum in het rood: minder dan 3 dagen oud. Volgende update verwacht rond <span data-n="f">…</span>. Klik op een naam om de documentatie te openen.`],
 c:[`Vulnerabilities (CVEs) to handle first. Sources: NVD, CISA KEV, EPSS and CERT-FR. Checked on <span id="c-maj">…</span>. Red date: less than 3 days old. Next update expected around <span data-n="c">…</span>. Click a name to open its documentation.`,

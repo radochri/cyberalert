@@ -31,7 +31,7 @@ jobs:
           maj=$(head -1 fuites.txt | sed -E 's#^.maj ([0-9]+)/([0-9]+)/([0-9]+) à (.*)$#\3-\2-\1 \4#')
           age=$(( $(date +%s) - $(TZ=Europe/Brussels date -d "$maj" +%s || echo 0) ))
           if [ "$age" -gt 2400 ] || [ "${{ github.event_name }}" != schedule ]; then echo "fuites=1" >> "$GITHUB_OUTPUT"; fi
-      - name: Fuites (FrenchBreaches)
+      - name: Incidents BE et FR (FrenchBreaches)
         if: steps.age.outputs.fuites == '1'
         run: python3 outils/maj_fuites.py || echo "::warning::Fuites non actualisées"
       - name: Veille (ZATAZ, SecurityWeek, ITdaily, IT-Connect)
@@ -63,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fuites.txt veille.txt fakenews.txt tracker.txt cve.json alertes.json echeances.json phishing.txt
+          git add fuites.txt fuites_fr.txt veille.txt fakenews.txt tracker.txt cve.json alertes.json echeances.json phishing.txt
           git diff --cached --quiet && exit 0
           git commit -m "Actualisation des données"
           git pull --rebase

@@ -1,8 +1,9 @@
-"""Fuites de données liées à la Belgique : python3 outils/maj_fuites.py  ->  fuites.txt
+"""Fuites de données : python3 outils/maj_fuites.py  ->  fuites.txt (Belgique) et fuites_fr.txt (France)
 
 Source : flux RSS public de FrenchBreaches (https://frenchbreaches.com/feed.xml ; /api/, /data/ et /r/ sont exclus par robots.txt).
 Ligne : titre|date|fin du lien|secteur|statut|personnes|autre volume|types de données (M : simple mention de la Belgique)
 Le script ajoute les nouveaux incidents et passe un statut « revendiquée » à « confirmée » ; il ne supprime jamais de ligne.
+fuites_fr.txt a le même format, mais ne garde que GARDE jours et MAX_FR lignes : la base complète reste chez FrenchBreaches.
 """
 import html
 import re
@@ -12,7 +13,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-FICHIER = "fuites.txt"
+FICHIER, FICHIER_FR = "fuites.txt", "fuites_fr.txt"
+GARDE, MAX_FR = 30, 600
 FLUX = "https://frenchbreaches.com/feed.xml"
 LIEN = "https://frenchbreaches.com/alertes/"
 AGENT = "CyberAlert.be (+https://github.com/radochri/cyberalert)"
@@ -22,6 +24,13 @@ RECUL = 2  # jours relus avant la dernière vérification
 VILLES = r"bruxelles|bruxellois|li[èe]ge\b|li[ée]geois|\bnamur|charleroi|\banvers|\bgand\b|louvain|\bbruges\b|hainaut|herstal|hasselt|malines|courtrai"
 PAYS = r"belgi|\bbelges?\b|\bbelgo|benelux|\bbelux|walloni|\bwallon|flandre|\bflamand"
 BELGE = PAYS + "|" + VILLES
+# FrenchBreaches traite surtout de la France : un incident y est français sauf s'il est belge ou présenté comme étranger
+FRANCE = r"\bfran[çc]ais|\bfrance\b|hexagon"
+ETRANGER = r"\bsuisses?\b|lausanne|gen[èe]ve|zurich|n[ée]erland|pays-bas|allemand|allemagne|espagn|\bitalien|\bitalie\b|luxembourg|am[ée]ricain|[ée]tats-unis|britanni|royaume-uni|canad|qu[ée]bec|portug|polon|autrich|su[ée]d|danois|norv[ée]g|irland|isra[ée]l|japon|chinois|\bchine\b|cor[ée]en|indien|br[ée]sil|austral|maroc|tunisi|alg[ée]ri|russe|turc|turquie"
+# Organisations étrangères que le texte ne signale pas assez clairement
+HORS_FRANCE = r"^(?:goudwisselkantoor|magic-pass|le-temps)-"
+# Une liste sans aucun de ces mots n'énumère pas des données (filiales, sites touchés…)
+DONNEES = r"\bnoms?\b|pr[ée]nom|adresse|mail|t[ée]l[ée]phone|num[ée]ro|naissance|iban|bancaire|donn[ée]es|identit|identifiant|mots? de passe|carte|commande|contrat|m[ée]dical|sant[ée]|compte|coordonn|document|photo|facture|postal"
 CONTENU = "{http://purl.org/rss/1.0/modules/content/}encoded"
 
 SECTEURS = [
@@ -96,7 +105,7 @@ def types(a):
             continue
         vus = []
         for li in re.findall(r"<li[^>]*>(.*?)</li>", m[1], re.S):
-            t = re.sub(r"^(?:les?|la|des|du|de|l'|d'|leurs?|certain(?:e?s)?)\s*", "", texte(li).rstrip(" .;,"), flags=re.I)
+            t = re.sub(r"^(?:(?:les?|la|des|du|de|leurs?|certain(?:e?s)?)\s+|[ld]')", "", texte(li).rstrip(" .;,"), flags=re.I)
             t = re.sub(r"\s*\([^)]*\)", "", t).replace(",", " et")
             t = re.sub(r"\s+(?:dans certains cas|pour certains?.*|le cas échéant)$", "", t, flags=re.I)
             t = t[:1].upper() + t[1:]
@@ -105,7 +114,7 @@ def types(a):
             t = next((v for r, v in TYPES if re.search(r, t, re.I)), t)
             if t not in vus:
                 vus.append(t)
-        if vus:
+        if any(re.search(DONNEES, v, re.I) for v in vus):
             return ", ".join(vus[:12])
     return ""
 
@@ -159,6 +168,30 @@ def fusionner(actuel, articles):
     return neuves + lignes, len(neuves), confirmees
 
 
+def francais(a):
+    if belge(a) == "o" or re.search(HORS_FRANCE, a["s"]):
+        return False
+    return bool(re.search(FRANCE, a["tete"], re.I)) or not re.search(ETRANGER, a["tete"], re.I)
+
+
+def actualiser_france(articles):
+    try:
+        anciennes = [l for l in open(FICHIER_FR, encoding="utf-8").read().split("\n") if l.count("|") == 7]
+    except FileNotFoundError:
+        anciennes = []
+    par_lien = {l.split("|")[2]: l for l in anciennes}
+    for a in articles:
+        if francais(a):
+            c = ligne(a, "o").split("|")
+            c[3] = ""  # secteur deviné trop souvent faux pour la France : non repris
+            par_lien[a["s"]] = "|".join(c)
+    debut = (datetime.now(ICI) - timedelta(days=GARDE)).strftime("%Y-%m-%d")
+    lignes = sorted((l for l in par_lien.values() if l.split("|")[1] >= debut and not re.search(HORS_FRANCE, l.split("|")[2])), key=lambda l: l.split("|")[1], reverse=True)[:MAX_FR]
+    with open(FICHIER_FR, "w", encoding="utf-8") as f:
+        f.write("#maj " + datetime.now(ICI).strftime("%d/%m/%Y à %H:%M") + "\n" + "\n".join(lignes) + "\n")
+    print(f"France : {len(lignes)} incidents sur {GARDE} jours")
+
+
 def main():
     fait = subprocess.run(["curl", "-sfL", "--retry", "2", "-m", "60", "-A", AGENT, FLUX], capture_output=True)
     try:  # en cas d'échec, l'heure affichée ne doit pas annoncer une vérification qui n'a pas eu lieu
@@ -173,6 +206,7 @@ def main():
     with open(FICHIER, "w", encoding="utf-8") as f:
         f.write("#maj " + datetime.now(ICI).strftime("%d/%m/%Y à %H:%M") + "\n" + "\n".join(lignes) + "\n")
     print(f"{neuves} incident(s) ajouté(s), {confirmees} confirmé(s), {len(articles)} articles lus")
+    actualiser_france(articles)
 
 
 if __name__ == "__main__":

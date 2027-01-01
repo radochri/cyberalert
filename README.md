@@ -14,7 +14,7 @@ Le visiteur choisit son profil dans le bandeau fixe en haut de page. Son choix e
 | Les deux (par défaut) | Les sept | `#tout` |
 
 **Alternance** fait défiler les vues du profil choisi (écrans de 1100 pixels de large et plus).
-Liens directs vers une vue : `#incidents` (ou `#fuites`), `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
+Liens directs vers une vue : `#incidents` (ou `#fuites`), `#incidents-fr`, `#phishing`, `#pannes`, `#cve`, `#echeances`, `#veille`.
 Pour modifier la répartition : constante `P` dans `index.html`.
 
 ## Langues
@@ -28,8 +28,9 @@ Après une modification de `langues.js`, augmenter le numéro `langues.js?v=2` d
 
 | Vue | Fichier | Actualisation |
 |---|---|---|
-| Incidents | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
-| Incidents | `tracker.txt` | GitHub Actions, toutes les heures (`outils/maj_tracker.py`, données du Belgium Breach Tracker, doublons rapprochés de `fuites.txt`) |
+| Incidents BE | `fuites.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, flux RSS de FrenchBreaches) |
+| Incidents FR | `fuites_fr.txt` | GitHub Actions, toutes les heures (`outils/maj_fuites.py`, même flux, 30 derniers jours) |
+| Incidents BE | `tracker.txt` | GitHub Actions, toutes les heures (`outils/maj_tracker.py`, données du Belgium Breach Tracker, doublons rapprochés de `fuites.txt`) |
 | CVE | `cve.json` | GitHub Actions, toutes les 3 heures (`outils/maj_cve.py`) ; la boîte à outils est un texte fixe d'`index.html` |
 | Alertes CERT-FR | `alertes.json` | GitHub Actions, toutes les 3 heures (`outils/maj_alertes.py`) |
 | Échéances | `echeances.json` | GitHub Actions, toutes les 3 heures (`outils/maj_echeances.py`) |

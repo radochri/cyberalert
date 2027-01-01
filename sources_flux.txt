@@ -10,6 +10,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 [Flux RSS]
 - FrenchBreaches     https://frenchbreaches.com/feed.xml
   Filtre : incidents qui citent la Belgique. Fiche : https://frenchbreaches.com/alertes/...
+  Onglet Incidents FR : mêmes articles, sans les incidents belges ou étrangers, 30 derniers jours
 
 [Données JSON, reprise admise avec un lien vers la page]
 - Belgium Breach Tracker (Jasper Bernaers)  https://jasperbernaers.com/belgium-breach-tracker/incidents.json
@@ -17,7 +18,7 @@ Fréquences prévues. GitHub peut retarder ou sauter un départ : l'heure « Vé
 
 [Lien simple, aucune donnée reprise]
 - Ransomware.live    https://www.ransomware.live/map/BE  (revendications non vérifiées)
-- Cyberattaque.org   https://www.cyberattaque.org/  (centré sur la France ; reproduction interdite sans accord)
+- Cyberattaque.org   https://www.cyberattaque.org/  (onglet Incidents FR, centré sur la France ; reproduction interdite sans accord)
 
 
 === PHISHING (toutes les heures) ===
