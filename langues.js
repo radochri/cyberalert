@@ -36,12 +36,11 @@ Résumé (en anglais)|Summary|Samenvatting (Engels)
 Aucune attaque de ce type|No such attack|Geen dergelijke aanval
 Vol de données|Data breach|Datadiefstal
 Fuite de données|Data leak|Datalek
-Phishing et fraude|Phishing, fraud|Phishing, fraude
 Site dégradé|Defacement|Website beklad
 Acte interne|Insider|Insider
-Incident vie privée|Privacy incident|Privacy-incident
-Opération étatique|State operation|Statelijke operatie
-Systèmes industriels|Control systems|Industriële systemen
+Vie privée|Privacy|Privacy
+Étatique|State-backed|Staatsactor
+Industriel|Industrial|Industrieel
 Jeux vidéo|Gaming|Gaming
 Plusieurs secteurs|Several sectors|Meerdere sectoren
 confirmés|confirmed|bevestigd

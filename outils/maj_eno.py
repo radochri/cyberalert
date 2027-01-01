@@ -19,8 +19,8 @@ PAYS = {"lu": ("lu", 5), "nl": ("nl", 50), "de": ("de", 50), "uk": ("gb", 50)}  
 SECTEURS = {"Services": "Services", "Healthcare": "Santé", "Finance": "Finance", "Public sector": "Secteur public", "Education": "Éducation", "IT and technology": "Technologie", "Telecoms": "Télécom / Médias",
             "Media": "Télécom / Médias", "Manufacturing": "Industrie", "Industry": "Industrie", "Energy": "Énergie", "Transport": "Transport", "Retail": "Commerce", "Civil society": "Associations",
             "Legal services": "Services", "Gaming": "Jeux vidéo", "Several sectors": "Plusieurs secteurs"}
-TYPES = {"Data breach": "Vol de données", "Data leak": "Fuite de données", "Ransomware": "Rançongiciel", "Denial of service (DDoS)": "DDoS", "Phishing and CEO fraud": "Phishing et fraude",
-         "Website defacement": "Site dégradé", "Insider": "Acte interne", "Privacy incident": "Incident vie privée", "State operation": "Opération étatique", "Attack on control systems": "Systèmes industriels"}
+TYPES = {"Data breach": "Vol de données", "Data leak": "Fuite de données", "Ransomware": "Rançongiciel", "Denial of service (DDoS)": "DDoS", "Phishing and CEO fraud": "Phishing",
+         "Website defacement": "Site dégradé", "Insider": "Acte interne", "Privacy incident": "Vie privée", "State operation": "Étatique", "Attack on control systems": "Industriel"}
 
 
 def propre(t):
