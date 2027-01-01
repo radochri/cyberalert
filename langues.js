@@ -13,6 +13,7 @@ Langue|Language|Taal
 Alternance|Rotate|Afwisselen
 Incidents BE|Incidents BE|Incidenten BE
 Incidents ENO|Incidents NWE|Incidenten NWE
+ENO = Europe du Nord-Ouest|NWE = North-West Europe|NWE = Noordwest-Europa
 au Luxembourg|in Luxembourg|in Luxemburg
 aux Pays-Bas|in the Netherlands|in Nederland
 en Allemagne|in Germany|in Duitsland

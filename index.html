@@ -174,7 +174,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 @media(max-width:560px){#nav #tabs button{font-size:.95rem;padding:0 .7rem;min-height:46px}#nav[data-p=t] #tabs{margin-right:-12px;padding-right:12px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent)}#nav #tabs.fin{-webkit-mask-image:none;mask-image:none}#nav #tabs{scrollbar-width:none}}
 @media(min-width:1100px){#nav{padding:.4rem 1.6rem;flex-wrap:nowrap}#nav button{min-height:2.5rem;font-size:.95rem;padding:0 .8rem}#nav:not([data-p=t]) button{font-size:1.1rem;padding:0 1.3rem}#nav[data-p=t]{gap:.8rem}#nav[data-p=t] #tabs{gap:.25rem}#nav[data-p=t] button{padding:0 .5rem;font-size:.9rem;white-space:nowrap}#nav[data-p=t] h1{flex:none}#nav h1{font-size:1.75rem}}
 /* Incidents : boutons de pays, source sur toute la largeur sur petit écran */
-.app .pays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.3rem;width:100%}.app .pays button{width:100%;margin:0;border-radius:4px;font-weight:700;padding:0}.pays button[aria-pressed=true]{background:var(--ink);color:#07141b;border-color:var(--ink);box-shadow:inset 0 -3px 0 #e0342a}@media(min-width:1100px){.pays button{min-height:2rem}}@media(max-width:1099px){.inc .so{grid-column:1/-1}}
+.app .pays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.3rem;width:100%}.app .pays button{width:100%;margin:0;border-radius:4px;font-weight:700;padding:0}.pays strong{grid-column:1/-1;font-size:1rem;line-height:1.3}.pays button[aria-pressed=true]{background:var(--ink);color:#07141b;border-color:var(--ink);box-shadow:inset 0 -3px 0 #e0342a}@media(min-width:1100px){.pays button{min-height:2rem}}@media(max-width:1099px){.inc .so{grid-column:1/-1}}
 /* Signature */
 .sig{padding:0 16px 16px;text-align:right;color:var(--soft);font-size:.85rem;line-height:1}.sig a{text-decoration:underline}.sig i{display:inline-block;font-style:normal;transform:scaleX(-1)}
 @media(min-width:1100px){.sig{position:fixed;right:1.6rem;bottom:.28rem;padding:0;font-size:.78rem}}
@@ -208,7 +208,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="r-app" class="app inc" hidden>
 <section id="r-dash" class="dash">
-<div class="pays" role="group" aria-label="Pays"><button data-c="fr" title="France">FR</button><button data-c="lu" title="Luxembourg">LU</button><button data-c="nl" title="Pays-Bas">NL</button><button data-c="de" title="Allemagne">DE</button><button data-c="uk" title="Royaume-Uni">UK</button></div>
+<div class="pays" role="group" aria-label="Pays"><strong>ENO = Europe du Nord-Ouest</strong><button data-c="fr" title="France">FR</button><button data-c="lu" title="Luxembourg">LU</button><button data-c="nl" title="Pays-Bas">NL</button><button data-c="de" title="Allemagne">DE</button><button data-c="uk" title="Royaume-Uni">UK</button></div>
 <div><p data-t="r">Cyberattaques et fuites de données en France, 12 derniers mois. Sources : <a href="https://frenchbreaches.com/" target="_blank" rel="noopener">FrenchBreaches</a> et <a href="https://bonjourlafuite.eu.org/" target="_blank" rel="noopener">Bonjour la fuite</a>. Vérifié le <span id="r-maj">…</span>. Date en rouge : aujourd'hui. Prochaine mise à jour prévue vers <span data-n="r">…</span>. Cliquez sur un nom pour ouvrir sa documentation.</p></div>
 <div class="figs" id="r-figs"></div>
 <div class="two"><div><h2>Par jour</h2><div id="r-months" style="--w:5.4rem"></div></div><div><h2>Données critiques</h2><div id="r-crits" style="--w:8.2rem"></div></div></div>
@@ -229,7 +229,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 <div id="x-app" class="app inc" hidden>
 <section id="x-dash" class="dash">
-<div class="pays" role="group" aria-label="Pays"><button data-c="fr" title="France">FR</button><button data-c="lu" title="Luxembourg">LU</button><button data-c="nl" title="Pays-Bas">NL</button><button data-c="de" title="Allemagne">DE</button><button data-c="uk" title="Royaume-Uni">UK</button></div>
+<div class="pays" role="group" aria-label="Pays"><strong>ENO = Europe du Nord-Ouest</strong><button data-c="fr" title="France">FR</button><button data-c="lu" title="Luxembourg">LU</button><button data-c="nl" title="Pays-Bas">NL</button><button data-c="de" title="Allemagne">DE</button><button data-c="uk" title="Royaume-Uni">UK</button></div>
 <div><p data-t="x">Cyberattaques rendues publiques <span id="x-ou">…</span>, 12 derniers mois. Source : <a href="https://fmcybersecurity.com/en/insights/attacks/" target="_blank" rel="noopener">FM CyberSecurity</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), registre tenu par une IA, résumés en anglais. Vérifié le <span id="x-maj">…</span>. Date en rouge : moins de 3 jours. Prochaine mise à jour prévue vers <span data-n="x">…</span>. Cliquez sur un nom pour ouvrir l'article d'origine.</p></div>
 <div class="figs" id="x-figs"></div>
 <div class="two"><div><h2>Par jour</h2><div id="x-months" style="--w:5.4rem"></div></div><div><h2>Types d'attaque</h2><div id="x-crits" style="--w:8.2rem"></div></div></div>
@@ -337,7 +337,7 @@ li:nth-child(even):not(.head){background:var(--pan)}
 </div>
 </section>
 </div>
-<script src="langues.js?v=39"></script>
+<script src="langues.js?v=40"></script>
 <script>
 /* Profils et alternance : une vue ne participe que si ses données sont chargées. */
 const TV=(()=>{
@@ -414,7 +414,7 @@ if(FR){const J={};D.forEach(x=>J[x.d]=(J[x.d]||0)+1);ks.length=0;for(let i=0;i<7
 bars('months',ks);
 bars('crits',K.map(([l,r])=>[l,B.filter(x=>x.types.some(t=>r.test(t))).length,true]).sort((a,b)=>b[1]-a[1]));
 if(FR){for(const k in S)delete S[k];D.forEach(x=>{const m=x.t.match(/\(via ([^)]+)\)/i);if(m)S[m[1]]=(S[m[1]]||0)+1})}
-bars('secs',Object.entries(S).sort((a,b)=>b[1]-a[1]).slice(0,FR?7:9));
+bars('secs',Object.entries(S).sort((a,b)=>b[1]-a[1]).slice(0,FR?6:9));
 $('tops').innerHTML=B.filter(x=>x.n).sort((a,b)=>b.n-a.n).slice(0,FR?4:6).map(x=>`<div class="b" style="grid-template-columns:minmax(0,1fr) auto 6.5rem"><a href="${url(x)}" target="_blank" rel="noopener">${esc(x.t)}</a><b>${nf(x.n)}</b><span class="${x.st==='c'?'c':'rv'}">${ST[x.st]}</span></div>`).join('');
 if(FR)return;
 const kept=$('sec').value;$('sec').length=1;[...new Set(D.map(x=>x.sec))].sort((a,b)=>a.localeCompare(b,'fr')).forEach(s=>$('sec').add(new Option(s,s)));$('sec').value=kept;if($('sec').selectedIndex<0)$('sec').value='';
@@ -464,7 +464,7 @@ const fiche=x=>'https://fmcybersecurity.com/en/insights/attacks/'+PAYS[lu][2]+'/
 const dash=()=>{const via=D.filter(x=>x.via).length;
 $('figs').innerHTML=[[D.filter(x=>age(x)<7).length,'en 7 jours','hot'],[D.length,'incidents'],[D.filter(x=>x.st==='c').length,'confirmés'],[via,'via un tiers']].map(([n,l,c])=>`<div class="${c||''}"><b>${n}</b><span>${l}</span></div>`).join('');
 const ks=[];for(let i=0;i<7;i++){const d=new Date();d.setDate(d.getDate()-i);const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');ks.push([d.toLocaleDateString(LOC,{weekday:'short',day:'2-digit',month:'2-digit'}),D.filter(x=>x.d===k).length,i===0])}
-bars('months',ks);bars('crits',compte(x=>x.ty||'Non précisé',6).map(l=>[...l,true]));bars('secs',compte(x=>x.via,5));bars('tops',compte(x=>x.sec,5));
+bars('months',ks);bars('crits',compte(x=>x.ty||'Non précisé',6).map(l=>[...l,true]));bars('secs',compte(x=>x.via,5));bars('tops',compte(x=>x.sec,4));
 if(!$('secs').innerHTML)$('secs').innerHTML='<p>Aucune attaque de ce type</p>'};
 const row=x=>`<li><span class="d">${age(x)<3?'<b>'+x.d.slice(2).split('-').reverse().join('/')+'</b>':x.d.slice(2).split('-').reverse().join('/')}</span><a class="n" data-brut lang="en" href="${esc(x.u||fiche(x))}" title="${esc(x.t)}" target="_blank" rel="noopener">${esc(x.t)}</a><span class="${x.st==='c'?'c':'rv'}">${x.st==='c'?'Confirmée':'Non confirmée'}</span><span class="v">${esc(x.ty||'Non précisé')}</span><span class="t" data-brut lang="en" title="${esc(x.r)}">${esc(x.r)}</span><span class="so"><a href="${fiche(x)}" target="_blank" rel="noopener">FM CyberSecurity</a></span></li>`;
 const draw=()=>{const q=norm($('q').value.trim()),o=$('tri').value,big=innerWidth>=1100;
