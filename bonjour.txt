@@ -1,4 +1,4 @@
-#maj 01/01/2027 à 21:10
+#maj 01/01/2027 à 21:13
 Suez-2026-12-31|2026-12-31|Suez|Suez||c||||suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h
 Société des eaux de l’est-2026-12-31|2026-12-31|Société des eaux de l'est|Société des eaux de l'est||c||||societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu
 Parcoursup-2026-12-31|2026-12-31|Parcoursup|Parcoursup||r||||parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q
@@ -321,7 +321,7 @@ Santé au travail de Cornouaille-2026-10-09|2026-10-09|Santé au travail de Corn
 Caisse d'allocations familiales-2026-10-09|2026-10-09|Caisse d'allocations familiales|Caisse d'allocations familiales||c|||Noms et prénoms, Département, Matricule, Quotien familial, Montant des aides, Données des enfants|
 Scouts guides de France-2026-10-09|2026-10-09|Scouts guides de France|Scouts guides de France||c|||Noms et prénoms, Adresses postales, Date et lieu de naissance, Adresses e-mail, Numéros de téléphone, Numéro d'adhérent, Actions de formation, Numéro de stagiaire BAFA/BAFD, Structure locale, Fonction, Profession, Numéro d'allocataire CAF ou MSA|
 Réussir Agra-2026-10-09|2026-10-09|Réussir Agra|Réussir Agra||c|||Identifiant de connexion, Coordonnées, Coordonnées de la société, Numéros de téléphone, Historique des factures, Données de production|
-Quick-2026-10-09|2026-10-09|Quick|Quick||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Dates de naissance, Numéro de carte de fidélité, Solde de points|
+Quick-2026-10-09|2026-10-09|Quick|Quick||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Dates de naissance, Numéro de carte de fidélité, Solde de points|quick-mv15tpmx67f101x6mas
 Eau Cœur d'Essonne-2026-10-09|2026-10-09|Eau Cœur d'Essonne|Eau Cœur d'Essonne||c|||Noms et prénoms, Adresses postales, Numéro de compteur, Mode de réglement, Information d'abonnement, Dates d'arrivée et de départ|
 Distinxion-2026-10-09|2026-10-09|Distinxion|Distinxion||c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Status de contact (prospect et lead ou client), Point de vente|
 ASOS-2026-10-09|2026-10-09|ASOS|ASOS||c|||Noms et coordonnées, Informations non personnelles|
