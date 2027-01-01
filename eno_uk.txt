@@ -1,4 +1,4 @@
-#maj 01/01/2027 à 21:39
+#maj 01/01/2027 à 21:44
 2027-01-01-worldfirst-via-au10tix|2027-01-01|WorldFirst (via AU10TIX)|Finance|c|Vol de données|WorldFirst is warning current and former customers that identity data may have been taken from AU10TIX, which checks their identity. WorldFirst's own systems were not affected.|https://www.mesec.cz/aktuality/hackeri-se-dostali-do-worldfirst-incident-zasahl-i-coinbase-a-brokery-saxo-bank-a-dalsi-brokery/
 2026-12-31-circle-health-group|2026-12-31|Circle Health Group|Santé|c|Vol de données|Circle Health Group, which runs private hospitals and clinics in the UK, has shut down parts of its IT systems after a cyber incident. Its hospitals remain open.|https://www.circlehealthgroup.co.uk/
 2026-12-31-zen-internet|2026-12-31|Zen Internet|Télécom / Médias|c|Vol de données|Zen Internet is telling customers that an outsider accessed personal data, including partial bank account and sort code numbers.|https://www.ispreview.co.uk/index.php/2026/12/zen-internet-becomes-latest-uk-broadband-isp-to-suffer-data-breach.html
