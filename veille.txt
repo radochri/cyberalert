@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 15:05
+#maj 02/01/2027 à 16:05
 z|2026-12-30T07:33Z|Cyberattaque : le site de l’Assemblée nationale défiguré|https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
 z|2026-12-30T01:04Z|Guerre des forums pirates : DarkForums pris pour cible|https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/
 z|2026-12-30T00:27Z|LEAKED.CX ferme après le vol de sa base de données|https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
@@ -64,6 +64,7 @@ te|2026-12-31T07:24Z|Oracle may borrow up to $15.7 billion from Broadcom for Ope
 te|2026-12-31T07:08Z|Mozilla: European DMA brought Firefox eight million users|https://itdaily.com/news/software/firefox-eight-million-users-dma/
 te|2026-12-31T07:00Z|Gaia-X: far too slow, or actually still quite fast?|https://itdaily.com/blogs/cloud/gaia-x-seven-years-data-spaces/
 te|2026-12-30T15:00Z|Smarter scanning: AI steers radiology towards self-driving MRI|https://itdaily.com/blogs/software/self-driving-mri-philips-ai-radiology/
+c|2027-01-02T14:39Z|PlayStation : Sony peut entraîner son IA avec vos données, et aucun réglage ne permet de refuser|https://www.it-connect.fr/playstation-donnees-joueurs-entrainement-ia/
 c|2027-01-02T06:30Z|Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox|https://www.it-connect.fr/ladybird-navigateur-windows-alpha/
 c|2027-01-02T06:00Z|Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés|https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/
 c|2027-01-01T23:15Z|Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire|https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/
@@ -78,4 +79,3 @@ c|2026-12-31T09:00Z|UniFi OS : cette faille critique permet de contourner l’au
 c|2026-12-31T06:00Z|Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables|https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/
 c|2026-12-31T05:00Z|ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance|https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/
 c|2026-12-31T02:24Z|Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519|https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/
-c|2026-12-30T22:39Z|VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)|https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/
