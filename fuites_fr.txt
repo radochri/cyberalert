@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 11:50
+#maj 02/01/2027 à 12:05
 L'eau du Valenciennois (via Suez)|2027-01-02|suez-eau-valenciennois-cyberattaque-donnees-abonnes-mye4miuzrwx2anu4||c|||Identifiants de connexion, Coordonnées bancaires, Relevés d'identité bancaire
 Meilisearch|2027-01-02|meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1||c|||
 GUESS France (via Yotpo)|2027-01-02|guess-france-yotpo-piratage-fuite-donnees-clients-mye7ur4nxkftfd2t||c|||Noms et prénoms, Dates de naissance et genre, Adresses e-mail, Numéros de téléphone, Adresses postales, Informations relatives au programme de fidélité, Moyens de paiement utilisés
