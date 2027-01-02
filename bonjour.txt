@@ -1,4 +1,6 @@
-#maj 02/01/2027 à 12:05
+#maj 02/01/2027 à 13:05
+Société des eaux de l’ouest parisien (SEOP)-2027-01-02|2027-01-02|Société des eaux de l'ouest parisien (SEOP) (via Tout Sur Mon Eau)|Société des eaux de l'ouest parisien (SEOP) (via Tout Sur Mon Eau)||c||||
+La Seynoise des Eaux-2027-01-02|2027-01-02|La Seynoise des Eaux (via Tout Sur Mon Eau)|La Seynoise des Eaux (via Tout Sur Mon Eau)||c||||seynoise-des-eaux-suez-cyberattaque-var-clients-myedajm3rr6copqx
 Suez-2026-12-31|2026-12-31|Suez|Suez||c||||suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h
 Société des eaux de l’est-2026-12-31|2026-12-31|Société des eaux de l'est|Société des eaux de l'est||c||||societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu
 Parcoursup-2026-12-31|2026-12-31|Parcoursup|Parcoursup||r||||parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q
@@ -20,7 +22,7 @@ FundingBox-2026-12-29|2026-12-29|FundingBox|FundingBox||c|||Noms et prénoms, Ad
 Canal+-2026-12-29|2026-12-29|Canal+ (via Isoskèle)|Canal+ (via Isoskèle)||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone|
 Audiophonics-2026-12-29|2026-12-29|Audiophonics|Audiophonics||c|||Noms et prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Date d'inscription, Inscription à la newsletter, Information de société, Échanges avec le support, 6 premiers et 4 derniers chiffres de carte bancaire, Date d'expiration de carte bancaire, Mots de passe|
 Skello-2026-12-28|2026-12-28|Skello|Skello||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Adresse IP, IBAN, Numéro de sécurité sociale, Mots de passe hachés, Données de contrat, Information RH|skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h
-Fitness Park-2027-12-28|2026-12-28|Fitness Park (via Resamania)|Fitness Park (via Resamania)||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Dates de naissance, Informations d'inscription, Abonnement, Identifiant d'accès, Fréquentation|fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9
+Fitness Park-2026-12-28|2026-12-28|Fitness Park (via Resamania)|Fitness Park (via Resamania)||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Dates de naissance, Informations d'inscription, Abonnement, Identifiant d'accès, Fréquentation|fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9
 Tim Hôtel le Louvre-2026-12-28|2026-12-28|Tim Hôtel le Louvre|Tim Hôtel le Louvre||c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Détails des réservations|timhotel-le-louvre-paris-cyberattaque-fuite-donnees-mya9co59bqni4ragplk
 LodgeIn-2026-12-28|2026-12-28|LodgeIn|LodgeIn||c|||Noms et prénoms, Adresses postales, Adresses e-mail, Numéros de téléphone, Informations de réservation|hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil
 Hôtel 37 Lodge-2026-12-28|2026-12-28|Hôtel 37 Lodge|Hôtel 37 Lodge||c|||Noms et prénoms, Adresses e-mail, Numéros de téléphone, Données de réservation|hotel-37-lodge-courbevoie-paris-fuite-donnees-reservations-my8rbhvjy0q42mn1z1q
