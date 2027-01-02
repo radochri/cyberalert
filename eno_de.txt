@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 01:05
+#maj 02/01/2027 à 02:05
 2026-12-31-ihk-nurnberg-fur-mittelfranken-via-cleverreach|2026-12-31|IHK Nürnberg für Mittelfranken (via CleverReach)|Services|c|Vol de données|Email addresses of contacts of the IHK Nürnberg chamber may have been affected by the intrusion at CleverReach.|https://www.nn.de/wirtschaft/cyberangriff-auf-newsletter-dienst-cleverreach-auch-ihk-nurnberg-ist-betroffen-1.15411257
 2026-12-31-pfronten-tourismus-via-cleverreach|2026-12-31|Pfronten Tourismus (via CleverReach)|Services|c|Vol de données|The Pfronten Tourismus tourism office may be affected by the intrusion at newsletter supplier CleverReach.|https://www.allgaeuer-zeitung.de/fuessen/datenleck-bei-dienstleister-cyber-angriff-pfronten-tourismus-ruft-zur-vorsicht-auf-115974256
 2026-12-30-ahead-app|2026-12-30|Ahead (app)|Technologie|c|Vol de données|Ahead Solutions told Turkey's data protection authority that an attacker took an admin account and read customer tables covering 15,400 people.|https://www.kvkk.gov.tr/Icerik/9340/kamuoyu-duyurusu-veri-ihlali-bildirimi-ahead-solutions-gmbh
