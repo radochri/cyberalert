@@ -1,10 +1,13 @@
-#maj 02/01/2027 à 16:05
+#maj 02/01/2027 à 17:05
 L'eau du Valenciennois (via Suez)|2027-01-02|suez-eau-valenciennois-cyberattaque-donnees-abonnes-mye4miuzrwx2anu4||c|||Identifiants de connexion, Coordonnées bancaires, Relevés d'identité bancaire
 Meilisearch|2027-01-02|meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1||c|||
 GUESS France (via Yotpo)|2027-01-02|guess-france-yotpo-piratage-fuite-donnees-clients-mye7ur4nxkftfd2t||c|||Noms et prénoms, Dates de naissance et genre, Adresses e-mail, Numéros de téléphone, Adresses postales, Informations relatives au programme de fidélité, Moyens de paiement utilisés
 La Seynoise des Eaux (via SUEZ)|2027-01-02|seynoise-des-eaux-suez-cyberattaque-var-clients-myedajm3rr6copqx||c|||
 SEOP (via SUEZ)|2027-01-02|seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z||c|||
 Gaz et Eaux (via SUEZ)|2027-01-02|gaz-et-eaux-suez-cyberattaque-distributeur-eau-france-myee8mfvu3qkc80k||c|||
+Eaux de Calais (via SUEZ)|2027-01-02|eaux-de-calais-cyberattaque-suez-myejwbd7fpblgn55wx7||c|||
+Eau de Dunkerque (via SUEZ)|2027-01-02|eau-de-dunkerque-via-suez-myejwx4ivalh0ohdnqo||c|||
+Eaux de Normandie (via SUEZ)|2027-01-02|eaux-de-normandie-cyberattaque-suez-myejvw28y3f19wjekjk||c|||
 Ministère de la Ville et du Logement (DGALN)|2027-01-01|ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1||r|||Noms et prénoms, Dates de naissance, Adresses postales, Adresses e-mail, Numéros de téléphone, Revenus et ressources, Composition des foyers, Informations relatives aux enfants et personnes à charge, Demandes de logement, Dossiers d'urbanisme, Informations relatives aux propriétaires et bailleurs, Numéros SIRET et SIREN
 Accor|2027-01-01|accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky||c|||Noms et prénoms, Adresses e-mail, Adresses postales, Numéros de téléphone, Références et identifiants de réservation, Identifiants client, Numéro de membre du programme de fidélité ALL, Statut de fidélité, Nom de l'hôtel, Dates de séjour, Type de chambre, Détails de la réservation
 VINCI Autoroutes (via Basware)|2027-01-01|vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao||c|||Noms et prénoms, Adresse e-mail professionnelle, Adresses postales, Fonction professionnelle, Identité et références des fournisseurs, IBAN, Code BIC, Nom de l'établissement bancaire, Références de commandes, Références des factures, Montants des factures, Échéances de paiement

@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 16:05
+#maj 02/01/2027 à 17:05
 2026-12-31-cdu-cduplus|2026-12-31|CDU (internal members' platform)|Associations|x|Site dégradé|The CDU took its CDUplus members' platform offline on New Year's Eve after posts attacking Friedrich Merz appeared. The party assumes it was an attack.|https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726
 2026-12-31-ihk-nurnberg-fur-mittelfranken-via-cleverreach|2026-12-31|IHK Nürnberg für Mittelfranken (via CleverReach)|Services|c|Vol de données|Email addresses of contacts of the IHK Nürnberg chamber may have been affected by the intrusion at CleverReach.|https://www.nn.de/wirtschaft/cyberangriff-auf-newsletter-dienst-cleverreach-auch-ihk-nurnberg-ist-betroffen-1.15411257
 2026-12-31-interzero-sammel-box-de|2026-12-31|Interzero (sammel-box.de)|Services|c|Vol de données|Interzero has told sammel-box.de customers that outsiders may have accessed customer data in the online shop, which is now offline.|https://133234.seu2.cleverreach.com/m/17691663/
