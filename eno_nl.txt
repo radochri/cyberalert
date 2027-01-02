@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 07:05
+#maj 02/01/2027 à 08:05
 2026-12-31-albert-heijn-via-ubeeo|2026-12-31|Albert Heijn (via Ubeeo)|Services|c|Vol de données|Albert Heijn says personal data of tens of thousands of job applicants and franchise-store staff is affected by the break-in at Ubeeo.|https://nieuws.ah.nl/albert-heijn-informeert-over-datalek-bij-leverancier-ubeeo/
 2026-12-31-amsterdam-umc-via-ubeeo|2026-12-31|Amsterdam UMC (via Ubeeo)|Santé|c|Vol de données|Amsterdam UMC says job applicants' data was viewed in the Ubeeo break-in and cannot currently take applications.|https://www.amsterdamumc.org/nl/vandaag/gegevens-sollicitanten-ingezien-bij-beveiligingsincident-softwareleverancier
 2026-12-31-ayvens-bank-via-serrala|2026-12-31|Ayvens Bank (via Serrala)|Finance|x|Vol de données|Ayvens Bank has been hit by the breach at payment-confirmation supplier Serrala, Tweakers reports.|https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html
