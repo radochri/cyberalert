@@ -1,4 +1,4 @@
-#maj 02/01/2027 à 05:06
+#maj 02/01/2027 à 06:05
 2026-12-29|SPF Finances|E-mail|Faux contrôle bancaire après la cyberattaque|Service public|L'Informatique|https://www.linformatique.org/spf-finances-belgique-cyberattaque-600000-phishing-bancaire
 2026-12-29|Restaurants (réveillon)|E-mail et WhatsApp|Faux acompte de 300 € pour garder la table|Commerce|Safeonweb|https://safeonweb.be/fr/actualite/attention-phishing-vous-demande-une-avance-pour-une-reservation-au-restaurant|Fake €300 deposit to keep your table|Vals voorschot van 300 euro om uw tafel te behouden
 2026-12-21|SPF Finances et e-Box|E-mail|Faux avertissement-extrait de rôle|Service public|Police locale|https://www.police.be/5305/actualites/attention-aux-faux-e-mails-du-spf-finances-protegez-vous-contre-les-tentatives-de-fraude
